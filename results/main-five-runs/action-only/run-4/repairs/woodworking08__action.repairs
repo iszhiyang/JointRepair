@@ -1,0 +1,7 @@
+cut-board-small,boardsize,effNeg,-1,(not (boardsize ?b ?size_before))
+do-saw-small,unused,effNeg,1,(not (unused ?p))
+do-glaze,treatment,precPos,-1,(treatment ?x untreated)
+do-grind,treatment,precPos,-1,(treatment ?x ?oldtreatment)
+do-immersion-varnish,treatment,precPos,-1,(treatment ?x untreated)
+do-plane,treatment,precPos,-1,(treatment ?x ?oldtreatment)
+do-spray-varnish,treatment,precPos,-1,(treatment ?x untreated)

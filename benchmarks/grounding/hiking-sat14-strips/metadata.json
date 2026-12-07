@@ -1,0 +1,352 @@
+[
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "hiking-sat14-strips",
+    "task": "hiking-sat14-strips-grounding-0001",
+    "task_dir": "benchmarks/grounding/hiking-sat14-strips/hiking-sat14-strips-grounding-0001",
+    "source_problem": "ptesting-2-4-5.pddl",
+    "positive_plan_length": 45,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(partners couple0 guy0 girl0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 28,
+          "atom": "Atom partners(couple0, guy0, girl0)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "hiking-sat14-strips",
+    "task": "hiking-sat14-strips-grounding-0002",
+    "task_dir": "benchmarks/grounding/hiking-sat14-strips/hiking-sat14-strips-grounding-0002",
+    "source_problem": "ptesting-3-3-8.pddl",
+    "positive_plan_length": 101,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(next place0 place7)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 101,
+          "atom": "Atom next(place0, place7)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "hiking-sat14-strips",
+    "task": "hiking-sat14-strips-grounding-0003",
+    "task_dir": "benchmarks/grounding/hiking-sat14-strips/hiking-sat14-strips-grounding-0003",
+    "source_problem": "ptesting-3-3-5.pddl",
+    "positive_plan_length": 56,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(at_car car1 place0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom at_car(car1, place0)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(walked couple1 place4)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 40,
+        "negative_action_count": 40,
+        "negative_true_failure_atom": "Atom walked(couple1, place4)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "hiking-sat14-strips",
+    "task": "hiking-sat14-strips-grounding-0004",
+    "task_dir": "benchmarks/grounding/hiking-sat14-strips/hiking-sat14-strips-grounding-0004",
+    "source_problem": "ptesting-3-3-6.pddl",
+    "positive_plan_length": 72,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(at_tent tent1 place1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 72,
+          "atom": "Atom at_tent(tent1, place1)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(walked couple2 place5)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 39,
+        "negative_action_count": 39,
+        "negative_true_failure_atom": "Atom walked(couple2, place5)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "hiking-sat14-strips",
+    "task": "hiking-sat14-strips-grounding-0005",
+    "task_dir": "benchmarks/grounding/hiking-sat14-strips/hiking-sat14-strips-grounding-0005",
+    "source_problem": "ptesting-2-2-6.pddl",
+    "positive_plan_length": 54,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(next place2 place3)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 14,
+          "atom": "Atom next(place2, place3)"
+        }
+      },
+      {
+        "kind": "extra-init",
+        "literal": "(next place0 place5)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom next(place0, place5)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "hiking-sat14-strips",
+    "task": "hiking-sat14-strips-grounding-0006",
+    "task_dir": "benchmarks/grounding/hiking-sat14-strips/hiking-sat14-strips-grounding-0006",
+    "source_problem": "ptesting-1-2-7.pddl",
+    "positive_plan_length": 50,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(walked couple0 place6)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 0,
+        "negative_true_failure_atom": "Atom walked(couple0, place6)"
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(at_car car1 place0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 2,
+          "atom": "Atom at_car(car1, place0)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "hiking-sat14-strips",
+    "task": "hiking-sat14-strips-grounding-0007",
+    "task_dir": "benchmarks/grounding/hiking-sat14-strips/hiking-sat14-strips-grounding-0007",
+    "source_problem": "ptesting-2-3-7.pddl",
+    "positive_plan_length": 62,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(next place3 place4)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 15,
+          "atom": "Atom next(place3, place4)"
+        }
+      },
+      {
+        "kind": "extra-init",
+        "literal": "(next place1 place6)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 6,
+        "negative_action_count": 11,
+        "negative_true_failure_atom": "Atom next(place1, place6)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "hiking-sat14-strips",
+    "task": "hiking-sat14-strips-grounding-0008",
+    "task_dir": "benchmarks/grounding/hiking-sat14-strips/hiking-sat14-strips-grounding-0008",
+    "source_problem": "ptesting-2-4-7.pddl",
+    "positive_plan_length": 64,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(at_tent tent0 place4)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 64,
+          "atom": "Atom at_tent(tent0, place4)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(walked couple0 place6)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 26,
+        "negative_action_count": 26,
+        "negative_true_failure_atom": "Atom walked(couple0, place6)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "hiking-sat14-strips",
+    "task": "hiking-sat14-strips-grounding-0009",
+    "task_dir": "benchmarks/grounding/hiking-sat14-strips/hiking-sat14-strips-grounding-0009",
+    "source_problem": "ptesting-3-4-7.pddl",
+    "positive_plan_length": 74,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(partners couple1 guy1 girl1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 52,
+          "atom": "Atom partners(couple1, guy1, girl1)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(walked couple1 place6)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 60,
+        "negative_action_count": 60,
+        "negative_true_failure_atom": "Atom walked(couple1, place6)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "hiking-sat14-strips",
+    "task": "hiking-sat14-strips-grounding-0010",
+    "task_dir": "benchmarks/grounding/hiking-sat14-strips/hiking-sat14-strips-grounding-0010",
+    "source_problem": "ptesting-2-2-7.pddl",
+    "positive_plan_length": 64,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(next place3 place5)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 64,
+          "atom": "Atom next(place3, place5)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  }
+]

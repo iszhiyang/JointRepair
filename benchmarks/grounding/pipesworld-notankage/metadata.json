@@ -1,0 +1,310 @@
+[
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "pipesworld-notankage",
+    "task": "pipesworld-notankage-grounding-0001",
+    "task_dir": "benchmarks/grounding/pipesworld-notankage/pipesworld-notankage-grounding-0001",
+    "source_problem": "p03-net1-b8-g3.pddl",
+    "positive_plan_length": 10,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(may-interface gasoleo lco)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 7,
+          "atom": "Atom may-interface(gasoleo, lco)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "pipesworld-notankage",
+    "task": "pipesworld-notankage-grounding-0002",
+    "task_dir": "benchmarks/grounding/pipesworld-notankage/pipesworld-notankage-grounding-0002",
+    "source_problem": "p12-net2-b10-g4.pddl",
+    "positive_plan_length": 32,
+    "accepted_errors": [
+      {
+        "kind": "extra-init",
+        "literal": "(push-updating s13)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 13,
+        "negative_action_count": 33,
+        "negative_true_failure_atom": "Atom push-updating(s13)"
+      },
+      {
+        "kind": "extra-init",
+        "literal": "(follow b2 b9)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 4,
+        "negative_action_count": 70,
+        "negative_true_failure_atom": "Atom push-updating(s13)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 0,
+    "negative_witnesses": 2
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "pipesworld-notankage",
+    "task": "pipesworld-notankage-grounding-0003",
+    "task_dir": "benchmarks/grounding/pipesworld-notankage/pipesworld-notankage-grounding-0003",
+    "source_problem": "p04-net1-b8-g5.pddl",
+    "positive_plan_length": 19,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(may-interface gasoleo gasoleo)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 13,
+          "atom": "Atom may-interface(gasoleo, gasoleo)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(on B2 A3)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 22,
+        "negative_action_count": 22,
+        "negative_true_failure_atom": "Atom on(b2, a3)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "pipesworld-notankage",
+    "task": "pipesworld-notankage-grounding-0004",
+    "task_dir": "benchmarks/grounding/pipesworld-notankage/pipesworld-notankage-grounding-0004",
+    "source_problem": "p15-net2-b14-g4.pddl",
+    "positive_plan_length": 76,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(follow b12 b9)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 76,
+          "atom": "Atom follow(b12, b9)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "pipesworld-notankage",
+    "task": "pipesworld-notankage-grounding-0005",
+    "task_dir": "benchmarks/grounding/pipesworld-notankage/pipesworld-notankage-grounding-0005",
+    "source_problem": "p11-net2-b10-g2.pddl",
+    "positive_plan_length": 64,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(may-interface lco gasoleo)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom may-interface(lco, gasoleo)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "pipesworld-notankage",
+    "task": "pipesworld-notankage-grounding-0006",
+    "task_dir": "benchmarks/grounding/pipesworld-notankage/pipesworld-notankage-grounding-0006",
+    "source_problem": "p02-net1-b6-g4.pddl",
+    "positive_plan_length": 14,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(is-product b0 lco)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 14,
+          "atom": "Atom is-product(b0, lco)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "pipesworld-notankage",
+    "task": "pipesworld-notankage-grounding-0007",
+    "task_dir": "benchmarks/grounding/pipesworld-notankage/pipesworld-notankage-grounding-0007",
+    "source_problem": "p05-net1-b10-g4.pddl",
+    "positive_plan_length": 9,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(may-interface rat-a gasoleo)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom may-interface(rat-a, gasoleo)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(on B5 A1)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 10,
+        "negative_action_count": 10,
+        "negative_true_failure_atom": "Atom on(b5, a1)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "pipesworld-notankage",
+    "task": "pipesworld-notankage-grounding-0008",
+    "task_dir": "benchmarks/grounding/pipesworld-notankage/pipesworld-notankage-grounding-0008",
+    "source_problem": "p06-net1-b10-g6.pddl",
+    "positive_plan_length": 11,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(is-product b1 lco)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 11,
+          "atom": "Atom is-product(b1, lco)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "pipesworld-notankage",
+    "task": "pipesworld-notankage-grounding-0009",
+    "task_dir": "benchmarks/grounding/pipesworld-notankage/pipesworld-notankage-grounding-0009",
+    "source_problem": "p07-net1-b12-g5.pddl",
+    "positive_plan_length": 10,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(may-interface lco rat-a)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom may-interface(lco, rat-a)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "pipesworld-notankage",
+    "task": "pipesworld-notankage-grounding-0010",
+    "task_dir": "benchmarks/grounding/pipesworld-notankage/pipesworld-notankage-grounding-0010",
+    "source_problem": "p13-net2-b12-g3.pddl",
+    "positive_plan_length": 82,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(on b2 a3)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 82,
+          "atom": "Atom on(b2, a3)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  }
+]

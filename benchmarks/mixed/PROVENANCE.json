@@ -1,0 +1,30 @@
+{
+  "sources": {
+    "blocks": "primary component-isolated generation",
+    "driverlog": "primary component-isolated generation",
+    "elevators-opt08-strips": "primary component-isolated generation",
+    "hiking-opt14-strips": "primary component-isolated generation",
+    "hiking-sat14-strips": "primary component-isolated generation",
+    "miconic": "primary component-isolated generation",
+    "parking-opt14-strips": "primary component-isolated generation",
+    "pegsol-08-strips": "primary component-isolated generation",
+    "pipesworld-tankage": "primary component-isolated generation",
+    "rovers": "primary component-isolated generation",
+    "scanalyzer-08-strips": "primary component-isolated generation",
+    "sokoban-opt08-strips": "primary component-isolated generation",
+    "termes-opt18-strips": "primary component-isolated generation",
+    "tetris-opt14-strips": "primary component-isolated generation",
+    "tpp": "primary component-isolated generation",
+    "transport-opt14-strips": "primary component-isolated generation",
+    "barman-opt14-strips": "predeclared replacement pool",
+    "logistics98": "predeclared replacement pool",
+    "pipesworld-notankage": "predeclared replacement pool",
+    "satellite": "predeclared replacement pool"
+  },
+  "excluded": {
+    "visitall-opt14-strips": "unsupported Truth literal in current action conflict generation",
+    "woodworking-opt08-strips": "repeated treatment-goal alternatives outside the target repair setting",
+    "woodworking-opt11-strips": "repeated treatment-goal alternatives outside the target repair setting",
+    "woodworking-sat08-strips": "repeated treatment-goal alternatives outside the target repair setting"
+  }
+}

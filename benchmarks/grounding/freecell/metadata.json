@@ -1,0 +1,314 @@
+[
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "freecell",
+    "task": "freecell-grounding-0001",
+    "task_dir": "benchmarks/grounding/freecell/freecell-grounding-0001",
+    "source_problem": "probfreecell-2-3.pddl",
+    "positive_plan_length": 8,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(HOME C2)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 7,
+        "negative_action_count": 7,
+        "negative_true_failure_atom": "Atom home(c2)"
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(HOME D2)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 5,
+        "negative_action_count": 5,
+        "negative_true_failure_atom": "Atom home(c2)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 10,
+    "positive_witnesses": 0,
+    "negative_witnesses": 2
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "freecell",
+    "task": "freecell-grounding-0002",
+    "task_dir": "benchmarks/grounding/freecell/freecell-grounding-0002",
+    "source_problem": "probfreecell-3-3.pddl",
+    "positive_plan_length": 13,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(successor n1 n4)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 13,
+          "atom": "Atom successor(n1, n4)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 10,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "freecell",
+    "task": "freecell-grounding-0003",
+    "task_dir": "benchmarks/grounding/freecell/freecell-grounding-0003",
+    "source_problem": "probfreecell-2-4.pddl",
+    "positive_plan_length": 8,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(HOME C2)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 6,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom home(c2)"
+      },
+      {
+        "kind": "extra-init",
+        "literal": "(home s2)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 4,
+        "negative_action_count": 4,
+        "negative_true_failure_atom": "Atom home(c2)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 10,
+    "positive_witnesses": 0,
+    "negative_witnesses": 2
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "freecell",
+    "task": "freecell-grounding-0004",
+    "task_dir": "benchmarks/grounding/freecell/freecell-grounding-0004",
+    "source_problem": "p02.pddl",
+    "positive_plan_length": 15,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(suit diamond2 heart)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 15,
+          "atom": "Atom suit(diamond2, heart)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 10,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "freecell",
+    "task": "freecell-grounding-0005",
+    "task_dir": "benchmarks/grounding/freecell/freecell-grounding-0005",
+    "source_problem": "probfreecell-2-1.pddl",
+    "positive_plan_length": 9,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(HOME H2)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 7,
+        "negative_action_count": 7,
+        "negative_true_failure_atom": "Atom home(h2)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 10,
+    "positive_witnesses": 0,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "freecell",
+    "task": "freecell-grounding-0006",
+    "task_dir": "benchmarks/grounding/freecell/freecell-grounding-0006",
+    "source_problem": "probfreecell-2-5.pddl",
+    "positive_plan_length": 9,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(successor n9 n2)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 9,
+          "atom": "Atom successor(n9, n2)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 10,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "freecell",
+    "task": "freecell-grounding-0007",
+    "task_dir": "benchmarks/grounding/freecell/freecell-grounding-0007",
+    "source_problem": "p01.pddl",
+    "positive_plan_length": 8,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(bottomcol spade2)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom bottomcol(spade2)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(home spade2)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 6,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom home(spade2)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 10,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "freecell",
+    "task": "freecell-grounding-0008",
+    "task_dir": "benchmarks/grounding/freecell/freecell-grounding-0008",
+    "source_problem": "probfreecell-3-4.pddl",
+    "positive_plan_length": 12,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(bottomcol s2)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 12,
+          "atom": "Atom bottomcol(s2)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 10,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "freecell",
+    "task": "freecell-grounding-0009",
+    "task_dir": "benchmarks/grounding/freecell/freecell-grounding-0009",
+    "source_problem": "probfreecell-2-2.pddl",
+    "positive_plan_length": 8,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(HOME S2)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 8,
+        "negative_action_count": 8,
+        "negative_true_failure_atom": "Atom home(s2)"
+      },
+      {
+        "kind": "extra-init",
+        "literal": "(suit da s)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 1,
+        "negative_action_count": 8,
+        "negative_true_failure_atom": "Atom suit(da, s)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 10,
+    "positive_witnesses": 0,
+    "negative_witnesses": 2
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "freecell",
+    "task": "freecell-grounding-0010",
+    "task_dir": "benchmarks/grounding/freecell/freecell-grounding-0010",
+    "source_problem": "probfreecell-3-1.pddl",
+    "positive_plan_length": 14,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(canstack s2 s3)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 14,
+          "atom": "Atom canstack(s2, s3)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 10,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  }
+]

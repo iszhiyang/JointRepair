@@ -1,0 +1,474 @@
+{
+  "domain": "miconic",
+  "method": "joint",
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "miconic-grounding-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "served",
+        "args": [
+          "p1"
+        ],
+        "negated": false,
+        "pddl": "(served p1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-grounding-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "f0",
+          "f3"
+        ],
+        "negated": false,
+        "pddl": "(above f0 f3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "miconic-grounding-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "f19",
+          "f9"
+        ],
+        "negated": false,
+        "pddl": "(above f19 f9)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "miconic-grounding-0003",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "served",
+        "args": [
+          "p7"
+        ],
+        "negated": false,
+        "pddl": "(served p7)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "f13",
+          "f14"
+        ],
+        "negated": false,
+        "pddl": "(above f13 f14)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-grounding-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "served",
+        "args": [
+          "p0"
+        ],
+        "negated": false,
+        "pddl": "(served p0)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "miconic-grounding-0005",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "served",
+        "args": [
+          "p1"
+        ],
+        "negated": false,
+        "pddl": "(served p1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "floor",
+        "args": [
+          "f3"
+        ],
+        "negated": false,
+        "pddl": "(floor f3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "miconic-grounding-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "served",
+        "args": [
+          "p1"
+        ],
+        "negated": false,
+        "pddl": "(served p1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-grounding-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "origin",
+        "args": [
+          "p1",
+          "f1"
+        ],
+        "negated": false,
+        "pddl": "(origin p1 f1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "passenger",
+        "args": [
+          "p9"
+        ],
+        "negated": false,
+        "pddl": "(passenger p9)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "miconic-grounding-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "destin",
+        "args": [
+          "p9",
+          "f13"
+        ],
+        "negated": false,
+        "pddl": "(destin p9 f13)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "miconic-grounding-0009",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "served",
+        "args": [
+          "p14"
+        ],
+        "negated": false,
+        "pddl": "(served p14)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "destin",
+        "args": [
+          "p14",
+          "f27"
+        ],
+        "negated": false,
+        "pddl": "(destin p14 f27)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "miconic-grounding-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "served",
+        "args": [
+          "p14"
+        ],
+        "negated": false,
+        "pddl": "(served p14)"
+      },
+      "operation": 1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "depart",
+      "component": "precPos",
+      "atom": {
+        "predicate": "destin",
+        "args": [
+          "?p",
+          "?f"
+        ],
+        "negated": false,
+        "pddl": "(destin ?p ?f)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "down",
+      "component": "precPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "?f2",
+          "?f1"
+        ],
+        "negated": false,
+        "pddl": "(above ?f2 ?f1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "up",
+      "component": "effPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "?f2",
+          "?f1"
+        ],
+        "negated": false,
+        "pddl": "(above ?f2 ?f1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "miconic-grounding-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "f3",
+          "f0"
+        ],
+        "negated": false,
+        "pddl": "(above f3 f0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-grounding-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "f0",
+          "f3"
+        ],
+        "negated": false,
+        "pddl": "(above f0 f3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "miconic-grounding-0003",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "served",
+        "args": [
+          "p7"
+        ],
+        "negated": false,
+        "pddl": "(served p7)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-grounding-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "served",
+        "args": [
+          "p0"
+        ],
+        "negated": false,
+        "pddl": "(served p0)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "miconic-grounding-0005",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "served",
+        "args": [
+          "p1"
+        ],
+        "negated": false,
+        "pddl": "(served p1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "floor",
+        "args": [
+          "f3"
+        ],
+        "negated": false,
+        "pddl": "(floor f3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "miconic-grounding-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "served",
+        "args": [
+          "p1"
+        ],
+        "negated": false,
+        "pddl": "(served p1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-grounding-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "origin",
+        "args": [
+          "p1",
+          "f1"
+        ],
+        "negated": false,
+        "pddl": "(origin p1 f1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "passenger",
+        "args": [
+          "p9"
+        ],
+        "negated": false,
+        "pddl": "(passenger p9)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-grounding-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "destin",
+        "args": [
+          "p9",
+          "f13"
+        ],
+        "negated": false,
+        "pddl": "(destin p9 f13)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "miconic-grounding-0009",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "f27",
+          "f1"
+        ],
+        "negated": false,
+        "pddl": "(above f27 f1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "miconic-grounding-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "served",
+        "args": [
+          "p14"
+        ],
+        "negated": false,
+        "pddl": "(served p14)"
+      },
+      "operation": 1
+    }
+  ],
+  "seconds": 1.839026
+}

@@ -1,0 +1,307 @@
+{
+  "domains": 20,
+  "tasks": 200,
+  "unique_source_problems": 200,
+  "duplicate_source_problems": 0,
+  "accepted_errors": 240,
+  "accepted_by_type": {
+    "grounding_error": 200,
+    "action_error": 40
+  },
+  "accepted_by_kind": {
+    "missing-goal": 19,
+    "delete-negative-effect": 10,
+    "delete-positive-effect": 7,
+    "extra-goal": 71,
+    "missing-init": 99,
+    "add-positive-effect": 5,
+    "extra-init": 11,
+    "add-negative-effect": 5,
+    "delete-precondition": 10,
+    "add-precondition": 3
+  },
+  "positive_plans": 200,
+  "negative_plans": 55,
+  "component_isolated": true,
+  "by_domain": [
+    {
+      "domain": "barman-opt14-strips",
+      "tasks": 10,
+      "grounding_errors": 10,
+      "action_errors": 2,
+      "error_kinds": {
+        "missing-goal": 1,
+        "delete-negative-effect": 1,
+        "delete-positive-effect": 1,
+        "extra-goal": 5,
+        "missing-init": 4
+      },
+      "source": "predeclared replacement pool"
+    },
+    {
+      "domain": "blocks",
+      "tasks": 10,
+      "grounding_errors": 10,
+      "action_errors": 2,
+      "error_kinds": {
+        "missing-goal": 1,
+        "add-positive-effect": 1,
+        "delete-positive-effect": 1,
+        "extra-goal": 8,
+        "extra-init": 1
+      },
+      "source": "primary component-isolated generation"
+    },
+    {
+      "domain": "driverlog",
+      "tasks": 10,
+      "grounding_errors": 10,
+      "action_errors": 2,
+      "error_kinds": {
+        "missing-goal": 2,
+        "add-positive-effect": 1,
+        "delete-positive-effect": 1,
+        "extra-goal": 4,
+        "missing-init": 4
+      },
+      "source": "primary component-isolated generation"
+    },
+    {
+      "domain": "elevators-opt08-strips",
+      "tasks": 10,
+      "grounding_errors": 10,
+      "action_errors": 2,
+      "error_kinds": {
+        "missing-goal": 2,
+        "add-positive-effect": 1,
+        "delete-negative-effect": 1,
+        "extra-init": 2,
+        "missing-init": 4,
+        "extra-goal": 2
+      },
+      "source": "primary component-isolated generation"
+    },
+    {
+      "domain": "hiking-opt14-strips",
+      "tasks": 10,
+      "grounding_errors": 10,
+      "action_errors": 2,
+      "error_kinds": {
+        "missing-goal": 3,
+        "add-positive-effect": 1,
+        "delete-negative-effect": 1,
+        "extra-init": 1,
+        "missing-init": 3,
+        "extra-goal": 3
+      },
+      "source": "primary component-isolated generation"
+    },
+    {
+      "domain": "hiking-sat14-strips",
+      "tasks": 10,
+      "grounding_errors": 10,
+      "action_errors": 2,
+      "error_kinds": {
+        "missing-init": 6,
+        "add-negative-effect": 1,
+        "delete-precondition": 1,
+        "extra-goal": 4
+      },
+      "source": "primary component-isolated generation"
+    },
+    {
+      "domain": "logistics98",
+      "tasks": 10,
+      "grounding_errors": 10,
+      "action_errors": 2,
+      "error_kinds": {
+        "missing-goal": 1,
+        "delete-negative-effect": 1,
+        "delete-precondition": 1,
+        "extra-init": 2,
+        "missing-init": 4,
+        "extra-goal": 3
+      },
+      "source": "predeclared replacement pool"
+    },
+    {
+      "domain": "miconic",
+      "tasks": 10,
+      "grounding_errors": 10,
+      "action_errors": 2,
+      "error_kinds": {
+        "missing-init": 10,
+        "delete-precondition": 1,
+        "add-negative-effect": 1
+      },
+      "source": "primary component-isolated generation"
+    },
+    {
+      "domain": "parking-opt14-strips",
+      "tasks": 10,
+      "grounding_errors": 10,
+      "action_errors": 2,
+      "error_kinds": {
+        "missing-goal": 1,
+        "add-positive-effect": 1,
+        "delete-negative-effect": 1,
+        "extra-init": 1,
+        "missing-init": 4,
+        "extra-goal": 4
+      },
+      "source": "primary component-isolated generation"
+    },
+    {
+      "domain": "pegsol-08-strips",
+      "tasks": 10,
+      "grounding_errors": 10,
+      "action_errors": 2,
+      "error_kinds": {
+        "missing-init": 6,
+        "delete-positive-effect": 1,
+        "delete-precondition": 1,
+        "extra-goal": 4
+      },
+      "source": "primary component-isolated generation"
+    },
+    {
+      "domain": "pipesworld-notankage",
+      "tasks": 10,
+      "grounding_errors": 10,
+      "action_errors": 2,
+      "error_kinds": {
+        "missing-init": 7,
+        "add-negative-effect": 1,
+        "delete-precondition": 1,
+        "missing-goal": 1,
+        "extra-goal": 2
+      },
+      "source": "predeclared replacement pool"
+    },
+    {
+      "domain": "pipesworld-tankage",
+      "tasks": 10,
+      "grounding_errors": 10,
+      "action_errors": 2,
+      "error_kinds": {
+        "missing-init": 5,
+        "delete-positive-effect": 1,
+        "add-precondition": 1,
+        "extra-goal": 5
+      },
+      "source": "primary component-isolated generation"
+    },
+    {
+      "domain": "rovers",
+      "tasks": 10,
+      "grounding_errors": 10,
+      "action_errors": 2,
+      "error_kinds": {
+        "missing-init": 7,
+        "add-negative-effect": 1,
+        "delete-positive-effect": 1,
+        "extra-goal": 3
+      },
+      "source": "primary component-isolated generation"
+    },
+    {
+      "domain": "satellite",
+      "tasks": 10,
+      "grounding_errors": 10,
+      "action_errors": 2,
+      "error_kinds": {
+        "missing-goal": 1,
+        "delete-negative-effect": 1,
+        "delete-precondition": 1,
+        "extra-init": 1,
+        "missing-init": 4,
+        "extra-goal": 4
+      },
+      "source": "predeclared replacement pool"
+    },
+    {
+      "domain": "scanalyzer-08-strips",
+      "tasks": 10,
+      "grounding_errors": 10,
+      "action_errors": 2,
+      "error_kinds": {
+        "missing-goal": 1,
+        "delete-negative-effect": 1,
+        "add-negative-effect": 1,
+        "extra-goal": 4,
+        "missing-init": 4,
+        "extra-init": 1
+      },
+      "source": "primary component-isolated generation"
+    },
+    {
+      "domain": "sokoban-opt08-strips",
+      "tasks": 10,
+      "grounding_errors": 10,
+      "action_errors": 2,
+      "error_kinds": {
+        "missing-init": 6,
+        "delete-positive-effect": 1,
+        "delete-precondition": 1,
+        "extra-goal": 4
+      },
+      "source": "primary component-isolated generation"
+    },
+    {
+      "domain": "termes-opt18-strips",
+      "tasks": 10,
+      "grounding_errors": 10,
+      "action_errors": 2,
+      "error_kinds": {
+        "missing-init": 7,
+        "add-precondition": 1,
+        "delete-negative-effect": 1,
+        "extra-goal": 3
+      },
+      "source": "primary component-isolated generation"
+    },
+    {
+      "domain": "tetris-opt14-strips",
+      "tasks": 10,
+      "grounding_errors": 10,
+      "action_errors": 2,
+      "error_kinds": {
+        "missing-init": 6,
+        "add-precondition": 1,
+        "delete-precondition": 1,
+        "extra-goal": 4
+      },
+      "source": "primary component-isolated generation"
+    },
+    {
+      "domain": "tpp",
+      "tasks": 10,
+      "grounding_errors": 10,
+      "action_errors": 2,
+      "error_kinds": {
+        "missing-goal": 2,
+        "delete-negative-effect": 1,
+        "delete-precondition": 1,
+        "missing-init": 4,
+        "extra-goal": 3,
+        "extra-init": 1
+      },
+      "source": "primary component-isolated generation"
+    },
+    {
+      "domain": "transport-opt14-strips",
+      "tasks": 10,
+      "grounding_errors": 10,
+      "action_errors": 2,
+      "error_kinds": {
+        "missing-goal": 3,
+        "delete-precondition": 1,
+        "delete-negative-effect": 1,
+        "missing-init": 4,
+        "extra-init": 1,
+        "extra-goal": 2
+      },
+      "source": "primary component-isolated generation"
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "domain": "barman-opt14-strips",
+  "config": "scope-alpha-1",
+  "cost_model": {
+    "name": "scope-alpha-1",
+    "kind": "scope",
+    "alpha": 1.0,
+    "integer_scale": 1000
+  },
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "pour-shot-to-used-shaker",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "contains",
+        "args": [
+          "?s",
+          "?i"
+        ],
+        "negated": true,
+        "pddl": "(not (contains ?s ?i))"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "refill-shot",
+      "component": "effPos",
+      "atom": {
+        "predicate": "contains",
+        "args": [
+          "?s",
+          "?i"
+        ],
+        "negated": false,
+        "pddl": "(contains ?s ?i)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt14-strips-joint-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "contains",
+        "args": [
+          "shot2",
+          "cocktail2"
+        ],
+        "negated": false,
+        "pddl": "(contains shot2 cocktail2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt14-strips-joint-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "empty",
+        "args": [
+          "shot1"
+        ],
+        "negated": false,
+        "pddl": "(empty shot1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "barman-opt14-strips-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "empty",
+        "args": [
+          "shot1"
+        ],
+        "negated": false,
+        "pddl": "(empty shot1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt14-strips-joint-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "contains",
+        "args": [
+          "shot1",
+          "ingredient1"
+        ],
+        "negated": false,
+        "pddl": "(contains shot1 ingredient1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "barman-opt14-strips-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "empty",
+        "args": [
+          "shot4"
+        ],
+        "negated": false,
+        "pddl": "(empty shot4)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt14-strips-joint-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "cocktail-part2",
+        "args": [
+          "cocktail2",
+          "ingredient3"
+        ],
+        "negated": false,
+        "pddl": "(cocktail-part2 cocktail2 ingredient3)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "barman-opt14-strips-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "empty",
+        "args": [
+          "shot7"
+        ],
+        "negated": false,
+        "pddl": "(empty shot7)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt14-strips-joint-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "unshaked",
+        "args": [
+          "shaker1"
+        ],
+        "negated": false,
+        "pddl": "(unshaked shaker1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "barman-opt14-strips-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "cocktail-part2",
+        "args": [
+          "cocktail4",
+          "ingredient3"
+        ],
+        "negated": false,
+        "pddl": "(cocktail-part2 cocktail4 ingredient3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt14-strips-joint-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "cocktail-part2",
+        "args": [
+          "cocktail1",
+          "ingredient1"
+        ],
+        "negated": false,
+        "pddl": "(cocktail-part2 cocktail1 ingredient1)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "barman-opt14-strips-joint-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "cocktail-part2",
+        "args": [
+          "cocktail1",
+          "ingredient1"
+        ],
+        "negated": false,
+        "pddl": "(cocktail-part2 cocktail1 ingredient1)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "barman-opt14-strips-joint-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "cocktail-part2",
+        "args": [
+          "cocktail2",
+          "ingredient3"
+        ],
+        "negated": false,
+        "pddl": "(cocktail-part2 cocktail2 ingredient3)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "barman-opt14-strips-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "cocktail-part2",
+        "args": [
+          "cocktail4",
+          "ingredient3"
+        ],
+        "negated": false,
+        "pddl": "(cocktail-part2 cocktail4 ingredient3)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt14-strips-joint-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "unshaked",
+        "args": [
+          "shaker1"
+        ],
+        "negated": false,
+        "pddl": "(unshaked shaker1)"
+      },
+      "operation": -1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "barman-opt14-strips-joint-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "contains",
+        "args": [
+          "shot1",
+          "ingredient1"
+        ],
+        "negated": false,
+        "pddl": "(contains shot1 ingredient1)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt14-strips-joint-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "empty",
+        "args": [
+          "shot1"
+        ],
+        "negated": false,
+        "pddl": "(empty shot1)"
+      },
+      "operation": -1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "barman-opt14-strips-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "empty",
+        "args": [
+          "shot1"
+        ],
+        "negated": false,
+        "pddl": "(empty shot1)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt14-strips-joint-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "contains",
+        "args": [
+          "shot2",
+          "cocktail2"
+        ],
+        "negated": false,
+        "pddl": "(contains shot2 cocktail2)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "barman-opt14-strips-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "empty",
+        "args": [
+          "shot4"
+        ],
+        "negated": false,
+        "pddl": "(empty shot4)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "barman-opt14-strips-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "empty",
+        "args": [
+          "shot7"
+        ],
+        "negated": false,
+        "pddl": "(empty shot7)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "pour-shot-to-used-shaker",
+      "component": "precPos",
+      "atom": {
+        "predicate": "used",
+        "args": [
+          "?s",
+          "?i"
+        ],
+        "negated": false,
+        "pddl": "(used ?s ?i)"
+      },
+      "operation": 1,
+      "cost": 4.526360524616162,
+      "affected_ground_actions": 33
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "refill-shot",
+      "component": "effPos",
+      "atom": {
+        "predicate": "contains",
+        "args": [
+          "?s",
+          "?i"
+        ],
+        "negated": false,
+        "pddl": "(contains ?s ?i)"
+      },
+      "operation": 1,
+      "cost": 2.9459101490553135,
+      "affected_ground_actions": 6
+    }
+  ],
+  "repair_count": 12,
+  "action_edits": 2,
+  "grounding_edits": 10,
+  "total_repair_cost": 17.472270673671474,
+  "evidence_scope": {
+    "grasp": 56,
+    "fill-shot": 47,
+    "pour-shot-to-clean-shaker": 41,
+    "clean-shot": 45,
+    "pour-shot-to-used-shaker": 33,
+    "leave": 56,
+    "shake": 60,
+    "pour-shaker-to-shot": 62,
+    "empty-shaker": 51,
+    "clean-shaker": 14,
+    "refill-shot": 6
+  },
+  "trusted_plan_preservation": {
+    "total": 10,
+    "preserved": 10
+  },
+  "seconds": 0.15775
+}

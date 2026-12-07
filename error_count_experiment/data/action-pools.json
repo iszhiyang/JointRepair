@@ -1,0 +1,129 @@
+{
+  "selected_levels": [
+    1,
+    2,
+    4,
+    6
+  ],
+  "selected_domains": [
+    "blocks",
+    "driverlog",
+    "elevators-opt08-strips",
+    "hiking-opt14-strips",
+    "logistics98",
+    "pegsol-08-strips",
+    "pipesworld-tankage",
+    "rovers",
+    "scanalyzer-08-strips"
+  ],
+  "excluded_domains": [
+    "barman-opt14-strips",
+    "hiking-sat14-strips",
+    "miconic",
+    "parking-opt14-strips",
+    "pipesworld-notankage",
+    "satellite",
+    "sokoban-opt08-strips",
+    "termes-opt18-strips",
+    "tetris-opt14-strips",
+    "tpp",
+    "transport-opt14-strips"
+  ],
+  "by_domain": {
+    "barman-opt14-strips": {
+      "count": 4,
+      "planner_runs": 8,
+      "rejected": 3407
+    },
+    "blocks": {
+      "count": 6,
+      "planner_runs": 80,
+      "rejected": 185
+    },
+    "driverlog": {
+      "count": 6,
+      "planner_runs": 32,
+      "rejected": 262
+    },
+    "elevators-opt08-strips": {
+      "count": 6,
+      "planner_runs": 8,
+      "rejected": 459
+    },
+    "hiking-opt14-strips": {
+      "count": 6,
+      "planner_runs": 8,
+      "rejected": 733
+    },
+    "hiking-sat14-strips": {
+      "count": 4,
+      "planner_runs": 1,
+      "rejected": 7
+    },
+    "logistics98": {
+      "count": 6,
+      "planner_runs": 8,
+      "rejected": 1300
+    },
+    "miconic": {
+      "count": 4,
+      "planner_runs": 8,
+      "rejected": 2219
+    },
+    "parking-opt14-strips": {
+      "count": 4,
+      "planner_runs": 2,
+      "rejected": 9
+    },
+    "pegsol-08-strips": {
+      "count": 6,
+      "planner_runs": 50,
+      "rejected": 199
+    },
+    "pipesworld-tankage": {
+      "count": 6,
+      "planner_runs": 8,
+      "rejected": 9627
+    },
+    "rovers": {
+      "count": 6,
+      "planner_runs": 66,
+      "rejected": 130
+    },
+    "satellite": {
+      "count": 4,
+      "planner_runs": 8,
+      "rejected": 6947
+    },
+    "scanalyzer-08-strips": {
+      "count": 6,
+      "planner_runs": 42,
+      "rejected": 95
+    },
+    "sokoban-opt08-strips": {
+      "count": 4,
+      "planner_runs": 8,
+      "rejected": 1235
+    },
+    "termes-opt18-strips": {
+      "count": 4,
+      "planner_runs": 2,
+      "rejected": 0
+    },
+    "tetris-opt14-strips": {
+      "count": 2,
+      "planner_runs": 8,
+      "rejected": 2830
+    },
+    "tpp": {
+      "count": 3,
+      "planner_runs": 8,
+      "rejected": 5338
+    },
+    "transport-opt14-strips": {
+      "count": 4,
+      "planner_runs": 3,
+      "rejected": 69
+    }
+  }
+}

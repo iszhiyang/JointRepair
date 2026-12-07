@@ -1,0 +1,382 @@
+{
+  "domain": "transport-opt14-strips",
+  "config": "lambda-0.5",
+  "cost_model": {
+    "name": "lambda-0.5",
+    "kind": "fixed",
+    "lambda": "0.5"
+  },
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "drive",
+      "component": "precPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "?v",
+          "?l1"
+        ],
+        "negated": false,
+        "pddl": "(at ?v ?l1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "drop",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "capacity",
+        "args": [
+          "?v",
+          "?s1"
+        ],
+        "negated": true,
+        "pddl": "(not (capacity ?v ?s1))"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "transport-opt14-strips-joint-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package-3",
+          "city-loc-10"
+        ],
+        "negated": false,
+        "pddl": "(at package-3 city-loc-10)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "transport-opt14-strips-joint-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package-1",
+          "city-2-loc-3"
+        ],
+        "negated": false,
+        "pddl": "(at package-1 city-2-loc-3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "transport-opt14-strips-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "road",
+        "args": [
+          "city-loc-7",
+          "city-loc-14"
+        ],
+        "negated": false,
+        "pddl": "(road city-loc-7 city-loc-14)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "transport-opt14-strips-joint-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package-2",
+          "city-2-loc-13"
+        ],
+        "negated": false,
+        "pddl": "(at package-2 city-2-loc-13)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "transport-opt14-strips-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "capacity",
+        "args": [
+          "truck-2",
+          "capacity-2"
+        ],
+        "negated": false,
+        "pddl": "(capacity truck-2 capacity-2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "transport-opt14-strips-joint-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package-3",
+          "city-1-loc-10"
+        ],
+        "negated": false,
+        "pddl": "(at package-3 city-1-loc-10)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "transport-opt14-strips-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "road",
+        "args": [
+          "city-loc-10",
+          "city-loc-1"
+        ],
+        "negated": false,
+        "pddl": "(road city-loc-10 city-loc-1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "transport-opt14-strips-joint-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "road",
+        "args": [
+          "city-loc-8",
+          "city-loc-9"
+        ],
+        "negated": false,
+        "pddl": "(road city-loc-8 city-loc-9)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "transport-opt14-strips-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "road",
+        "args": [
+          "city-2-loc-11",
+          "city-2-loc-12"
+        ],
+        "negated": false,
+        "pddl": "(road city-2-loc-11 city-2-loc-12)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "transport-opt14-strips-joint-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package-2",
+          "city-loc-1"
+        ],
+        "negated": false,
+        "pddl": "(at package-2 city-loc-1)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "transport-opt14-strips-joint-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "road",
+        "args": [
+          "city-loc-8",
+          "city-loc-9"
+        ],
+        "negated": false,
+        "pddl": "(road city-loc-8 city-loc-9)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "transport-opt14-strips-joint-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package-2",
+          "city-2-loc-13"
+        ],
+        "negated": false,
+        "pddl": "(at package-2 city-2-loc-13)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "transport-opt14-strips-joint-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package-3",
+          "city-1-loc-10"
+        ],
+        "negated": false,
+        "pddl": "(at package-3 city-1-loc-10)"
+      },
+      "operation": -1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "transport-opt14-strips-joint-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package-3",
+          "city-loc-10"
+        ],
+        "negated": false,
+        "pddl": "(at package-3 city-loc-10)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "transport-opt14-strips-joint-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "capacity",
+        "args": [
+          "truck-1",
+          "capacity-1"
+        ],
+        "negated": false,
+        "pddl": "(capacity truck-1 capacity-1)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "drive",
+      "component": "precPos",
+      "atom": {
+        "predicate": "road",
+        "args": [
+          "?l1",
+          "?l2"
+        ],
+        "negated": false,
+        "pddl": "(road ?l1 ?l2)"
+      },
+      "operation": -1,
+      "cost": 0.5,
+      "affected_ground_actions": 234
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "drive",
+      "component": "precPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "?v",
+          "?l1"
+        ],
+        "negated": false,
+        "pddl": "(at ?v ?l1)"
+      },
+      "operation": 1,
+      "cost": 0.5,
+      "affected_ground_actions": 234
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "pick-up",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "?p",
+          "?l"
+        ],
+        "negated": true,
+        "pddl": "(not (at ?p ?l))"
+      },
+      "operation": -1,
+      "cost": 0.5,
+      "affected_ground_actions": 64
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "pick-up",
+      "component": "precPos",
+      "atom": {
+        "predicate": "capacity",
+        "args": [
+          "?v",
+          "?s2"
+        ],
+        "negated": false,
+        "pddl": "(capacity ?v ?s2)"
+      },
+      "operation": -1,
+      "cost": 0.5,
+      "affected_ground_actions": 64
+    }
+  ],
+  "repair_count": 9,
+  "action_edits": 4,
+  "grounding_edits": 5,
+  "total_repair_cost": 7.0,
+  "evidence_scope": {
+    "drive": 234,
+    "pick-up": 64,
+    "drop": 64
+  },
+  "trusted_plan_preservation": {
+    "total": 10,
+    "preserved": 10
+  },
+  "seconds": 0.283751
+}

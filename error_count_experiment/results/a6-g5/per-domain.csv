@@ -1,0 +1,16 @@
+domain,method,status,seconds,truth_edits,returned_edits,exact_edits,precision,recall,action_truth,action_returned,action_exact,grounding_truth,grounding_returned,grounding_exact
+driverlog,action,no_solution,0.11599,11,0,0,,0.0,6,0,0,5,0,0
+driverlog,grounding,no_solution,0.027719,11,0,0,,0.0,6,0,0,5,0,0
+driverlog,joint,ok,0.140484,11,8,3,0.375,0.2727272727272727,6,5,2,5,3,1
+elevators-opt08-strips,action,no_solution,0.247061,11,0,0,,0.0,6,0,0,5,0,0
+elevators-opt08-strips,grounding,no_solution,0.04098,11,0,0,,0.0,6,0,0,5,0,0
+elevators-opt08-strips,joint,ok,4.630831,11,10,8,0.8,0.7272727272727273,6,6,5,5,4,3
+hiking-opt14-strips,action,no_solution,0.338231,11,0,0,,0.0,6,0,0,5,0,0
+hiking-opt14-strips,grounding,no_solution,0.010522,11,0,0,,0.0,6,0,0,5,0,0
+hiking-opt14-strips,joint,ok,0.46314,11,7,3,0.42857142857142855,0.2727272727272727,6,5,2,5,2,1
+logistics98,action,no_solution,2.57949,11,0,0,,0.0,6,0,0,5,0,0
+logistics98,grounding,no_solution,0.031083,11,0,0,,0.0,6,0,0,5,0,0
+logistics98,joint,ok,3.834175,11,7,2,0.2857142857142857,0.18181818181818182,6,4,1,5,3,1
+rovers,action,no_solution,0.144127,11,0,0,,0.0,6,0,0,5,0,0
+rovers,grounding,no_solution,0.104363,11,0,0,,0.0,6,0,0,5,0,0
+rovers,joint,ok,0.16547,11,8,1,0.125,0.09090909090909091,6,6,1,5,2,0

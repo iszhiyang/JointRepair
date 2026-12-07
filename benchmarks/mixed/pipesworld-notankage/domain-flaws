@@ -1,0 +1,2 @@
+add-negative-effect,push-unitarypipe,is-product,1,(not (is-product ?batch-atom-in ?product-batch-atom-in))
+delete-precondition,push-unitarypipe,first,-1,

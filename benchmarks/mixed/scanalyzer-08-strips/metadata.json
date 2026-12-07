@@ -1,0 +1,598 @@
+[
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "scanalyzer-08-strips",
+    "task": "scanalyzer-08-strips-joint-0001",
+    "task_dir": "benchmarks/mixed/scanalyzer-08-strips/scanalyzer-08-strips-joint-0001",
+    "source_problem": "p01.pddl",
+    "positive_plan_length": 12,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(analyzed car-in-2)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 8,
+        "negative_action_count": 8,
+        "negative_true_failure_atom": "Atom analyzed(car-in-2)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "rotate-2",
+        "predicate": "on",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 2,
+        "negative_action_count": 13,
+        "negative_true_failure_atom": "Atom on(car-out-1, seg-in-1)",
+        "witness_source_problem": "p01.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "analyze-4",
+        "predicate": "cycle-4-with-analysis",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (cycle-4-with-analysis ?s1 ?s2 ?s3 ?s4))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom cycle-4-with-analysis(seg-in-1a, seg-in-1b, seg-out-1a, seg-out-1b)"
+        },
+        "witness_source_problem": "p23.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 0,
+    "negative_witnesses": 2
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "scanalyzer-08-strips",
+    "task": "scanalyzer-08-strips-joint-0002",
+    "task_dir": "benchmarks/mixed/scanalyzer-08-strips/scanalyzer-08-strips-joint-0002",
+    "source_problem": "p23.pddl",
+    "positive_plan_length": 5,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(on car-in-1a seg-out-1a)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 5,
+          "atom": "Atom on(car-in-1a, seg-out-1a)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "rotate-2",
+        "predicate": "on",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 2,
+        "negative_action_count": 13,
+        "negative_true_failure_atom": "Atom on(car-out-1, seg-in-1)",
+        "witness_source_problem": "p01.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "analyze-4",
+        "predicate": "cycle-4-with-analysis",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (cycle-4-with-analysis ?s1 ?s2 ?s3 ?s4))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom cycle-4-with-analysis(seg-in-1a, seg-in-1b, seg-out-1a, seg-out-1b)"
+        },
+        "witness_source_problem": "p23.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 2,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "scanalyzer-08-strips",
+    "task": "scanalyzer-08-strips-joint-0003",
+    "task_dir": "benchmarks/mixed/scanalyzer-08-strips/scanalyzer-08-strips-joint-0003",
+    "source_problem": "p09.pddl",
+    "positive_plan_length": 50,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(on car-out-1 seg-out-1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom on(car-out-1, seg-out-1)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "rotate-2",
+        "predicate": "on",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 2,
+        "negative_action_count": 13,
+        "negative_true_failure_atom": "Atom on(car-out-1, seg-in-1)",
+        "witness_source_problem": "p01.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "analyze-4",
+        "predicate": "cycle-4-with-analysis",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (cycle-4-with-analysis ?s1 ?s2 ?s3 ?s4))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom cycle-4-with-analysis(seg-in-1a, seg-in-1b, seg-out-1a, seg-out-1b)"
+        },
+        "witness_source_problem": "p23.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "scanalyzer-08-strips",
+    "task": "scanalyzer-08-strips-joint-0004",
+    "task_dir": "benchmarks/mixed/scanalyzer-08-strips/scanalyzer-08-strips-joint-0004",
+    "source_problem": "p19.pddl",
+    "positive_plan_length": 42,
+    "accepted_errors": [
+      {
+        "kind": "extra-init",
+        "literal": "(on car-out-2 seg-in-9)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 39,
+        "negative_true_failure_atom": "Atom on(car-out-2, seg-in-9)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "rotate-2",
+        "predicate": "on",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 2,
+        "negative_action_count": 13,
+        "negative_true_failure_atom": "Atom on(car-out-1, seg-in-1)",
+        "witness_source_problem": "p01.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "analyze-4",
+        "predicate": "cycle-4-with-analysis",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (cycle-4-with-analysis ?s1 ?s2 ?s3 ?s4))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom cycle-4-with-analysis(seg-in-1a, seg-in-1b, seg-out-1a, seg-out-1b)"
+        },
+        "witness_source_problem": "p23.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 0,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "scanalyzer-08-strips",
+    "task": "scanalyzer-08-strips-joint-0005",
+    "task_dir": "benchmarks/mixed/scanalyzer-08-strips/scanalyzer-08-strips-joint-0005",
+    "source_problem": "p27.pddl",
+    "positive_plan_length": 46,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(on car-out-2b seg-out-2b)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom on(car-out-2b, seg-out-2b)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "rotate-2",
+        "predicate": "on",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 2,
+        "negative_action_count": 13,
+        "negative_true_failure_atom": "Atom on(car-out-1, seg-in-1)",
+        "witness_source_problem": "p01.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "analyze-4",
+        "predicate": "cycle-4-with-analysis",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (cycle-4-with-analysis ?s1 ?s2 ?s3 ?s4))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom cycle-4-with-analysis(seg-in-1a, seg-in-1b, seg-out-1a, seg-out-1b)"
+        },
+        "witness_source_problem": "p23.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "scanalyzer-08-strips",
+    "task": "scanalyzer-08-strips-joint-0006",
+    "task_dir": "benchmarks/mixed/scanalyzer-08-strips/scanalyzer-08-strips-joint-0006",
+    "source_problem": "p05.pddl",
+    "positive_plan_length": 20,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(on car-out-4 seg-in-4)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 20,
+          "atom": "Atom on(car-out-4, seg-in-4)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "rotate-2",
+        "predicate": "on",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 2,
+        "negative_action_count": 13,
+        "negative_true_failure_atom": "Atom on(car-out-1, seg-in-1)",
+        "witness_source_problem": "p01.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "analyze-4",
+        "predicate": "cycle-4-with-analysis",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (cycle-4-with-analysis ?s1 ?s2 ?s3 ?s4))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom cycle-4-with-analysis(seg-in-1a, seg-in-1b, seg-out-1a, seg-out-1b)"
+        },
+        "witness_source_problem": "p23.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "scanalyzer-08-strips",
+    "task": "scanalyzer-08-strips-joint-0007",
+    "task_dir": "benchmarks/mixed/scanalyzer-08-strips/scanalyzer-08-strips-joint-0007",
+    "source_problem": "p24.pddl",
+    "positive_plan_length": 5,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(on car-in-1a seg-in-1a)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom on(car-in-1a, seg-in-1a)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "rotate-2",
+        "predicate": "on",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 2,
+        "negative_action_count": 13,
+        "negative_true_failure_atom": "Atom on(car-out-1, seg-in-1)",
+        "witness_source_problem": "p01.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "analyze-4",
+        "predicate": "cycle-4-with-analysis",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (cycle-4-with-analysis ?s1 ?s2 ?s3 ?s4))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom cycle-4-with-analysis(seg-in-1a, seg-in-1b, seg-out-1a, seg-out-1b)"
+        },
+        "witness_source_problem": "p23.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "scanalyzer-08-strips",
+    "task": "scanalyzer-08-strips-joint-0008",
+    "task_dir": "benchmarks/mixed/scanalyzer-08-strips/scanalyzer-08-strips-joint-0008",
+    "source_problem": "p03.pddl",
+    "positive_plan_length": 26,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(on car-in-2 seg-out-2)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 26,
+          "atom": "Atom on(car-in-2, seg-out-2)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "rotate-2",
+        "predicate": "on",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 2,
+        "negative_action_count": 13,
+        "negative_true_failure_atom": "Atom on(car-out-1, seg-in-1)",
+        "witness_source_problem": "p01.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "analyze-4",
+        "predicate": "cycle-4-with-analysis",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (cycle-4-with-analysis ?s1 ?s2 ?s3 ?s4))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom cycle-4-with-analysis(seg-in-1a, seg-in-1b, seg-out-1a, seg-out-1b)"
+        },
+        "witness_source_problem": "p23.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "scanalyzer-08-strips",
+    "task": "scanalyzer-08-strips-joint-0009",
+    "task_dir": "benchmarks/mixed/scanalyzer-08-strips/scanalyzer-08-strips-joint-0009",
+    "source_problem": "p11.pddl",
+    "positive_plan_length": 32,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(on car-out-3 seg-out-3)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 16,
+          "atom": "Atom on(car-out-3, seg-out-3)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "rotate-2",
+        "predicate": "on",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 2,
+        "negative_action_count": 13,
+        "negative_true_failure_atom": "Atom on(car-out-1, seg-in-1)",
+        "witness_source_problem": "p01.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "analyze-4",
+        "predicate": "cycle-4-with-analysis",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (cycle-4-with-analysis ?s1 ?s2 ?s3 ?s4))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom cycle-4-with-analysis(seg-in-1a, seg-in-1b, seg-out-1a, seg-out-1b)"
+        },
+        "witness_source_problem": "p23.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "scanalyzer-08-strips",
+    "task": "scanalyzer-08-strips-joint-0010",
+    "task_dir": "benchmarks/mixed/scanalyzer-08-strips/scanalyzer-08-strips-joint-0010",
+    "source_problem": "p22.pddl",
+    "positive_plan_length": 5,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(on car-out-1a seg-out-1a)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 5,
+          "atom": "Atom on(car-out-1a, seg-out-1a)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "rotate-2",
+        "predicate": "on",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 2,
+        "negative_action_count": 13,
+        "negative_true_failure_atom": "Atom on(car-out-1, seg-in-1)",
+        "witness_source_problem": "p01.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "analyze-4",
+        "predicate": "cycle-4-with-analysis",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (cycle-4-with-analysis ?s1 ?s2 ?s3 ?s4))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom cycle-4-with-analysis(seg-in-1a, seg-in-1b, seg-out-1a, seg-out-1b)"
+        },
+        "witness_source_problem": "p23.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  }
+]

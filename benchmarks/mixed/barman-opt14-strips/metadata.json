@@ -1,0 +1,590 @@
+[
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "barman-opt14-strips",
+    "task": "barman-opt14-strips-joint-0001",
+    "task_dir": "benchmarks/mixed/barman-opt14-strips/barman-opt14-strips-joint-0001",
+    "source_problem": "p435-1.pddl",
+    "positive_plan_length": 56,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(contains shot2 cocktail2)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 37,
+        "negative_action_count": 37,
+        "negative_true_failure_atom": "Atom contains(shot2, cocktail2)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "pour-shot-to-used-shaker",
+        "predicate": "contains",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 20,
+        "negative_action_count": 44,
+        "negative_true_failure_atom": "Atom contains(shot5, ingredient3)",
+        "witness_source_problem": "p435-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "refill-shot",
+        "predicate": "contains",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 89,
+          "atom": "Atom contains(shot9, ingredient2)"
+        },
+        "witness_source_problem": "p739-1.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 12,
+    "positive_witnesses": 0,
+    "negative_witnesses": 2
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "barman-opt14-strips",
+    "task": "barman-opt14-strips-joint-0002",
+    "task_dir": "benchmarks/mixed/barman-opt14-strips/barman-opt14-strips-joint-0002",
+    "source_problem": "p739-1.pddl",
+    "positive_plan_length": 117,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(empty shot1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 117,
+          "atom": "Atom empty(shot1)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "pour-shot-to-used-shaker",
+        "predicate": "contains",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 20,
+        "negative_action_count": 44,
+        "negative_true_failure_atom": "Atom contains(shot5, ingredient3)",
+        "witness_source_problem": "p435-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "refill-shot",
+        "predicate": "contains",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 89,
+          "atom": "Atom contains(shot9, ingredient2)"
+        },
+        "witness_source_problem": "p739-1.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 12,
+    "positive_witnesses": 2,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "barman-opt14-strips",
+    "task": "barman-opt14-strips-joint-0003",
+    "task_dir": "benchmarks/mixed/barman-opt14-strips/barman-opt14-strips-joint-0003",
+    "source_problem": "p435-2.pddl",
+    "positive_plan_length": 52,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(empty shot1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 11,
+          "atom": "Atom empty(shot1)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "pour-shot-to-used-shaker",
+        "predicate": "contains",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 20,
+        "negative_action_count": 44,
+        "negative_true_failure_atom": "Atom contains(shot5, ingredient3)",
+        "witness_source_problem": "p435-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "refill-shot",
+        "predicate": "contains",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 89,
+          "atom": "Atom contains(shot9, ingredient2)"
+        },
+        "witness_source_problem": "p739-1.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 12,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "barman-opt14-strips",
+    "task": "barman-opt14-strips-joint-0004",
+    "task_dir": "benchmarks/mixed/barman-opt14-strips/barman-opt14-strips-joint-0004",
+    "source_problem": "p739-3.pddl",
+    "positive_plan_length": 132,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(contains shot1 ingredient1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 132,
+          "atom": "Atom contains(shot1, ingredient1)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "pour-shot-to-used-shaker",
+        "predicate": "contains",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 20,
+        "negative_action_count": 44,
+        "negative_true_failure_atom": "Atom contains(shot5, ingredient3)",
+        "witness_source_problem": "p435-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "refill-shot",
+        "predicate": "contains",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 89,
+          "atom": "Atom contains(shot9, ingredient2)"
+        },
+        "witness_source_problem": "p739-1.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 12,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "barman-opt14-strips",
+    "task": "barman-opt14-strips-joint-0005",
+    "task_dir": "benchmarks/mixed/barman-opt14-strips/barman-opt14-strips-joint-0005",
+    "source_problem": "p739-2.pddl",
+    "positive_plan_length": 117,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(empty shot4)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 71,
+          "atom": "Atom empty(shot4)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "pour-shot-to-used-shaker",
+        "predicate": "contains",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 20,
+        "negative_action_count": 44,
+        "negative_true_failure_atom": "Atom contains(shot5, ingredient3)",
+        "witness_source_problem": "p435-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "refill-shot",
+        "predicate": "contains",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 89,
+          "atom": "Atom contains(shot9, ingredient2)"
+        },
+        "witness_source_problem": "p739-1.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 12,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "barman-opt14-strips",
+    "task": "barman-opt14-strips-joint-0006",
+    "task_dir": "benchmarks/mixed/barman-opt14-strips/barman-opt14-strips-joint-0006",
+    "source_problem": "p839-1.pddl",
+    "positive_plan_length": 138,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(cocktail-part2 cocktail2 ingredient3)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 138,
+          "atom": "Atom cocktail-part2(cocktail2, ingredient3)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "pour-shot-to-used-shaker",
+        "predicate": "contains",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 20,
+        "negative_action_count": 44,
+        "negative_true_failure_atom": "Atom contains(shot5, ingredient3)",
+        "witness_source_problem": "p435-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "refill-shot",
+        "predicate": "contains",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 89,
+          "atom": "Atom contains(shot9, ingredient2)"
+        },
+        "witness_source_problem": "p739-1.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 12,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "barman-opt14-strips",
+    "task": "barman-opt14-strips-joint-0007",
+    "task_dir": "benchmarks/mixed/barman-opt14-strips/barman-opt14-strips-joint-0007",
+    "source_problem": "p638-3.pddl",
+    "positive_plan_length": 99,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(empty shot7)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 12,
+          "atom": "Atom empty(shot7)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "pour-shot-to-used-shaker",
+        "predicate": "contains",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 20,
+        "negative_action_count": 44,
+        "negative_true_failure_atom": "Atom contains(shot5, ingredient3)",
+        "witness_source_problem": "p435-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "refill-shot",
+        "predicate": "contains",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 89,
+          "atom": "Atom contains(shot9, ingredient2)"
+        },
+        "witness_source_problem": "p739-1.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 12,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "barman-opt14-strips",
+    "task": "barman-opt14-strips-joint-0008",
+    "task_dir": "benchmarks/mixed/barman-opt14-strips/barman-opt14-strips-joint-0008",
+    "source_problem": "p638-2.pddl",
+    "positive_plan_length": 103,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(unshaked shaker1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 103,
+          "atom": "Atom unshaked(shaker1)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "pour-shot-to-used-shaker",
+        "predicate": "contains",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 20,
+        "negative_action_count": 44,
+        "negative_true_failure_atom": "Atom contains(shot5, ingredient3)",
+        "witness_source_problem": "p435-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "refill-shot",
+        "predicate": "contains",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 89,
+          "atom": "Atom contains(shot9, ingredient2)"
+        },
+        "witness_source_problem": "p739-1.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 12,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "barman-opt14-strips",
+    "task": "barman-opt14-strips-joint-0009",
+    "task_dir": "benchmarks/mixed/barman-opt14-strips/barman-opt14-strips-joint-0009",
+    "source_problem": "p638-1.pddl",
+    "positive_plan_length": 108,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(cocktail-part2 cocktail4 ingredient3)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 74,
+          "atom": "Atom cocktail-part2(cocktail4, ingredient3)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "pour-shot-to-used-shaker",
+        "predicate": "contains",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 20,
+        "negative_action_count": 44,
+        "negative_true_failure_atom": "Atom contains(shot5, ingredient3)",
+        "witness_source_problem": "p435-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "refill-shot",
+        "predicate": "contains",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 89,
+          "atom": "Atom contains(shot9, ingredient2)"
+        },
+        "witness_source_problem": "p739-1.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 12,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "barman-opt14-strips",
+    "task": "barman-opt14-strips-joint-0010",
+    "task_dir": "benchmarks/mixed/barman-opt14-strips/barman-opt14-strips-joint-0010",
+    "source_problem": "p536-1.pddl",
+    "positive_plan_length": 74,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(cocktail-part2 cocktail1 ingredient1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 74,
+          "atom": "Atom cocktail-part2(cocktail1, ingredient1)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "pour-shot-to-used-shaker",
+        "predicate": "contains",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 20,
+        "negative_action_count": 44,
+        "negative_true_failure_atom": "Atom contains(shot5, ingredient3)",
+        "witness_source_problem": "p435-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "refill-shot",
+        "predicate": "contains",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 89,
+          "atom": "Atom contains(shot9, ingredient2)"
+        },
+        "witness_source_problem": "p739-1.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 12,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  }
+]

@@ -1,0 +1,2 @@
+feast,locale,effPos,1,(locale ?n1 ?l1)
+feast,locale,effNeg,1,(not (locale ?n1 ?l2))

@@ -1,0 +1,2 @@
+add-negative-effect,put_up,at_person,1,(not (at_person ?x1 ?x2))
+delete-precondition,drive_tent,at_person,-1,

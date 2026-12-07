@@ -1,0 +1,444 @@
+{
+  "domain": "hiking-opt14-strips",
+  "config": "lambda-2",
+  "cost_model": {
+    "name": "lambda-2",
+    "kind": "fixed",
+    "lambda": "2"
+  },
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "drive_tent",
+      "component": "effPos",
+      "atom": {
+        "predicate": "next",
+        "args": [
+          "?x2",
+          "?x3"
+        ],
+        "negated": false,
+        "pddl": "(next ?x2 ?x3)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "put_up",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "down",
+        "args": [
+          "?x3"
+        ],
+        "negated": true,
+        "pddl": "(not (down ?x3))"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "hiking-opt14-strips-joint-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "walked",
+        "args": [
+          "couple1",
+          "place3"
+        ],
+        "negated": false,
+        "pddl": "(walked couple1 place3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "hiking-opt14-strips-joint-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "walked",
+        "args": [
+          "couple0",
+          "place2"
+        ],
+        "negated": false,
+        "pddl": "(walked couple0 place2)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "hiking-opt14-strips-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at_person",
+        "args": [
+          "guy0",
+          "place0"
+        ],
+        "negated": false,
+        "pddl": "(at_person guy0 place0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "hiking-opt14-strips-joint-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at_person",
+        "args": [
+          "girl0",
+          "place0"
+        ],
+        "negated": false,
+        "pddl": "(at_person girl0 place0)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "hiking-opt14-strips-joint-0005",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "walked",
+        "args": [
+          "couple0",
+          "place4"
+        ],
+        "negated": false,
+        "pddl": "(walked couple0 place4)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "hiking-opt14-strips-joint-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "walked",
+        "args": [
+          "couple1",
+          "place4"
+        ],
+        "negated": false,
+        "pddl": "(walked couple1 place4)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "hiking-opt14-strips-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "partners",
+        "args": [
+          "couple1",
+          "guy1",
+          "girl1"
+        ],
+        "negated": false,
+        "pddl": "(partners couple1 guy1 girl1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "hiking-opt14-strips-joint-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "partners",
+        "args": [
+          "couple0",
+          "guy1",
+          "girl1"
+        ],
+        "negated": false,
+        "pddl": "(partners couple0 guy1 girl1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "hiking-opt14-strips-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at_person",
+        "args": [
+          "guy1",
+          "place0"
+        ],
+        "negated": false,
+        "pddl": "(at_person guy1 place0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "hiking-opt14-strips-joint-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "partners",
+        "args": [
+          "couple1",
+          "guy0",
+          "girl1"
+        ],
+        "negated": false,
+        "pddl": "(partners couple1 guy0 girl1)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "hiking-opt14-strips-joint-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "partners",
+        "args": [
+          "couple0",
+          "guy1",
+          "girl1"
+        ],
+        "negated": false,
+        "pddl": "(partners couple0 guy1 girl1)"
+      },
+      "operation": -1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "hiking-opt14-strips-joint-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "walked",
+        "args": [
+          "couple0",
+          "place2"
+        ],
+        "negated": false,
+        "pddl": "(walked couple0 place2)"
+      },
+      "operation": -1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "hiking-opt14-strips-joint-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "partners",
+        "args": [
+          "couple1",
+          "guy0",
+          "girl1"
+        ],
+        "negated": false,
+        "pddl": "(partners couple1 guy0 girl1)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "hiking-opt14-strips-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "partners",
+        "args": [
+          "couple1",
+          "guy1",
+          "girl1"
+        ],
+        "negated": false,
+        "pddl": "(partners couple1 guy1 girl1)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "hiking-opt14-strips-joint-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at_person",
+        "args": [
+          "girl0",
+          "place0"
+        ],
+        "negated": false,
+        "pddl": "(at_person girl0 place0)"
+      },
+      "operation": -1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "hiking-opt14-strips-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at_person",
+        "args": [
+          "guy0",
+          "place0"
+        ],
+        "negated": false,
+        "pddl": "(at_person guy0 place0)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "hiking-opt14-strips-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at_person",
+        "args": [
+          "guy1",
+          "place0"
+        ],
+        "negated": false,
+        "pddl": "(at_person guy1 place0)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "hiking-opt14-strips-joint-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at_person",
+        "args": [
+          "guy1",
+          "place3"
+        ],
+        "negated": false,
+        "pddl": "(at_person guy1 place3)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "hiking-opt14-strips-joint-0005",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at_tent",
+        "args": [
+          "tent1",
+          "place2"
+        ],
+        "negated": false,
+        "pddl": "(at_tent tent1 place2)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "hiking-opt14-strips-joint-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at_tent",
+        "args": [
+          "tent1",
+          "place2"
+        ],
+        "negated": false,
+        "pddl": "(at_tent tent1 place2)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "drive_tent",
+      "component": "effPos",
+      "atom": {
+        "predicate": "next",
+        "args": [
+          "?x2",
+          "?x3"
+        ],
+        "negated": false,
+        "pddl": "(next ?x2 ?x3)"
+      },
+      "operation": -1,
+      "cost": 2.0,
+      "affected_ground_actions": 97
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "drive_tent",
+      "component": "precNeg",
+      "atom": {
+        "predicate": "up",
+        "args": [
+          "?x5"
+        ],
+        "negated": true,
+        "pddl": "(not (up ?x5))"
+      },
+      "operation": 1,
+      "cost": 2.0,
+      "affected_ground_actions": 97
+    }
+  ],
+  "repair_count": 12,
+  "action_edits": 2,
+  "grounding_edits": 10,
+  "total_repair_cost": 14.0,
+  "evidence_scope": {
+    "drive_tent": 97,
+    "drive": 112,
+    "put_up": 67,
+    "walk_together": 93,
+    "put_down": 50,
+    "drive_passenger": 18,
+    "drive_tent_passenger": 7
+  },
+  "trusted_plan_preservation": {
+    "total": 10,
+    "preserved": 10
+  },
+  "seconds": 1.209766
+}

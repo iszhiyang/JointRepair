@@ -1,0 +1,490 @@
+{
+  "domain": "termes-opt18-strips",
+  "method": "grounding",
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-grounding-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-1-1",
+          "n0"
+        ],
+        "negated": false,
+        "pddl": "(height pos-1-1 n0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "termes-opt18-strips-grounding-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-2-1",
+          "n0"
+        ],
+        "negated": false,
+        "pddl": "(height pos-2-1 n0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "termes-opt18-strips-grounding-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-2-1",
+          "n3"
+        ],
+        "negated": false,
+        "pddl": "(height pos-2-1 n3)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-0-1",
+          "n0"
+        ],
+        "negated": false,
+        "pddl": "(height pos-0-1 n0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-0-1",
+          "n3"
+        ],
+        "negated": false,
+        "pddl": "(height pos-0-1 n3)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "termes-opt18-strips-grounding-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "neighbor",
+        "args": [
+          "pos-3-0",
+          "pos-0-1"
+        ],
+        "negated": false,
+        "pddl": "(neighbor pos-3-0 pos-0-1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-1-1",
+          "n0"
+        ],
+        "negated": false,
+        "pddl": "(height pos-1-1 n0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-1-1",
+          "n3"
+        ],
+        "negated": false,
+        "pddl": "(height pos-1-1 n3)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "termes-opt18-strips-grounding-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-0-0",
+          "n2"
+        ],
+        "negated": false,
+        "pddl": "(height pos-0-0 n2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-grounding-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "neighbor",
+        "args": [
+          "pos-2-0",
+          "pos-1-2"
+        ],
+        "negated": false,
+        "pddl": "(neighbor pos-2-0 pos-1-2)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-1-1",
+          "n0"
+        ],
+        "negated": false,
+        "pddl": "(height pos-1-1 n0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-grounding-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "neighbor",
+        "args": [
+          "pos-1-2",
+          "pos-2-0"
+        ],
+        "negated": false,
+        "pddl": "(neighbor pos-1-2 pos-2-0)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-grounding-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "neighbor",
+        "args": [
+          "pos-2-0",
+          "pos-0-2"
+        ],
+        "negated": false,
+        "pddl": "(neighbor pos-2-0 pos-0-2)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-2-1",
+          "n0"
+        ],
+        "negated": false,
+        "pddl": "(height pos-2-1 n0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "termes-opt18-strips-grounding-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-0-0",
+          "n0"
+        ],
+        "negated": false,
+        "pddl": "(height pos-0-0 n0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "termes-opt18-strips-grounding-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-0-0",
+          "n1"
+        ],
+        "negated": false,
+        "pddl": "(height pos-0-0 n1)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-grounding-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-1-1",
+          "n0"
+        ],
+        "negated": false,
+        "pddl": "(height pos-1-1 n0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "termes-opt18-strips-grounding-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-2-1",
+          "n0"
+        ],
+        "negated": false,
+        "pddl": "(height pos-2-1 n0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-grounding-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-2-1",
+          "n3"
+        ],
+        "negated": false,
+        "pddl": "(height pos-2-1 n3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-0-1",
+          "n0"
+        ],
+        "negated": false,
+        "pddl": "(height pos-0-1 n0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-0-1",
+          "n3"
+        ],
+        "negated": false,
+        "pddl": "(height pos-0-1 n3)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-grounding-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "neighbor",
+        "args": [
+          "pos-3-0",
+          "pos-0-1"
+        ],
+        "negated": false,
+        "pddl": "(neighbor pos-3-0 pos-0-1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-1-1",
+          "n0"
+        ],
+        "negated": false,
+        "pddl": "(height pos-1-1 n0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-1-1",
+          "n3"
+        ],
+        "negated": false,
+        "pddl": "(height pos-1-1 n3)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-grounding-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "neighbor",
+        "args": [
+          "pos-2-0",
+          "pos-1-2"
+        ],
+        "negated": false,
+        "pddl": "(neighbor pos-2-0 pos-1-2)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-1-1",
+          "n0"
+        ],
+        "negated": false,
+        "pddl": "(height pos-1-1 n0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-grounding-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "neighbor",
+        "args": [
+          "pos-1-2",
+          "pos-2-0"
+        ],
+        "negated": false,
+        "pddl": "(neighbor pos-1-2 pos-2-0)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-2-1",
+          "n0"
+        ],
+        "negated": false,
+        "pddl": "(height pos-2-1 n0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "termes-opt18-strips-grounding-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-0-0",
+          "n0"
+        ],
+        "negated": false,
+        "pddl": "(height pos-0-0 n0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-grounding-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-0-0",
+          "n1"
+        ],
+        "negated": false,
+        "pddl": "(height pos-0-0 n1)"
+      },
+      "operation": 1
+    }
+  ],
+  "seconds": 0.205769
+}

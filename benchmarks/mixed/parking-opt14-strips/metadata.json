@@ -1,0 +1,578 @@
+[
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "parking-opt14-strips",
+    "task": "parking-opt14-strips-joint-0001",
+    "task_dir": "benchmarks/mixed/parking-opt14-strips/parking-opt14-strips-joint-0001",
+    "source_problem": "p_18_10-03.pddl",
+    "positive_plan_length": 53,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(behind-car car_10 car_00)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 55,
+        "negative_action_count": 55,
+        "negative_true_failure_atom": "Atom behind-car(car_10, car_00)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "move-curb-to-car",
+        "predicate": "behind-car",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(behind-car ?cardest ?car)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 42,
+        "negative_action_count": 42,
+        "negative_true_failure_atom": "Atom behind-car(car_11, car_01)",
+        "witness_source_problem": "p_18_10-03.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "move-car-to-curb",
+        "predicate": "curb-clear",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 35,
+        "negative_true_failure_atom": "Atom curb-clear(curb_6)",
+        "witness_source_problem": "p_14_8-03.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 0,
+    "negative_witnesses": 2
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "parking-opt14-strips",
+    "task": "parking-opt14-strips-joint-0002",
+    "task_dir": "benchmarks/mixed/parking-opt14-strips/parking-opt14-strips-joint-0002",
+    "source_problem": "p_14_8-03.pddl",
+    "positive_plan_length": 53,
+    "accepted_errors": [
+      {
+        "kind": "extra-init",
+        "literal": "(at-curb car_06)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 5,
+        "negative_action_count": 62,
+        "negative_true_failure_atom": "Atom at-curb(car_06)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "move-curb-to-car",
+        "predicate": "behind-car",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(behind-car ?cardest ?car)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 42,
+        "negative_action_count": 42,
+        "negative_true_failure_atom": "Atom behind-car(car_11, car_01)",
+        "witness_source_problem": "p_18_10-03.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "move-car-to-curb",
+        "predicate": "curb-clear",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 35,
+        "negative_true_failure_atom": "Atom curb-clear(curb_6)",
+        "witness_source_problem": "p_14_8-03.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 0,
+    "negative_witnesses": 2
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "parking-opt14-strips",
+    "task": "parking-opt14-strips-joint-0003",
+    "task_dir": "benchmarks/mixed/parking-opt14-strips/parking-opt14-strips-joint-0003",
+    "source_problem": "p_20_11-04.pddl",
+    "positive_plan_length": 91,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(behind-car car_15 car_10)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 9,
+          "atom": "Atom behind-car(car_15, car_10)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "move-curb-to-car",
+        "predicate": "behind-car",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(behind-car ?cardest ?car)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 42,
+        "negative_action_count": 42,
+        "negative_true_failure_atom": "Atom behind-car(car_11, car_01)",
+        "witness_source_problem": "p_18_10-03.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "move-car-to-curb",
+        "predicate": "curb-clear",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 35,
+        "negative_true_failure_atom": "Atom curb-clear(curb_6)",
+        "witness_source_problem": "p_14_8-03.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "parking-opt14-strips",
+    "task": "parking-opt14-strips-joint-0004",
+    "task_dir": "benchmarks/mixed/parking-opt14-strips/parking-opt14-strips-joint-0004",
+    "source_problem": "p_18_10-04.pddl",
+    "positive_plan_length": 82,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(behind-car car_06 car_03)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 82,
+          "atom": "Atom behind-car(car_06, car_03)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "move-curb-to-car",
+        "predicate": "behind-car",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(behind-car ?cardest ?car)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 42,
+        "negative_action_count": 42,
+        "negative_true_failure_atom": "Atom behind-car(car_11, car_01)",
+        "witness_source_problem": "p_18_10-03.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "move-car-to-curb",
+        "predicate": "curb-clear",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 35,
+        "negative_true_failure_atom": "Atom curb-clear(curb_6)",
+        "witness_source_problem": "p_14_8-03.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "parking-opt14-strips",
+    "task": "parking-opt14-strips-joint-0005",
+    "task_dir": "benchmarks/mixed/parking-opt14-strips/parking-opt14-strips-joint-0005",
+    "source_problem": "p_12_7-02.pddl",
+    "positive_plan_length": 40,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(behind-car car_05 car_01)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 8,
+          "atom": "Atom behind-car(car_05, car_01)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "move-curb-to-car",
+        "predicate": "behind-car",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(behind-car ?cardest ?car)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 42,
+        "negative_action_count": 42,
+        "negative_true_failure_atom": "Atom behind-car(car_11, car_01)",
+        "witness_source_problem": "p_18_10-03.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "move-car-to-curb",
+        "predicate": "curb-clear",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 35,
+        "negative_true_failure_atom": "Atom curb-clear(curb_6)",
+        "witness_source_problem": "p_14_8-03.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "parking-opt14-strips",
+    "task": "parking-opt14-strips-joint-0006",
+    "task_dir": "benchmarks/mixed/parking-opt14-strips/parking-opt14-strips-joint-0006",
+    "source_problem": "p_12_7-04.pddl",
+    "positive_plan_length": 39,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(at-curb-num car_02 curb_6)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 39,
+          "atom": "Atom at-curb-num(car_02, curb_6)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "move-curb-to-car",
+        "predicate": "behind-car",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(behind-car ?cardest ?car)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 42,
+        "negative_action_count": 42,
+        "negative_true_failure_atom": "Atom behind-car(car_11, car_01)",
+        "witness_source_problem": "p_18_10-03.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "move-car-to-curb",
+        "predicate": "curb-clear",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 35,
+        "negative_true_failure_atom": "Atom curb-clear(curb_6)",
+        "witness_source_problem": "p_14_8-03.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "parking-opt14-strips",
+    "task": "parking-opt14-strips-joint-0007",
+    "task_dir": "benchmarks/mixed/parking-opt14-strips/parking-opt14-strips-joint-0007",
+    "source_problem": "p_12_7-03.pddl",
+    "positive_plan_length": 48,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(car-clear car_02)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 11,
+          "atom": "Atom car-clear(car_02)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "move-curb-to-car",
+        "predicate": "behind-car",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(behind-car ?cardest ?car)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 42,
+        "negative_action_count": 42,
+        "negative_true_failure_atom": "Atom behind-car(car_11, car_01)",
+        "witness_source_problem": "p_18_10-03.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "move-car-to-curb",
+        "predicate": "curb-clear",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 35,
+        "negative_true_failure_atom": "Atom curb-clear(curb_6)",
+        "witness_source_problem": "p_14_8-03.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "parking-opt14-strips",
+    "task": "parking-opt14-strips-joint-0008",
+    "task_dir": "benchmarks/mixed/parking-opt14-strips/parking-opt14-strips-joint-0008",
+    "source_problem": "p_16_9-03.pddl",
+    "positive_plan_length": 47,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(at-curb-num car_05 curb_1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 47,
+          "atom": "Atom at-curb-num(car_05, curb_1)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "move-curb-to-car",
+        "predicate": "behind-car",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(behind-car ?cardest ?car)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 42,
+        "negative_action_count": 42,
+        "negative_true_failure_atom": "Atom behind-car(car_11, car_01)",
+        "witness_source_problem": "p_18_10-03.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "move-car-to-curb",
+        "predicate": "curb-clear",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 35,
+        "negative_true_failure_atom": "Atom curb-clear(curb_6)",
+        "witness_source_problem": "p_14_8-03.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "parking-opt14-strips",
+    "task": "parking-opt14-strips-joint-0009",
+    "task_dir": "benchmarks/mixed/parking-opt14-strips/parking-opt14-strips-joint-0009",
+    "source_problem": "p_16_9-02.pddl",
+    "positive_plan_length": 51,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(at-curb-num car_01 curb_3)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 21,
+          "atom": "Atom at-curb-num(car_01, curb_3)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "move-curb-to-car",
+        "predicate": "behind-car",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(behind-car ?cardest ?car)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 42,
+        "negative_action_count": 42,
+        "negative_true_failure_atom": "Atom behind-car(car_11, car_01)",
+        "witness_source_problem": "p_18_10-03.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "move-car-to-curb",
+        "predicate": "curb-clear",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 35,
+        "negative_true_failure_atom": "Atom curb-clear(curb_6)",
+        "witness_source_problem": "p_14_8-03.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "parking-opt14-strips",
+    "task": "parking-opt14-strips-joint-0010",
+    "task_dir": "benchmarks/mixed/parking-opt14-strips/parking-opt14-strips-joint-0010",
+    "source_problem": "p_14_8-04.pddl",
+    "positive_plan_length": 47,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(behind-car car_09 car_00)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 47,
+          "atom": "Atom behind-car(car_09, car_00)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "move-curb-to-car",
+        "predicate": "behind-car",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(behind-car ?cardest ?car)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 42,
+        "negative_action_count": 42,
+        "negative_true_failure_atom": "Atom behind-car(car_11, car_01)",
+        "witness_source_problem": "p_18_10-03.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "move-car-to-curb",
+        "predicate": "curb-clear",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 35,
+        "negative_true_failure_atom": "Atom curb-clear(curb_6)",
+        "witness_source_problem": "p_14_8-03.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  }
+]

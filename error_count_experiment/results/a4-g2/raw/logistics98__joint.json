@@ -1,0 +1,200 @@
+{
+  "domain": "logistics98",
+  "method": "joint",
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "drive-truck",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "?truck",
+          "?loc-from"
+        ],
+        "negated": true,
+        "pddl": "(not (at ?truck ?loc-from))"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "drive-truck",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "in-city",
+        "args": [
+          "?loc-from",
+          "?city"
+        ],
+        "negated": true,
+        "pddl": "(not (in-city ?loc-from ?city))"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "drive-truck",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "in-city",
+        "args": [
+          "?loc-to",
+          "?city"
+        ],
+        "negated": true,
+        "pddl": "(not (in-city ?loc-to ?city))"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "unload-truck",
+      "component": "precPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "?truck",
+          "?loc"
+        ],
+        "negated": false,
+        "pddl": "(at ?truck ?loc)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "logistics98-joint-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "plane1",
+          "city2-1"
+        ],
+        "negated": false,
+        "pddl": "(at plane1 city2-1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "logistics98-joint-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "truck5",
+          "city1-1"
+        ],
+        "negated": false,
+        "pddl": "(at truck5 city1-1)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "drive-truck",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "in-city",
+        "args": [
+          "?loc-from",
+          "?city"
+        ],
+        "negated": true,
+        "pddl": "(not (in-city ?loc-from ?city))"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "drive-truck",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "in-city",
+        "args": [
+          "?loc-to",
+          "?city"
+        ],
+        "negated": true,
+        "pddl": "(not (in-city ?loc-to ?city))"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "drive-truck",
+      "component": "effPos",
+      "atom": {
+        "predicate": "airplane",
+        "args": [
+          "?loc-to"
+        ],
+        "negated": false,
+        "pddl": "(airplane ?loc-to)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "unload-truck",
+      "component": "precPos",
+      "atom": {
+        "predicate": "airplane",
+        "args": [
+          "?loc"
+        ],
+        "negated": false,
+        "pddl": "(airplane ?loc)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "logistics98-joint-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "plane1",
+          "city2-1"
+        ],
+        "negated": false,
+        "pddl": "(at plane1 city2-1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "logistics98-joint-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "truck5",
+          "city1-1"
+        ],
+        "negated": false,
+        "pddl": "(at truck5 city1-1)"
+      },
+      "operation": -1
+    }
+  ],
+  "seconds": 134.779564
+}

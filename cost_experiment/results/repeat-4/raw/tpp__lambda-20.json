@@ -1,0 +1,430 @@
+{
+  "domain": "tpp",
+  "config": "lambda-20",
+  "cost_model": {
+    "name": "lambda-20",
+    "kind": "fixed",
+    "lambda": "20"
+  },
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "drive",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "?t",
+          "?from"
+        ],
+        "negated": true,
+        "pddl": "(not (at ?t ?from))"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "unload",
+      "component": "precPos",
+      "atom": {
+        "predicate": "next",
+        "args": [
+          "?l2",
+          "?l1"
+        ],
+        "negated": false,
+        "pddl": "(next ?l2 ?l1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tpp-joint-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "stored",
+        "args": [
+          "goods1",
+          "level1"
+        ],
+        "negated": false,
+        "pddl": "(stored goods1 level1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tpp-joint-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "stored",
+        "args": [
+          "goods3",
+          "level1"
+        ],
+        "negated": false,
+        "pddl": "(stored goods3 level1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tpp-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "loaded",
+        "args": [
+          "goods2",
+          "truck1",
+          "level0"
+        ],
+        "negated": false,
+        "pddl": "(loaded goods2 truck1 level0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tpp-joint-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on-sale",
+        "args": [
+          "goods8",
+          "market2",
+          "level2"
+        ],
+        "negated": false,
+        "pddl": "(on-sale goods8 market2 level2)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tpp-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "stored",
+        "args": [
+          "goods2",
+          "level0"
+        ],
+        "negated": false,
+        "pddl": "(stored goods2 level0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tpp-joint-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "stored",
+        "args": [
+          "goods1",
+          "level0"
+        ],
+        "negated": false,
+        "pddl": "(stored goods1 level0)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tpp-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "ready-to-load",
+        "args": [
+          "goods3",
+          "market1",
+          "level0"
+        ],
+        "negated": false,
+        "pddl": "(ready-to-load goods3 market1 level0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tpp-joint-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "loaded",
+        "args": [
+          "goods6",
+          "truck1",
+          "level1"
+        ],
+        "negated": false,
+        "pddl": "(loaded goods6 truck1 level1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tpp-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "ready-to-load",
+        "args": [
+          "goods7",
+          "market3",
+          "level0"
+        ],
+        "negated": false,
+        "pddl": "(ready-to-load goods7 market3 level0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tpp-joint-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "loaded",
+        "args": [
+          "goods2",
+          "truck1",
+          "level1"
+        ],
+        "negated": false,
+        "pddl": "(loaded goods2 truck1 level1)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tpp-joint-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "stored",
+        "args": [
+          "goods1",
+          "level0"
+        ],
+        "negated": false,
+        "pddl": "(stored goods1 level0)"
+      },
+      "operation": -1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tpp-joint-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "stored",
+        "args": [
+          "goods1",
+          "level1"
+        ],
+        "negated": false,
+        "pddl": "(stored goods1 level1)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tpp-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "stored",
+        "args": [
+          "goods2",
+          "level0"
+        ],
+        "negated": false,
+        "pddl": "(stored goods2 level0)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tpp-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "loaded",
+        "args": [
+          "goods2",
+          "truck1",
+          "level0"
+        ],
+        "negated": false,
+        "pddl": "(loaded goods2 truck1 level0)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tpp-joint-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "stored",
+        "args": [
+          "goods3",
+          "level1"
+        ],
+        "negated": false,
+        "pddl": "(stored goods3 level1)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tpp-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "ready-to-load",
+        "args": [
+          "goods3",
+          "market1",
+          "level0"
+        ],
+        "negated": false,
+        "pddl": "(ready-to-load goods3 market1 level0)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tpp-joint-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "loaded",
+        "args": [
+          "goods6",
+          "truck1",
+          "level1"
+        ],
+        "negated": false,
+        "pddl": "(loaded goods6 truck1 level1)"
+      },
+      "operation": -1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tpp-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "ready-to-load",
+        "args": [
+          "goods7",
+          "market3",
+          "level0"
+        ],
+        "negated": false,
+        "pddl": "(ready-to-load goods7 market3 level0)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tpp-joint-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "on-sale",
+        "args": [
+          "goods8",
+          "market2",
+          "level2"
+        ],
+        "negated": false,
+        "pddl": "(on-sale goods8 market2 level2)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "drive",
+      "component": "effPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "?to",
+          "?to"
+        ],
+        "negated": false,
+        "pddl": "(connected ?to ?to)"
+      },
+      "operation": 1,
+      "cost": 20.0,
+      "affected_ground_actions": 66
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "unload",
+      "component": "precPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "?d",
+          "?d"
+        ],
+        "negated": false,
+        "pddl": "(connected ?d ?d)"
+      },
+      "operation": 1,
+      "cost": 20.0,
+      "affected_ground_actions": 82
+    }
+  ],
+  "repair_count": 11,
+  "action_edits": 2,
+  "grounding_edits": 9,
+  "total_repair_cost": 49.0,
+  "evidence_scope": {
+    "drive": 66,
+    "buy": 79,
+    "load": 76,
+    "unload": 82
+  },
+  "trusted_plan_preservation": {
+    "total": 10,
+    "preserved": 10
+  },
+  "seconds": 160.864383
+}

@@ -1,0 +1,6 @@
+{
+  "domain": "termes-opt18-strips",
+  "config": "lambda-0.25",
+  "status": "timeout",
+  "seconds": 300
+}

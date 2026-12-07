@@ -1,0 +1,2 @@
+delete-precondition,depart,lift-at,-1,
+add-negative-effect,down,floor,1,(not (floor ?f2))

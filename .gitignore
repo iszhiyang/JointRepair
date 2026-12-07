@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# Editors and local agents
+.idea/
+.vscode/
+.agents/
+.codex/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary planner files
+*.log
+!results/**/*.log
+*.sas
+output.sas
+sas_plan*
+temp/
+tmp/
+
+# External repositories and source benchmark pools
+fast-downward/
+downward-benchmarks/
+
+# Local reruns. Curated archived results under results/ and experiment*/results/
+# remain trackable.
+result/

@@ -1,0 +1,471 @@
+[
+  {
+    "scope": "action",
+    "error": {
+      "type": "action_error",
+      "kind": "add-negative-effect",
+      "action": "navigate",
+      "predicate": "can_traverse",
+      "component": "effNeg",
+      "operation": 1,
+      "literal": "(not (can_traverse ?x ?y ?z))",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 38,
+        "atom": "Atom can_traverse(rover0, waypoint69, waypoint7)"
+      },
+      "witness_source_problem": "p35.pddl"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "rovers-joint-0006",
+      "full": {
+        "ok": false,
+        "pos": 31,
+        "atom": "Atom can_traverse(rover4, waypoint0, waypoint14)"
+      },
+      "without": {
+        "ok": false,
+        "pos": 77,
+        "atom": "Atom can_traverse(rover0, waypoint27, waypoint10)"
+      },
+      "criterion": "changed-failure"
+    }
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-init",
+      "literal": "(available rover3)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 1,
+        "atom": "Atom available(rover3)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "rovers-joint-0009",
+      "full": {
+        "ok": false,
+        "pos": 1,
+        "atom": "Atom available(rover3)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "rovers-joint-0009"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-goal",
+      "literal": "(communicated_rock_data waypoint5)",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 26,
+      "negative_action_count": 26,
+      "negative_true_failure_atom": "Atom communicated_rock_data(waypoint5)"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "negative",
+      "task": "rovers-joint-0009",
+      "full": {
+        "ok": true
+      },
+      "without": {
+        "ok": false,
+        "pos": 26,
+        "atom": "Atom communicated_rock_data(waypoint5)"
+      }
+    },
+    "task": "rovers-joint-0009"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "extra-goal",
+      "literal": "(can_traverse rover0 waypoint27 waypoint10)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 77,
+        "atom": "Atom can_traverse(rover0, waypoint27, waypoint10)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "rovers-joint-0006",
+      "full": {
+        "ok": false,
+        "pos": 77,
+        "atom": "Atom can_traverse(rover0, waypoint27, waypoint10)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "rovers-joint-0006"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "extra-goal",
+      "literal": "(can_traverse rover2 waypoint2 waypoint4)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 18,
+        "atom": "Atom can_traverse(rover2, waypoint2, waypoint4)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "rovers-joint-0002",
+      "full": {
+        "ok": false,
+        "pos": 18,
+        "atom": "Atom can_traverse(rover2, waypoint2, waypoint4)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "rovers-joint-0002"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-init",
+      "literal": "(empty rover0store)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 29,
+        "atom": "Atom empty(rover0store)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "rovers-joint-0001",
+      "full": {
+        "ok": false,
+        "pos": 29,
+        "atom": "Atom empty(rover0store)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "rovers-joint-0001"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-goal",
+      "literal": "(communicated_rock_data waypoint49)",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 409,
+      "negative_action_count": 409,
+      "negative_true_failure_atom": "Atom communicated_rock_data(waypoint49)"
+    },
+    "exposed": false,
+    "witness": {},
+    "task": "rovers-joint-0001"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-init",
+      "literal": "(store_of rover1store rover1)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 4,
+        "atom": "Atom store_of(rover1store, rover1)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "rovers-joint-0003",
+      "full": {
+        "ok": false,
+        "pos": 4,
+        "atom": "Atom store_of(rover1store, rover1)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "rovers-joint-0003"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-goal",
+      "literal": "(communicated_rock_data waypoint1)",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 6,
+      "negative_action_count": 6,
+      "negative_true_failure_atom": "Atom communicated_rock_data(waypoint1)"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "negative",
+      "task": "rovers-joint-0003",
+      "full": {
+        "ok": true
+      },
+      "without": {
+        "ok": false,
+        "pos": 6,
+        "atom": "Atom communicated_rock_data(waypoint1)"
+      }
+    },
+    "task": "rovers-joint-0003"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-init",
+      "literal": "(at rover3 waypoint2)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 0,
+        "atom": "Atom at(rover3, waypoint2)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "rovers-joint-0005",
+      "full": {
+        "ok": false,
+        "pos": 0,
+        "atom": "Atom at(rover3, waypoint2)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "rovers-joint-0005"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-goal",
+      "literal": "(communicated_soil_data waypoint4)",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 31,
+      "negative_action_count": 31,
+      "negative_true_failure_atom": "Atom communicated_soil_data(waypoint4)"
+    },
+    "exposed": false,
+    "witness": {},
+    "task": "rovers-joint-0005"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-init",
+      "literal": "(visible waypoint6 waypoint4)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 33,
+        "atom": "Atom visible(waypoint6, waypoint4)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "rovers-joint-0007",
+      "full": {
+        "ok": false,
+        "pos": 33,
+        "atom": "Atom visible(waypoint6, waypoint4)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "rovers-joint-0007"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-init",
+      "literal": "(at_soil_sample waypoint1)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 17,
+        "atom": "Atom at_soil_sample(waypoint1)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "rovers-joint-0004",
+      "full": {
+        "ok": false,
+        "pos": 17,
+        "atom": "Atom at_soil_sample(waypoint1)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "rovers-joint-0004"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-goal",
+      "literal": "(communicated_soil_data waypoint1)",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 32,
+      "negative_action_count": 32,
+      "negative_true_failure_atom": "Atom communicated_soil_data(waypoint1)"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "negative",
+      "task": "rovers-joint-0004",
+      "full": {
+        "ok": true
+      },
+      "without": {
+        "ok": false,
+        "pos": 32,
+        "atom": "Atom communicated_soil_data(waypoint1)"
+      }
+    },
+    "task": "rovers-joint-0004"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-init",
+      "literal": "(empty rover0store)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 3,
+        "atom": "Atom empty(rover0store)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "rovers-joint-0010",
+      "full": {
+        "ok": false,
+        "pos": 3,
+        "atom": "Atom empty(rover0store)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "rovers-joint-0010"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "extra-goal",
+      "literal": "(can_traverse rover2 waypoint5 waypoint0)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 21,
+        "atom": "Atom can_traverse(rover2, waypoint5, waypoint0)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "rovers-joint-0008",
+      "full": {
+        "ok": false,
+        "pos": 21,
+        "atom": "Atom can_traverse(rover2, waypoint5, waypoint0)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "rovers-joint-0008"
+  }
+]

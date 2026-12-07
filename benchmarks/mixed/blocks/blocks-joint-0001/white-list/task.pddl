@@ -1,0 +1,6 @@
+(define
+  (problem blocks-joint-0001)
+  (:domain BLOCKS)
+  (:objects F D C E B A)
+  (:INIT (CLEAR A) (CLEAR B) (CLEAR E) (CLEAR C) (CLEAR D) (ONTABLE F) (ONTABLE B) (ONTABLE E) (ONTABLE C) (ONTABLE D) (ON A F) (HANDEMPTY))
+  (:goal (and (ON E F) (ON F C) (ON C B) (ON B A) (ON A D))))

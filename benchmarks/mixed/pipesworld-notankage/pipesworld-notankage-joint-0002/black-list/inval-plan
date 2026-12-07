@@ -1,0 +1,7 @@
+(push-unitarypipe s12 b3 a1 a2 b1 rat-a lco)
+(push-unitarypipe s12 b0 a1 a2 b0 oc1b oc1b)
+(push-unitarypipe s13 b2 a1 a3 b2 gasoleo gasoleo)
+(pop-unitarypipe s13 b1 a1 a3 b5 lco oca1)
+(push-unitarypipe s12 b5 a1 a2 b5 oca1 oca1)
+(pop-unitarypipe s12 b1 a1 a2 b4 lco lco)
+; cost = 6 (unit cost)

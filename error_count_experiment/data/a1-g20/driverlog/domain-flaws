@@ -1,0 +1,1 @@
+{"action": "drive-truck", "component": "effPos", "kind": "add-positive-effect", "literal": "(at ?driver ?loc-from)", "negative_action_count": 18, "negative_idx": 18, "negative_true_failure_atom": "Atom at(driver1, s1)", "operation": 1, "predicate": "at", "type": "action_error", "witness": "negative", "witness_preference": "negative", "witness_source_problem": "p10.pddl"}

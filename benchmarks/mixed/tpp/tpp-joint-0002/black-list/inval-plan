@@ -1,0 +1,4 @@
+(unload goods3 truck1 depot1 level0 level0 level0 level1)
+(unload goods2 truck1 depot1 level0 level0 level0 level1)
+(unload goods1 truck1 depot1 level0 level0 level0 level1)
+; cost = 3 (unit cost)

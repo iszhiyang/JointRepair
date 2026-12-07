@@ -1,0 +1,449 @@
+{
+  "domain": "logistics98",
+  "method": "grounding",
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "logistics98-grounding-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package2",
+          "city1-1"
+        ],
+        "negated": false,
+        "pddl": "(at package2 city1-1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "logistics98-grounding-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "in-city",
+        "args": [
+          "city1-2",
+          "city1"
+        ],
+        "negated": false,
+        "pddl": "(in-city city1-2 city1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "logistics98-grounding-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "plane6",
+          "city18-3"
+        ],
+        "negated": false,
+        "pddl": "(at plane6 city18-3)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "logistics98-grounding-0003",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package5",
+          "city7-1"
+        ],
+        "negated": false,
+        "pddl": "(at package5 city7-1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "logistics98-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "airport",
+        "args": [
+          "city4-2"
+        ],
+        "negated": false,
+        "pddl": "(airport city4-2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "logistics98-grounding-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "plane4",
+          "city1-2"
+        ],
+        "negated": false,
+        "pddl": "(at plane4 city1-2)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "logistics98-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "airplane",
+        "args": [
+          "plane4"
+        ],
+        "negated": false,
+        "pddl": "(airplane plane4)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "logistics98-grounding-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "in-city",
+        "args": [
+          "city7-3",
+          "city6"
+        ],
+        "negated": false,
+        "pddl": "(in-city city7-3 city6)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "logistics98-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "city",
+        "args": [
+          "city1"
+        ],
+        "negated": false,
+        "pddl": "(city city1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "logistics98-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "in-city",
+        "args": [
+          "city1-1",
+          "city4"
+        ],
+        "negated": false,
+        "pddl": "(in-city city1-1 city4)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "logistics98-grounding-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package21",
+          "city10-4"
+        ],
+        "negated": false,
+        "pddl": "(at package21 city10-4)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "logistics98-grounding-0009",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package2",
+          "city9-2"
+        ],
+        "negated": false,
+        "pddl": "(at package2 city9-2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "logistics98-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "truck",
+        "args": [
+          "truck10"
+        ],
+        "negated": false,
+        "pddl": "(truck truck10)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "logistics98-grounding-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "truck3",
+          "city1-2"
+        ],
+        "negated": false,
+        "pddl": "(at truck3 city1-2)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "logistics98-grounding-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "truck6",
+          "city1-1"
+        ],
+        "negated": false,
+        "pddl": "(at truck6 city1-1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "logistics98-grounding-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "in-city",
+        "args": [
+          "city1-2",
+          "city1"
+        ],
+        "negated": false,
+        "pddl": "(in-city city1-2 city1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "logistics98-grounding-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "plane6",
+          "city18-3"
+        ],
+        "negated": false,
+        "pddl": "(at plane6 city18-3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "logistics98-grounding-0003",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "truck4",
+          "city4-2"
+        ],
+        "negated": false,
+        "pddl": "(at truck4 city4-2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "logistics98-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "airport",
+        "args": [
+          "city4-2"
+        ],
+        "negated": false,
+        "pddl": "(airport city4-2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "logistics98-grounding-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "plane4",
+          "city1-2"
+        ],
+        "negated": false,
+        "pddl": "(at plane4 city1-2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "logistics98-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "airplane",
+        "args": [
+          "plane4"
+        ],
+        "negated": false,
+        "pddl": "(airplane plane4)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "logistics98-grounding-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "in-city",
+        "args": [
+          "city7-3",
+          "city6"
+        ],
+        "negated": false,
+        "pddl": "(in-city city7-3 city6)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "logistics98-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "city",
+        "args": [
+          "city1"
+        ],
+        "negated": false,
+        "pddl": "(city city1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "logistics98-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "in-city",
+        "args": [
+          "city1-1",
+          "city4"
+        ],
+        "negated": false,
+        "pddl": "(in-city city1-1 city4)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "logistics98-grounding-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package21",
+          "city10-4"
+        ],
+        "negated": false,
+        "pddl": "(at package21 city10-4)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "logistics98-grounding-0009",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "truck10",
+          "city10-2"
+        ],
+        "negated": false,
+        "pddl": "(at truck10 city10-2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "logistics98-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "truck",
+        "args": [
+          "truck10"
+        ],
+        "negated": false,
+        "pddl": "(truck truck10)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "logistics98-grounding-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "truck",
+        "args": [
+          "truck3"
+        ],
+        "negated": false,
+        "pddl": "(truck truck3)"
+      },
+      "operation": -1
+    }
+  ],
+  "seconds": 0.088024
+}

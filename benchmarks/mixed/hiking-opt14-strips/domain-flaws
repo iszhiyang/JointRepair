@@ -1,0 +1,2 @@
+add-positive-effect,drive_tent,next,1,(next ?x2 ?x3)
+delete-negative-effect,put_up,down,-1,

@@ -1,0 +1,38 @@
+[
+  {
+    "task": "rovers-grounding-0002",
+    "reason": "no-natural-replacement-found",
+    "removed_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(can_traverse rover2 waypoint1 waypoint1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 21,
+          "atom": "Atom can_traverse(rover2, waypoint1, waypoint1)"
+        }
+      }
+    ]
+  },
+  {
+    "task": "rovers-grounding-0006",
+    "reason": "no-natural-replacement-found",
+    "removed_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(can_traverse rover3 waypoint6 waypoint6)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 41,
+          "atom": "Atom can_traverse(rover3, waypoint6, waypoint6)"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "miconic",
+    "task": "miconic-joint-0001",
+    "task_dir": "benchmarks/mixed/miconic/miconic-joint-0001",
+    "source_problem": "s3-1.pddl",
+    "positive_plan_length": 13,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(above f0 f1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom above(f0, f1)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "depart",
+        "predicate": "lift-at",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 6,
+        "negative_action_count": 9,
+        "negative_true_failure_atom": "Atom lift-at(f1)",
+        "witness_source_problem": "s3-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "down",
+        "predicate": "floor",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (floor ?f2))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom floor(f0)"
+        },
+        "witness_source_problem": "s8-4.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "miconic",
+    "task": "miconic-joint-0002",
+    "task_dir": "benchmarks/mixed/miconic/miconic-joint-0002",
+    "source_problem": "s8-4.pddl",
+    "positive_plan_length": 31,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(floor f4)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 10,
+          "atom": "Atom floor(f4)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "depart",
+        "predicate": "lift-at",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 6,
+        "negative_action_count": 9,
+        "negative_true_failure_atom": "Atom lift-at(f1)",
+        "witness_source_problem": "s3-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "down",
+        "predicate": "floor",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (floor ?f2))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom floor(f0)"
+        },
+        "witness_source_problem": "s8-4.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 2,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "miconic",
+    "task": "miconic-joint-0003",
+    "task_dir": "benchmarks/mixed/miconic/miconic-joint-0003",
+    "source_problem": "s20-0.pddl",
+    "positive_plan_length": 86,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(above f10 f22)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 41,
+          "atom": "Atom above(f10, f22)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "depart",
+        "predicate": "lift-at",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 6,
+        "negative_action_count": 9,
+        "negative_true_failure_atom": "Atom lift-at(f1)",
+        "witness_source_problem": "s3-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "down",
+        "predicate": "floor",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (floor ?f2))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom floor(f0)"
+        },
+        "witness_source_problem": "s8-4.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "miconic",
+    "task": "miconic-joint-0004",
+    "task_dir": "benchmarks/mixed/miconic/miconic-joint-0004",
+    "source_problem": "s25-3.pddl",
+    "positive_plan_length": 118,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(above f0 f24)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 26,
+          "atom": "Atom above(f0, f24)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "depart",
+        "predicate": "lift-at",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 6,
+        "negative_action_count": 9,
+        "negative_true_failure_atom": "Atom lift-at(f1)",
+        "witness_source_problem": "s3-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "down",
+        "predicate": "floor",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (floor ?f2))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom floor(f0)"
+        },
+        "witness_source_problem": "s8-4.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "miconic",
+    "task": "miconic-joint-0005",
+    "task_dir": "benchmarks/mixed/miconic/miconic-joint-0005",
+    "source_problem": "s20-1.pddl",
+    "positive_plan_length": 89,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(above f13 f24)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 51,
+          "atom": "Atom above(f13, f24)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "depart",
+        "predicate": "lift-at",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 6,
+        "negative_action_count": 9,
+        "negative_true_failure_atom": "Atom lift-at(f1)",
+        "witness_source_problem": "s3-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "down",
+        "predicate": "floor",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (floor ?f2))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom floor(f0)"
+        },
+        "witness_source_problem": "s8-4.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "miconic",
+    "task": "miconic-joint-0006",
+    "task_dir": "benchmarks/mixed/miconic/miconic-joint-0006",
+    "source_problem": "s11-1.pddl",
+    "positive_plan_length": 43,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(floor f11)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom floor(f11)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "depart",
+        "predicate": "lift-at",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 6,
+        "negative_action_count": 9,
+        "negative_true_failure_atom": "Atom lift-at(f1)",
+        "witness_source_problem": "s3-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "down",
+        "predicate": "floor",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (floor ?f2))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom floor(f0)"
+        },
+        "witness_source_problem": "s8-4.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "miconic",
+    "task": "miconic-joint-0007",
+    "task_dir": "benchmarks/mixed/miconic/miconic-joint-0007",
+    "source_problem": "s2-1.pddl",
+    "positive_plan_length": 8,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(origin p0 f0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom origin(p0, f0)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "depart",
+        "predicate": "lift-at",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 6,
+        "negative_action_count": 9,
+        "negative_true_failure_atom": "Atom lift-at(f1)",
+        "witness_source_problem": "s3-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "down",
+        "predicate": "floor",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (floor ?f2))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom floor(f0)"
+        },
+        "witness_source_problem": "s8-4.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "miconic",
+    "task": "miconic-joint-0008",
+    "task_dir": "benchmarks/mixed/miconic/miconic-joint-0008",
+    "source_problem": "s2-4.pddl",
+    "positive_plan_length": 9,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(lift-at f0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom lift-at(f0)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "depart",
+        "predicate": "lift-at",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 6,
+        "negative_action_count": 9,
+        "negative_true_failure_atom": "Atom lift-at(f1)",
+        "witness_source_problem": "s3-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "down",
+        "predicate": "floor",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (floor ?f2))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom floor(f0)"
+        },
+        "witness_source_problem": "s8-4.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "miconic",
+    "task": "miconic-joint-0009",
+    "task_dir": "benchmarks/mixed/miconic/miconic-joint-0009",
+    "source_problem": "s13-0.pddl",
+    "positive_plan_length": 60,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(lift-at f0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom lift-at(f0)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "depart",
+        "predicate": "lift-at",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 6,
+        "negative_action_count": 9,
+        "negative_true_failure_atom": "Atom lift-at(f1)",
+        "witness_source_problem": "s3-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "down",
+        "predicate": "floor",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (floor ?f2))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom floor(f0)"
+        },
+        "witness_source_problem": "s8-4.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "miconic",
+    "task": "miconic-joint-0010",
+    "task_dir": "benchmarks/mixed/miconic/miconic-joint-0010",
+    "source_problem": "s30-4.pddl",
+    "positive_plan_length": 141,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(above f20 f35)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 61,
+          "atom": "Atom above(f20, f35)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "depart",
+        "predicate": "lift-at",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 6,
+        "negative_action_count": 9,
+        "negative_true_failure_atom": "Atom lift-at(f1)",
+        "witness_source_problem": "s3-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "down",
+        "predicate": "floor",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (floor ?f2))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom floor(f0)"
+        },
+        "witness_source_problem": "s8-4.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  }
+]

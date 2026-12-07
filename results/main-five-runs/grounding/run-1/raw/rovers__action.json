@@ -1,0 +1,180 @@
+{
+  "domain": "rovers",
+  "method": "action",
+  "status": "no_solution",
+  "truth": [
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "rovers-grounding-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "communicated_soil_data",
+        "args": [
+          "waypoint3"
+        ],
+        "negated": false,
+        "pddl": "(communicated_soil_data waypoint3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "rovers-grounding-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "empty",
+        "args": [
+          "rover0store"
+        ],
+        "negated": false,
+        "pddl": "(empty rover0store)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "rovers-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at_soil_sample",
+        "args": [
+          "waypoint6"
+        ],
+        "negated": false,
+        "pddl": "(at_soil_sample waypoint6)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "rovers-grounding-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "can_traverse",
+        "args": [
+          "rover2",
+          "waypoint1",
+          "waypoint2"
+        ],
+        "negated": false,
+        "pddl": "(can_traverse rover2 waypoint1 waypoint2)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "rovers-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "empty",
+        "args": [
+          "rover0store"
+        ],
+        "negated": false,
+        "pddl": "(empty rover0store)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "rovers-grounding-0007",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "communicated_image_data",
+        "args": [
+          "objective0",
+          "colour"
+        ],
+        "negated": false,
+        "pddl": "(communicated_image_data objective0 colour)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "rovers-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "calibration_target",
+        "args": [
+          "camera1",
+          "objective0"
+        ],
+        "negated": false,
+        "pddl": "(calibration_target camera1 objective0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "rovers-grounding-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "empty",
+        "args": [
+          "rover1store"
+        ],
+        "negated": false,
+        "pddl": "(empty rover1store)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "rovers-grounding-0009",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "communicated_rock_data",
+        "args": [
+          "waypoint35"
+        ],
+        "negated": false,
+        "pddl": "(communicated_rock_data waypoint35)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "rovers-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "visible",
+        "args": [
+          "waypoint51",
+          "waypoint1"
+        ],
+        "negated": false,
+        "pddl": "(visible waypoint51 waypoint1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "rovers-grounding-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "rover3",
+          "waypoint6"
+        ],
+        "negated": false,
+        "pddl": "(at rover3 waypoint6)"
+      },
+      "operation": -1
+    }
+  ],
+  "error": "MaxSATNoSolutionError('No MaxSAT model found; the repair constraints may be unsatisfiable')",
+  "seconds": 3.190574
+}

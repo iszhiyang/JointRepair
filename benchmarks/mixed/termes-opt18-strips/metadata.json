@@ -1,0 +1,602 @@
+[
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "termes-opt18-strips",
+    "task": "termes-opt18-strips-joint-0001",
+    "task_dir": "benchmarks/mixed/termes-opt18-strips/termes-opt18-strips-joint-0001",
+    "source_problem": "p02.pddl",
+    "positive_plan_length": 104,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(height pos-1-2 n0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 47,
+          "atom": "Atom height(pos-1-2, n0)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "remove-block",
+        "predicate": "is-depot",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(is-depot ?rpos)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 23,
+          "atom": "Atom is-depot(pos-3-0)"
+        },
+        "witness_source_problem": "p02.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "place-block",
+        "predicate": "height",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 19,
+        "negative_action_count": 120,
+        "negative_true_failure_atom": "Atom height(pos-3-1, n0)",
+        "witness_source_problem": "p17.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 7,
+    "positive_witnesses": 2,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "termes-opt18-strips",
+    "task": "termes-opt18-strips-joint-0002",
+    "task_dir": "benchmarks/mixed/termes-opt18-strips/termes-opt18-strips-joint-0002",
+    "source_problem": "p17.pddl",
+    "positive_plan_length": 278,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(height pos-0-1 n2)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 278,
+          "atom": "Atom height(pos-0-1, n2)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "remove-block",
+        "predicate": "is-depot",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(is-depot ?rpos)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 23,
+          "atom": "Atom is-depot(pos-3-0)"
+        },
+        "witness_source_problem": "p02.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "place-block",
+        "predicate": "height",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 19,
+        "negative_action_count": 120,
+        "negative_true_failure_atom": "Atom height(pos-3-1, n0)",
+        "witness_source_problem": "p17.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 7,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "termes-opt18-strips",
+    "task": "termes-opt18-strips-joint-0003",
+    "task_dir": "benchmarks/mixed/termes-opt18-strips/termes-opt18-strips-joint-0003",
+    "source_problem": "p11.pddl",
+    "positive_plan_length": 120,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(height pos-3-1 n0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 9,
+          "atom": "Atom height(pos-3-1, n0)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "remove-block",
+        "predicate": "is-depot",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(is-depot ?rpos)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 23,
+          "atom": "Atom is-depot(pos-3-0)"
+        },
+        "witness_source_problem": "p02.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "place-block",
+        "predicate": "height",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 19,
+        "negative_action_count": 120,
+        "negative_true_failure_atom": "Atom height(pos-3-1, n0)",
+        "witness_source_problem": "p17.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 7,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "termes-opt18-strips",
+    "task": "termes-opt18-strips-joint-0004",
+    "task_dir": "benchmarks/mixed/termes-opt18-strips/termes-opt18-strips-joint-0004",
+    "source_problem": "p01.pddl",
+    "positive_plan_length": 74,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(height pos-1-1 n0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 2,
+          "atom": "Atom height(pos-1-1, n0)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "remove-block",
+        "predicate": "is-depot",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(is-depot ?rpos)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 23,
+          "atom": "Atom is-depot(pos-3-0)"
+        },
+        "witness_source_problem": "p02.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "place-block",
+        "predicate": "height",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 19,
+        "negative_action_count": 120,
+        "negative_true_failure_atom": "Atom height(pos-3-1, n0)",
+        "witness_source_problem": "p17.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 7,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "termes-opt18-strips",
+    "task": "termes-opt18-strips-joint-0005",
+    "task_dir": "benchmarks/mixed/termes-opt18-strips/termes-opt18-strips-joint-0005",
+    "source_problem": "p18.pddl",
+    "positive_plan_length": 136,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(at pos-2-0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom at(pos-2-0)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "remove-block",
+        "predicate": "is-depot",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(is-depot ?rpos)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 23,
+          "atom": "Atom is-depot(pos-3-0)"
+        },
+        "witness_source_problem": "p02.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "place-block",
+        "predicate": "height",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 19,
+        "negative_action_count": 120,
+        "negative_true_failure_atom": "Atom height(pos-3-1, n0)",
+        "witness_source_problem": "p17.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 7,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "termes-opt18-strips",
+    "task": "termes-opt18-strips-joint-0006",
+    "task_dir": "benchmarks/mixed/termes-opt18-strips/termes-opt18-strips-joint-0006",
+    "source_problem": "p03.pddl",
+    "positive_plan_length": 84,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(neighbor pos-0-0 pos-3-1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 84,
+          "atom": "Atom neighbor(pos-0-0, pos-3-1)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "remove-block",
+        "predicate": "is-depot",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(is-depot ?rpos)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 23,
+          "atom": "Atom is-depot(pos-3-0)"
+        },
+        "witness_source_problem": "p02.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "place-block",
+        "predicate": "height",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 19,
+        "negative_action_count": 120,
+        "negative_true_failure_atom": "Atom height(pos-3-1, n0)",
+        "witness_source_problem": "p17.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 7,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "termes-opt18-strips",
+    "task": "termes-opt18-strips-joint-0007",
+    "task_dir": "benchmarks/mixed/termes-opt18-strips/termes-opt18-strips-joint-0007",
+    "source_problem": "p13.pddl",
+    "positive_plan_length": 198,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(height pos-1-2 n0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 66,
+          "atom": "Atom height(pos-1-2, n0)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "remove-block",
+        "predicate": "is-depot",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(is-depot ?rpos)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 23,
+          "atom": "Atom is-depot(pos-3-0)"
+        },
+        "witness_source_problem": "p02.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "place-block",
+        "predicate": "height",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 19,
+        "negative_action_count": 120,
+        "negative_true_failure_atom": "Atom height(pos-3-1, n0)",
+        "witness_source_problem": "p17.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 7,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "termes-opt18-strips",
+    "task": "termes-opt18-strips-joint-0008",
+    "task_dir": "benchmarks/mixed/termes-opt18-strips/termes-opt18-strips-joint-0008",
+    "source_problem": "p12.pddl",
+    "positive_plan_length": 226,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(height pos-3-0 n0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 42,
+          "atom": "Atom height(pos-3-0, n0)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "remove-block",
+        "predicate": "is-depot",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(is-depot ?rpos)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 23,
+          "atom": "Atom is-depot(pos-3-0)"
+        },
+        "witness_source_problem": "p02.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "place-block",
+        "predicate": "height",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 19,
+        "negative_action_count": 120,
+        "negative_true_failure_atom": "Atom height(pos-3-1, n0)",
+        "witness_source_problem": "p17.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 7,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "termes-opt18-strips",
+    "task": "termes-opt18-strips-joint-0009",
+    "task_dir": "benchmarks/mixed/termes-opt18-strips/termes-opt18-strips-joint-0009",
+    "source_problem": "p04.pddl",
+    "positive_plan_length": 286,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(height pos-3-0 n0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 2,
+          "atom": "Atom height(pos-3-0, n0)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "remove-block",
+        "predicate": "is-depot",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(is-depot ?rpos)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 23,
+          "atom": "Atom is-depot(pos-3-0)"
+        },
+        "witness_source_problem": "p02.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "place-block",
+        "predicate": "height",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 19,
+        "negative_action_count": 120,
+        "negative_true_failure_atom": "Atom height(pos-3-1, n0)",
+        "witness_source_problem": "p17.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 7,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "termes-opt18-strips",
+    "task": "termes-opt18-strips-joint-0010",
+    "task_dir": "benchmarks/mixed/termes-opt18-strips/termes-opt18-strips-joint-0010",
+    "source_problem": "p14.pddl",
+    "positive_plan_length": 252,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(neighbor pos-3-1 pos-2-2)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 252,
+          "atom": "Atom neighbor(pos-3-1, pos-2-2)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "remove-block",
+        "predicate": "is-depot",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(is-depot ?rpos)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 23,
+          "atom": "Atom is-depot(pos-3-0)"
+        },
+        "witness_source_problem": "p02.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "place-block",
+        "predicate": "height",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 19,
+        "negative_action_count": 120,
+        "negative_true_failure_atom": "Atom height(pos-3-1, n0)",
+        "witness_source_problem": "p17.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 7,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  }
+]

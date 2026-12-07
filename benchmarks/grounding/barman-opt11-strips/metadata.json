@@ -1,0 +1,304 @@
+[
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "barman-opt11-strips",
+    "task": "barman-opt11-strips-grounding-0001",
+    "task_dir": "benchmarks/grounding/barman-opt11-strips/barman-opt11-strips-grounding-0001",
+    "source_problem": "pfile02-005.pddl",
+    "positive_plan_length": 68,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(dispenses dispenser1 ingredient1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom dispenses(dispenser1, ingredient1)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(contains shot2 cocktail2)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 50,
+        "negative_action_count": 50,
+        "negative_true_failure_atom": "Atom contains(shot2, cocktail2)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 12,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "barman-opt11-strips",
+    "task": "barman-opt11-strips-grounding-0003",
+    "task_dir": "benchmarks/grounding/barman-opt11-strips/barman-opt11-strips-grounding-0003",
+    "source_problem": "pfile02-008.pddl",
+    "positive_plan_length": 77,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(cocktail-part1 cocktail2 ingredient1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 75,
+          "atom": "Atom cocktail-part1(cocktail2, ingredient1)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(contains shot1 cocktail2)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 44,
+        "negative_action_count": 44,
+        "negative_true_failure_atom": "Atom contains(shot1, cocktail2)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 12,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "barman-opt11-strips",
+    "task": "barman-opt11-strips-grounding-0004",
+    "task_dir": "benchmarks/grounding/barman-opt11-strips/barman-opt11-strips-grounding-0004",
+    "source_problem": "pfile03-012.pddl",
+    "positive_plan_length": 97,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(contains shot4 cocktail1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 97,
+          "atom": "Atom contains(shot4, cocktail1)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(contains shot4 cocktail2)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 100,
+        "negative_action_count": 100,
+        "negative_true_failure_atom": "Atom contains(shot4, cocktail2)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 12,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "barman-opt11-strips",
+    "task": "barman-opt11-strips-grounding-0005",
+    "task_dir": "benchmarks/grounding/barman-opt11-strips/barman-opt11-strips-grounding-0005",
+    "source_problem": "pfile01-002.pddl",
+    "positive_plan_length": 57,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(clean shaker1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 2,
+          "atom": "Atom clean(shaker1)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 12,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "barman-opt11-strips",
+    "task": "barman-opt11-strips-grounding-0006",
+    "task_dir": "benchmarks/grounding/barman-opt11-strips/barman-opt11-strips-grounding-0006",
+    "source_problem": "pfile02-006.pddl",
+    "positive_plan_length": 77,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(used shot5 ingredient3)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 77,
+          "atom": "Atom used(shot5, ingredient3)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 12,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "barman-opt11-strips",
+    "task": "barman-opt11-strips-grounding-0007",
+    "task_dir": "benchmarks/grounding/barman-opt11-strips/barman-opt11-strips-grounding-0007",
+    "source_problem": "pfile02-007.pddl",
+    "positive_plan_length": 90,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(empty shot5)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 18,
+          "atom": "Atom empty(shot5)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(contains shot4 cocktail1)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 71,
+        "negative_action_count": 71,
+        "negative_true_failure_atom": "Atom contains(shot4, cocktail1)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 12,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "barman-opt11-strips",
+    "task": "barman-opt11-strips-grounding-0008",
+    "task_dir": "benchmarks/grounding/barman-opt11-strips/barman-opt11-strips-grounding-0008",
+    "source_problem": "pfile01-004.pddl",
+    "positive_plan_length": 57,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(ontable shaker1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 57,
+          "atom": "Atom ontable(shaker1)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(contains shot3 cocktail3)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 30,
+        "negative_action_count": 30,
+        "negative_true_failure_atom": "Atom contains(shot3, cocktail3)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 12,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "barman-opt11-strips",
+    "task": "barman-opt11-strips-grounding-0009",
+    "task_dir": "benchmarks/grounding/barman-opt11-strips/barman-opt11-strips-grounding-0009",
+    "source_problem": "pfile04-013.pddl",
+    "positive_plan_length": 106,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(clean shot1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 20,
+          "atom": "Atom clean(shot1)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 12,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "barman-opt11-strips",
+    "task": "barman-opt11-strips-grounding-0010",
+    "task_dir": "benchmarks/grounding/barman-opt11-strips/barman-opt11-strips-grounding-0010",
+    "source_problem": "pfile04-015.pddl",
+    "positive_plan_length": 118,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(contains shot8 cocktail6)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 118,
+          "atom": "Atom contains(shot8, cocktail6)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 12,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  }
+]

@@ -1,0 +1,425 @@
+{
+  "domain": "miconic",
+  "config": "lambda-15",
+  "cost_model": {
+    "name": "lambda-15",
+    "kind": "fixed",
+    "lambda": "15"
+  },
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "depart",
+      "component": "precPos",
+      "atom": {
+        "predicate": "lift-at",
+        "args": [
+          "?f"
+        ],
+        "negated": false,
+        "pddl": "(lift-at ?f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "down",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "floor",
+        "args": [
+          "?f2"
+        ],
+        "negated": true,
+        "pddl": "(not (floor ?f2))"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-joint-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "f0",
+          "f1"
+        ],
+        "negated": false,
+        "pddl": "(above f0 f1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-joint-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "floor",
+        "args": [
+          "f4"
+        ],
+        "negated": false,
+        "pddl": "(floor f4)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "f10",
+          "f22"
+        ],
+        "negated": false,
+        "pddl": "(above f10 f22)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-joint-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "f0",
+          "f24"
+        ],
+        "negated": false,
+        "pddl": "(above f0 f24)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "f13",
+          "f24"
+        ],
+        "negated": false,
+        "pddl": "(above f13 f24)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-joint-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "floor",
+        "args": [
+          "f11"
+        ],
+        "negated": false,
+        "pddl": "(floor f11)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "origin",
+        "args": [
+          "p0",
+          "f0"
+        ],
+        "negated": false,
+        "pddl": "(origin p0 f0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-joint-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "lift-at",
+        "args": [
+          "f0"
+        ],
+        "negated": false,
+        "pddl": "(lift-at f0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "lift-at",
+        "args": [
+          "f0"
+        ],
+        "negated": false,
+        "pddl": "(lift-at f0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-joint-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "f20",
+          "f35"
+        ],
+        "negated": false,
+        "pddl": "(above f20 f35)"
+      },
+      "operation": 1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-joint-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "f0",
+          "f1"
+        ],
+        "negated": false,
+        "pddl": "(above f0 f1)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-joint-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "f0",
+          "f24"
+        ],
+        "negated": false,
+        "pddl": "(above f0 f24)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-joint-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "lift-at",
+        "args": [
+          "f0"
+        ],
+        "negated": false,
+        "pddl": "(lift-at f0)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "lift-at",
+        "args": [
+          "f0"
+        ],
+        "negated": false,
+        "pddl": "(lift-at f0)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "f10",
+          "f22"
+        ],
+        "negated": false,
+        "pddl": "(above f10 f22)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-joint-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "floor",
+        "args": [
+          "f11"
+        ],
+        "negated": false,
+        "pddl": "(floor f11)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "f13",
+          "f24"
+        ],
+        "negated": false,
+        "pddl": "(above f13 f24)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-joint-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "f20",
+          "f35"
+        ],
+        "negated": false,
+        "pddl": "(above f20 f35)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-joint-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "floor",
+        "args": [
+          "f4"
+        ],
+        "negated": false,
+        "pddl": "(floor f4)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "miconic-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "origin",
+        "args": [
+          "p0",
+          "f0"
+        ],
+        "negated": false,
+        "pddl": "(origin p0 f0)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "depart",
+      "component": "precPos",
+      "atom": {
+        "predicate": "lift-at",
+        "args": [
+          "?f"
+        ],
+        "negated": false,
+        "pddl": "(lift-at ?f)"
+      },
+      "operation": 1,
+      "cost": 15.0,
+      "affected_ground_actions": 134
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "down",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "floor",
+        "args": [
+          "?f2"
+        ],
+        "negated": true,
+        "pddl": "(not (floor ?f2))"
+      },
+      "operation": -1,
+      "cost": 15.0,
+      "affected_ground_actions": 166
+    }
+  ],
+  "repair_count": 12,
+  "action_edits": 2,
+  "grounding_edits": 10,
+  "total_repair_cost": 40.0,
+  "evidence_scope": {
+    "up": 153,
+    "board": 134,
+    "down": 166,
+    "depart": 134
+  },
+  "trusted_plan_preservation": {
+    "total": 10,
+    "preserved": 10
+  },
+  "seconds": 1.326124
+}

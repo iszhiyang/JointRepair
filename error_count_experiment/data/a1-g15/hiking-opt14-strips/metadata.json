@@ -1,0 +1,464 @@
+[
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "hiking-opt14-strips",
+    "task": "hiking-opt14-strips-joint-0001",
+    "task_dir": "error_count_experiment/data/a1-g15/hiking-opt14-strips/hiking-opt14-strips-joint-0001",
+    "source_problem": "ptesting-2-2-4.pddl",
+    "positive_plan_length": 28,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(walked couple1 place3)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 14,
+        "negative_action_count": 14,
+        "negative_true_failure_atom": "Atom walked(couple1, place3)"
+      },
+      {
+        "kind": "extra-init",
+        "literal": "(at_tent tent0 place3)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 8,
+        "negative_action_count": 9,
+        "negative_true_failure_atom": "Atom at_tent(tent0, place3)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "drive_tent",
+        "predicate": "next",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(next ?x2 ?x3)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom next(place0, place3)",
+        "witness_source_problem": "ptesting-2-2-4.pddl"
+      }
+    ],
+    "positive_witnesses": 0,
+    "negative_witnesses": 3
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "hiking-opt14-strips",
+    "task": "hiking-opt14-strips-joint-0002",
+    "task_dir": "error_count_experiment/data/a1-g15/hiking-opt14-strips/hiking-opt14-strips-joint-0002",
+    "source_problem": "ptesting-2-3-7.pddl",
+    "positive_plan_length": 62,
+    "accepted_errors": [
+      {
+        "kind": "extra-init",
+        "literal": "(walked couple0 place2)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 8,
+        "negative_action_count": 57,
+        "negative_true_failure_atom": "Atom walked(couple0, place2)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "drive_tent",
+        "predicate": "next",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(next ?x2 ?x3)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom next(place0, place3)",
+        "witness_source_problem": "ptesting-2-2-4.pddl"
+      }
+    ],
+    "positive_witnesses": 0,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "hiking-opt14-strips",
+    "task": "hiking-opt14-strips-joint-0003",
+    "task_dir": "error_count_experiment/data/a1-g15/hiking-opt14-strips/hiking-opt14-strips-joint-0003",
+    "source_problem": "ptesting-2-2-3.pddl",
+    "positive_plan_length": 12,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(at_person guy0 place0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom at_person(guy0, place0)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(walked couple0 place2)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 7,
+        "negative_action_count": 7,
+        "negative_true_failure_atom": "Atom walked(couple0, place2)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "drive_tent",
+        "predicate": "next",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(next ?x2 ?x3)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom next(place0, place3)",
+        "witness_source_problem": "ptesting-2-2-4.pddl"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "hiking-opt14-strips",
+    "task": "hiking-opt14-strips-joint-0004",
+    "task_dir": "error_count_experiment/data/a1-g15/hiking-opt14-strips/hiking-opt14-strips-joint-0004",
+    "source_problem": "ptesting-2-3-4.pddl",
+    "positive_plan_length": 33,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(at_person girl0 place0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 33,
+          "atom": "Atom at_person(girl0, place0)"
+        }
+      },
+      {
+        "kind": "extra-init",
+        "literal": "(at_person girl0 place1)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 40,
+        "negative_true_failure_atom": "Atom at_person(girl0, place1)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "drive_tent",
+        "predicate": "next",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(next ?x2 ?x3)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom next(place0, place3)",
+        "witness_source_problem": "ptesting-2-2-4.pddl"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "hiking-opt14-strips",
+    "task": "hiking-opt14-strips-joint-0005",
+    "task_dir": "error_count_experiment/data/a1-g15/hiking-opt14-strips/hiking-opt14-strips-joint-0005",
+    "source_problem": "ptesting-2-4-5.pddl",
+    "positive_plan_length": 45,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(walked couple0 place4)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 15,
+        "negative_action_count": 15,
+        "negative_true_failure_atom": "Atom walked(couple0, place4)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "drive_tent",
+        "predicate": "next",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(next ?x2 ?x3)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom next(place0, place3)",
+        "witness_source_problem": "ptesting-2-2-4.pddl"
+      }
+    ],
+    "positive_witnesses": 0,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "hiking-opt14-strips",
+    "task": "hiking-opt14-strips-joint-0006",
+    "task_dir": "error_count_experiment/data/a1-g15/hiking-opt14-strips/hiking-opt14-strips-joint-0006",
+    "source_problem": "ptesting-2-2-5.pddl",
+    "positive_plan_length": 41,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(walked couple1 place4)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 22,
+        "negative_action_count": 22,
+        "negative_true_failure_atom": "Atom walked(couple1, place4)"
+      },
+      {
+        "kind": "extra-init",
+        "literal": "(partners couple0 guy1 girl0)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 8,
+        "negative_action_count": 22,
+        "negative_true_failure_atom": "Atom partners(couple0, guy1, girl0)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "drive_tent",
+        "predicate": "next",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(next ?x2 ?x3)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom next(place0, place3)",
+        "witness_source_problem": "ptesting-2-2-4.pddl"
+      }
+    ],
+    "positive_witnesses": 0,
+    "negative_witnesses": 2
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "hiking-opt14-strips",
+    "task": "hiking-opt14-strips-joint-0007",
+    "task_dir": "error_count_experiment/data/a1-g15/hiking-opt14-strips/hiking-opt14-strips-joint-0007",
+    "source_problem": "ptesting-2-2-7.pddl",
+    "positive_plan_length": 64,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(partners couple1 guy1 girl1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom partners(couple1, guy1, girl1)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(walked couple1 place6)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 37,
+        "negative_action_count": 37,
+        "negative_true_failure_atom": "Atom walked(couple1, place6)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "drive_tent",
+        "predicate": "next",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(next ?x2 ?x3)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom next(place0, place3)",
+        "witness_source_problem": "ptesting-2-2-4.pddl"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "hiking-opt14-strips",
+    "task": "hiking-opt14-strips-joint-0008",
+    "task_dir": "error_count_experiment/data/a1-g15/hiking-opt14-strips/hiking-opt14-strips-joint-0008",
+    "source_problem": "ptesting-2-3-5.pddl",
+    "positive_plan_length": 50,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(partners couple0 guy1 girl1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 50,
+          "atom": "Atom partners(couple0, guy1, girl1)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "drive_tent",
+        "predicate": "next",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(next ?x2 ?x3)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom next(place0, place3)",
+        "witness_source_problem": "ptesting-2-2-4.pddl"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "hiking-opt14-strips",
+    "task": "hiking-opt14-strips-joint-0009",
+    "task_dir": "error_count_experiment/data/a1-g15/hiking-opt14-strips/hiking-opt14-strips-joint-0009",
+    "source_problem": "ptesting-2-4-7.pddl",
+    "positive_plan_length": 64,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(at_person guy1 place0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 5,
+          "atom": "Atom at_person(guy1, place0)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "drive_tent",
+        "predicate": "next",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(next ?x2 ?x3)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom next(place0, place3)",
+        "witness_source_problem": "ptesting-2-2-4.pddl"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "hiking-opt14-strips",
+    "task": "hiking-opt14-strips-joint-0010",
+    "task_dir": "error_count_experiment/data/a1-g15/hiking-opt14-strips/hiking-opt14-strips-joint-0010",
+    "source_problem": "ptesting-2-4-3.pddl",
+    "positive_plan_length": 10,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(partners couple1 guy0 girl1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 10,
+          "atom": "Atom partners(couple1, guy0, girl1)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "drive_tent",
+        "predicate": "next",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(next ?x2 ?x3)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom next(place0, place3)",
+        "witness_source_problem": "ptesting-2-2-4.pddl"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  }
+]

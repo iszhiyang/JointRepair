@@ -1,0 +1,250 @@
+{
+  "domain": "elevators-opt08-strips",
+  "method": "joint",
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "board",
+      "component": "precPos",
+      "atom": {
+        "predicate": "lift-at",
+        "args": [
+          "?lift",
+          "?f"
+        ],
+        "negated": false,
+        "pddl": "(lift-at ?lift ?f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "move-down-fast",
+      "component": "precPos",
+      "atom": {
+        "predicate": "passengers",
+        "args": [
+          "?lift",
+          "?f1"
+        ],
+        "negated": false,
+        "pddl": "(passengers ?lift ?f1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "move-down-slow",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "lift-at",
+        "args": [
+          "?lift",
+          "?f1"
+        ],
+        "negated": true,
+        "pddl": "(not (lift-at ?lift ?f1))"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "move-down-slow",
+      "component": "effPos",
+      "atom": {
+        "predicate": "next",
+        "args": [
+          "?f2",
+          "?f1"
+        ],
+        "negated": false,
+        "pddl": "(next ?f2 ?f1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "move-up-fast",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "?f1",
+          "?f2"
+        ],
+        "negated": true,
+        "pddl": "(not (above ?f1 ?f2))"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "move-up-fast",
+      "component": "effPos",
+      "atom": {
+        "predicate": "lift-at",
+        "args": [
+          "?lift",
+          "?f2"
+        ],
+        "negated": false,
+        "pddl": "(lift-at ?lift ?f2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "elevators-opt08-strips-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "can-hold",
+        "args": [
+          "slow0-0",
+          "n2"
+        ],
+        "negated": false,
+        "pddl": "(can-hold slow0-0 n2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "elevators-opt08-strips-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "n3",
+          "n6"
+        ],
+        "negated": false,
+        "pddl": "(above n3 n6)"
+      },
+      "operation": 1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "board",
+      "component": "precPos",
+      "atom": {
+        "predicate": "can-hold",
+        "args": [
+          "?lift",
+          "?n2"
+        ],
+        "negated": false,
+        "pddl": "(can-hold ?lift ?n2)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "move-down-fast",
+      "component": "precPos",
+      "atom": {
+        "predicate": "passengers",
+        "args": [
+          "?lift",
+          "?f1"
+        ],
+        "negated": false,
+        "pddl": "(passengers ?lift ?f1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "move-down-slow",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "lift-at",
+        "args": [
+          "?lift",
+          "?f1"
+        ],
+        "negated": true,
+        "pddl": "(not (lift-at ?lift ?f1))"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "move-down-slow",
+      "component": "effPos",
+      "atom": {
+        "predicate": "next",
+        "args": [
+          "?f2",
+          "?f1"
+        ],
+        "negated": false,
+        "pddl": "(next ?f2 ?f1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "move-up-fast",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "?f1",
+          "?f2"
+        ],
+        "negated": true,
+        "pddl": "(not (above ?f1 ?f2))"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "move-up-fast",
+      "component": "effPos",
+      "atom": {
+        "predicate": "lift-at",
+        "args": [
+          "?lift",
+          "?f2"
+        ],
+        "negated": false,
+        "pddl": "(lift-at ?lift ?f2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "elevators-opt08-strips-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "n3",
+          "n6"
+        ],
+        "negated": false,
+        "pddl": "(above n3 n6)"
+      },
+      "operation": 1
+    }
+  ],
+  "seconds": 1.013703
+}

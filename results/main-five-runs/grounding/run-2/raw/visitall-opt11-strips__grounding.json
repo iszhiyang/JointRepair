@@ -1,0 +1,362 @@
+{
+  "domain": "visitall-opt11-strips",
+  "method": "grounding",
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "visitall-opt11-strips-grounding-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "loc-x0-y1",
+          "loc-x0-y0"
+        ],
+        "negated": false,
+        "pddl": "(connected loc-x0-y1 loc-x0-y0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "visitall-opt11-strips-grounding-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "loc-x1-y2",
+          "loc-x2-y0"
+        ],
+        "negated": false,
+        "pddl": "(connected loc-x1-y2 loc-x2-y0)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "visitall-opt11-strips-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "loc-x2-y1",
+          "loc-x1-y1"
+        ],
+        "negated": false,
+        "pddl": "(connected loc-x2-y1 loc-x1-y1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "visitall-opt11-strips-grounding-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "loc-x3-y1",
+          "loc-x0-y1"
+        ],
+        "negated": false,
+        "pddl": "(connected loc-x3-y1 loc-x0-y1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "visitall-opt11-strips-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "loc-x1-y5",
+          "loc-x1-y6"
+        ],
+        "negated": false,
+        "pddl": "(connected loc-x1-y5 loc-x1-y6)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "visitall-opt11-strips-grounding-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "loc-x3-y0",
+          "loc-x4-y4"
+        ],
+        "negated": false,
+        "pddl": "(connected loc-x3-y0 loc-x4-y4)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "visitall-opt11-strips-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "loc-x0-y2",
+          "loc-x3-y4"
+        ],
+        "negated": false,
+        "pddl": "(connected loc-x0-y2 loc-x3-y4)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "visitall-opt11-strips-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "loc-x1-y2",
+          "loc-x0-y2"
+        ],
+        "negated": false,
+        "pddl": "(connected loc-x1-y2 loc-x0-y2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "visitall-opt11-strips-grounding-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "loc-x1-y1",
+          "loc-x0-y1"
+        ],
+        "negated": false,
+        "pddl": "(connected loc-x1-y1 loc-x0-y1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "visitall-opt11-strips-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "loc-x1-y3",
+          "loc-x0-y3"
+        ],
+        "negated": false,
+        "pddl": "(connected loc-x1-y3 loc-x0-y3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "visitall-opt11-strips-grounding-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "loc-x2-y2",
+          "loc-x4-y5"
+        ],
+        "negated": false,
+        "pddl": "(connected loc-x2-y2 loc-x4-y5)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "visitall-opt11-strips-grounding-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "loc-x0-y1",
+          "loc-x0-y0"
+        ],
+        "negated": false,
+        "pddl": "(connected loc-x0-y1 loc-x0-y0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "visitall-opt11-strips-grounding-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "loc-x1-y2",
+          "loc-x2-y0"
+        ],
+        "negated": false,
+        "pddl": "(connected loc-x1-y2 loc-x2-y0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "visitall-opt11-strips-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "loc-x2-y1",
+          "loc-x1-y1"
+        ],
+        "negated": false,
+        "pddl": "(connected loc-x2-y1 loc-x1-y1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "visitall-opt11-strips-grounding-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "loc-x3-y1",
+          "loc-x0-y1"
+        ],
+        "negated": false,
+        "pddl": "(connected loc-x3-y1 loc-x0-y1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "visitall-opt11-strips-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "loc-x1-y5",
+          "loc-x1-y6"
+        ],
+        "negated": false,
+        "pddl": "(connected loc-x1-y5 loc-x1-y6)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "visitall-opt11-strips-grounding-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "loc-x3-y0",
+          "loc-x4-y4"
+        ],
+        "negated": false,
+        "pddl": "(connected loc-x3-y0 loc-x4-y4)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "visitall-opt11-strips-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "loc-x0-y2",
+          "loc-x3-y4"
+        ],
+        "negated": false,
+        "pddl": "(connected loc-x0-y2 loc-x3-y4)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "visitall-opt11-strips-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "loc-x1-y2",
+          "loc-x0-y2"
+        ],
+        "negated": false,
+        "pddl": "(connected loc-x1-y2 loc-x0-y2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "visitall-opt11-strips-grounding-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "loc-x1-y1",
+          "loc-x0-y1"
+        ],
+        "negated": false,
+        "pddl": "(connected loc-x1-y1 loc-x0-y1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "visitall-opt11-strips-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "loc-x1-y3",
+          "loc-x0-y3"
+        ],
+        "negated": false,
+        "pddl": "(connected loc-x1-y3 loc-x0-y3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "visitall-opt11-strips-grounding-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "loc-x2-y2",
+          "loc-x4-y5"
+        ],
+        "negated": false,
+        "pddl": "(connected loc-x2-y2 loc-x4-y5)"
+      },
+      "operation": 1
+    }
+  ],
+  "seconds": 0.030781
+}

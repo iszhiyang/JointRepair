@@ -1,0 +1,4 @@
+method,domains,ok,timeout,no_solution,error,solved_rate,truth_edits,returned_edits,exact_edits,precision,recall,action_returned,action_exact,action_precision,action_recall,grounding_returned,grounding_exact,grounding_precision,grounding_recall,mean_seconds_all_domains
+action,5,0,0,5,0,0.0,80,0,0,,0.0,0,0,,0.0,0,0,,0.0,0.4981517999999999
+grounding,5,1,0,4,0,0.2,80,16,12,0.75,0.15,0,0,,0.0,16,12,0.75,0.16,0.08539079999999999
+joint,5,4,1,0,0,0.8,80,57,29,0.5087719298245614,0.3625,15,2,0.13333333333333333,0.4,42,27,0.6428571428571429,0.36,74.619449

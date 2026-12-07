@@ -1,0 +1,87 @@
+[
+  {
+    "scope": "action",
+    "error": {
+      "type": "action_error",
+      "kind": "add-positive-effect",
+      "action": "drive_tent",
+      "predicate": "next",
+      "component": "effPos",
+      "operation": 1,
+      "literal": "(next ?x2 ?x3)",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 3,
+      "negative_action_count": 6,
+      "negative_true_failure_atom": "Atom next(place0, place3)",
+      "witness_source_problem": "ptesting-2-2-4.pddl"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "negative",
+      "task": "hiking-opt14-strips-joint-0001",
+      "full": {
+        "ok": true
+      },
+      "without": {
+        "ok": false,
+        "pos": 3,
+        "atom": "Atom next(place0, place3)"
+      }
+    }
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-goal",
+      "literal": "(walked couple1 place3)",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 14,
+      "negative_action_count": 14,
+      "negative_true_failure_atom": "Atom walked(couple1, place3)"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "negative",
+      "task": "hiking-opt14-strips-joint-0001",
+      "full": {
+        "ok": true
+      },
+      "without": {
+        "ok": false,
+        "pos": 14,
+        "atom": "Atom walked(couple1, place3)"
+      }
+    },
+    "task": "hiking-opt14-strips-joint-0001"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-goal",
+      "literal": "(walked couple1 place4)",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 22,
+      "negative_action_count": 22,
+      "negative_true_failure_atom": "Atom walked(couple1, place4)"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "negative",
+      "task": "hiking-opt14-strips-joint-0006",
+      "full": {
+        "ok": true
+      },
+      "without": {
+        "ok": false,
+        "pos": 22,
+        "atom": "Atom walked(couple1, place4)"
+      }
+    },
+    "task": "hiking-opt14-strips-joint-0006"
+  }
+]

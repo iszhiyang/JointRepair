@@ -1,0 +1,2 @@
+add-negative-effect,navigate,can_traverse,1,(not (can_traverse ?x ?y ?z))
+delete-positive-effect,communicate_soil_data,communicated_soil_data,-1,

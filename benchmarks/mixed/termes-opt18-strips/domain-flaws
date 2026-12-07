@@ -1,0 +1,2 @@
+add-precondition,remove-block,is-depot,1,(is-depot ?rpos)
+delete-negative-effect,place-block,height,-1,

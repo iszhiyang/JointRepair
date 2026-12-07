@@ -1,0 +1,320 @@
+[
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "logistics98",
+    "task": "logistics98-grounding-0001",
+    "task_dir": "benchmarks/grounding/logistics98/logistics98-grounding-0001",
+    "source_problem": "prob33.pddl",
+    "positive_plan_length": 27,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(in-city city1-2 city1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 9,
+          "atom": "Atom in-city(city1-2, city1)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(at package2 city1-1)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 24,
+        "negative_action_count": 24,
+        "negative_true_failure_atom": "Atom at(package2, city1-1)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "logistics98",
+    "task": "logistics98-grounding-0002",
+    "task_dir": "benchmarks/grounding/logistics98/logistics98-grounding-0002",
+    "source_problem": "prob12.pddl",
+    "positive_plan_length": 41,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(at plane6 city18-3)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 41,
+          "atom": "Atom at(plane6, city18-3)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "logistics98",
+    "task": "logistics98-grounding-0003",
+    "task_dir": "benchmarks/grounding/logistics98/logistics98-grounding-0003",
+    "source_problem": "prob07.pddl",
+    "positive_plan_length": 35,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(airport city4-2)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 27,
+          "atom": "Atom airport(city4-2)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(at package5 city7-1)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 24,
+        "negative_action_count": 24,
+        "negative_true_failure_atom": "Atom at(package5, city7-1)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "logistics98",
+    "task": "logistics98-grounding-0004",
+    "task_dir": "benchmarks/grounding/logistics98/logistics98-grounding-0004",
+    "source_problem": "prob23.pddl",
+    "positive_plan_length": 121,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(at plane4 city1-2)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 121,
+          "atom": "Atom at(plane4, city1-2)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "logistics98",
+    "task": "logistics98-grounding-0005",
+    "task_dir": "benchmarks/grounding/logistics98/logistics98-grounding-0005",
+    "source_problem": "prob09.pddl",
+    "positive_plan_length": 90,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(airplane plane4)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 11,
+          "atom": "Atom airplane(plane4)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "logistics98",
+    "task": "logistics98-grounding-0006",
+    "task_dir": "benchmarks/grounding/logistics98/logistics98-grounding-0006",
+    "source_problem": "prob35.pddl",
+    "positive_plan_length": 31,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(in-city city7-3 city6)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 31,
+          "atom": "Atom in-city(city7-3, city6)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "logistics98",
+    "task": "logistics98-grounding-0007",
+    "task_dir": "benchmarks/grounding/logistics98/logistics98-grounding-0007",
+    "source_problem": "prob31.pddl",
+    "positive_plan_length": 14,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(city city1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 5,
+          "atom": "Atom city(city1)"
+        }
+      },
+      {
+        "kind": "extra-init",
+        "literal": "(in-city city1-1 city4)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 18,
+        "negative_true_failure_atom": "Atom in-city(city1-1, city4)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "logistics98",
+    "task": "logistics98-grounding-0008",
+    "task_dir": "benchmarks/grounding/logistics98/logistics98-grounding-0008",
+    "source_problem": "prob27.pddl",
+    "positive_plan_length": 160,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(at package21 city10-4)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 160,
+          "atom": "Atom at(package21, city10-4)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "logistics98",
+    "task": "logistics98-grounding-0009",
+    "task_dir": "benchmarks/grounding/logistics98/logistics98-grounding-0009",
+    "source_problem": "prob02.pddl",
+    "positive_plan_length": 33,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(truck truck10)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom truck(truck10)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(at package2 city9-2)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 26,
+        "negative_action_count": 26,
+        "negative_true_failure_atom": "Atom at(package2, city9-2)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "logistics98",
+    "task": "logistics98-grounding-0010",
+    "task_dir": "benchmarks/grounding/logistics98/logistics98-grounding-0010",
+    "source_problem": "prob32.pddl",
+    "positive_plan_length": 20,
+    "accepted_errors": [
+      {
+        "kind": "extra-init",
+        "literal": "(at truck3 city1-2)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 20,
+        "negative_true_failure_atom": "Atom at(truck3, city1-2)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 0,
+    "negative_witnesses": 1
+  }
+]

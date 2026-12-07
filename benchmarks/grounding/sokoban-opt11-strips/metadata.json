@@ -1,0 +1,308 @@
+[
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "sokoban-opt11-strips",
+    "task": "sokoban-opt11-strips-grounding-0001",
+    "task_dir": "benchmarks/grounding/sokoban-opt11-strips/sokoban-opt11-strips-grounding-0001",
+    "source_problem": "p09.pddl",
+    "positive_plan_length": 101,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(clear pos-03-09)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 54,
+          "atom": "Atom clear(pos-03-09)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(at-goal stone-02)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 45,
+        "negative_action_count": 45,
+        "negative_true_failure_atom": "Atom at-goal(stone-02)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "sokoban-opt11-strips",
+    "task": "sokoban-opt11-strips-grounding-0002",
+    "task_dir": "benchmarks/grounding/sokoban-opt11-strips/sokoban-opt11-strips-grounding-0002",
+    "source_problem": "p19.pddl",
+    "positive_plan_length": 256,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(move-dir pos-01-07 pos-07-06 dir-up)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 256,
+          "atom": "Atom move-dir(pos-01-07, pos-07-06, dir-up)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "sokoban-opt11-strips",
+    "task": "sokoban-opt11-strips-grounding-0003",
+    "task_dir": "benchmarks/grounding/sokoban-opt11-strips/sokoban-opt11-strips-grounding-0003",
+    "source_problem": "p17.pddl",
+    "positive_plan_length": 292,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(clear pos-03-09)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 71,
+          "atom": "Atom clear(pos-03-09)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(at-goal stone-04)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 134,
+        "negative_action_count": 134,
+        "negative_true_failure_atom": "Atom at-goal(stone-04)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "sokoban-opt11-strips",
+    "task": "sokoban-opt11-strips-grounding-0004",
+    "task_dir": "benchmarks/grounding/sokoban-opt11-strips/sokoban-opt11-strips-grounding-0004",
+    "source_problem": "p11.pddl",
+    "positive_plan_length": 108,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(at stone-01 pos-8-5)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 108,
+          "atom": "Atom at(stone-01, pos-8-5)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "sokoban-opt11-strips",
+    "task": "sokoban-opt11-strips-grounding-0005",
+    "task_dir": "benchmarks/grounding/sokoban-opt11-strips/sokoban-opt11-strips-grounding-0005",
+    "source_problem": "p20.pddl",
+    "positive_plan_length": 128,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(clear pos-04-02)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 51,
+          "atom": "Atom clear(pos-04-02)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "sokoban-opt11-strips",
+    "task": "sokoban-opt11-strips-grounding-0006",
+    "task_dir": "benchmarks/grounding/sokoban-opt11-strips/sokoban-opt11-strips-grounding-0006",
+    "source_problem": "p18.pddl",
+    "positive_plan_length": 60,
+    "accepted_errors": [
+      {
+        "kind": "extra-init",
+        "literal": "(move-dir pos-2-4 pos-5-2 dir-right)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 42,
+        "negative_action_count": 46,
+        "negative_true_failure_atom": "Atom move-dir(pos-2-4, pos-5-2, dir-right)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 0,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "sokoban-opt11-strips",
+    "task": "sokoban-opt11-strips-grounding-0007",
+    "task_dir": "benchmarks/grounding/sokoban-opt11-strips/sokoban-opt11-strips-grounding-0007",
+    "source_problem": "p04.pddl",
+    "positive_plan_length": 125,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(clear pos-05-03)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 7,
+          "atom": "Atom clear(pos-05-03)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "sokoban-opt11-strips",
+    "task": "sokoban-opt11-strips-grounding-0008",
+    "task_dir": "benchmarks/grounding/sokoban-opt11-strips/sokoban-opt11-strips-grounding-0008",
+    "source_problem": "p07.pddl",
+    "positive_plan_length": 127,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(move-dir pos-01-09 pos-05-04 dir-right)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 127,
+          "atom": "Atom move-dir(pos-01-09, pos-05-04, dir-right)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "sokoban-opt11-strips",
+    "task": "sokoban-opt11-strips-grounding-0009",
+    "task_dir": "benchmarks/grounding/sokoban-opt11-strips/sokoban-opt11-strips-grounding-0009",
+    "source_problem": "p01.pddl",
+    "positive_plan_length": 35,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(clear pos-3-2)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 28,
+          "atom": "Atom clear(pos-3-2)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "sokoban-opt11-strips",
+    "task": "sokoban-opt11-strips-grounding-0010",
+    "task_dir": "benchmarks/grounding/sokoban-opt11-strips/sokoban-opt11-strips-grounding-0010",
+    "source_problem": "p14.pddl",
+    "positive_plan_length": 188,
+    "accepted_errors": [
+      {
+        "kind": "extra-init",
+        "literal": "(move-dir pos-02-06 pos-09-03 dir-up)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 4,
+        "negative_action_count": 94,
+        "negative_true_failure_atom": "Atom move-dir(pos-02-06, pos-09-03, dir-up)"
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(at-goal stone-02)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 14,
+        "negative_action_count": 56,
+        "negative_true_failure_atom": "Atom move-dir(pos-02-06, pos-09-03, dir-up)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 0,
+    "negative_witnesses": 2
+  }
+]

@@ -1,0 +1,105 @@
+{
+  "domain": "driverlog",
+  "method": "joint",
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "drive-truck",
+      "component": "effPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "?driver",
+          "?loc-from"
+        ],
+        "negated": false,
+        "pddl": "(at ?driver ?loc-from)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "driverlog-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "path",
+        "args": [
+          "p0-1",
+          "s1"
+        ],
+        "negated": false,
+        "pddl": "(path p0-1 s1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "driverlog-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package2",
+          "s0"
+        ],
+        "negated": false,
+        "pddl": "(at package2 s0)"
+      },
+      "operation": 1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "load-truck",
+      "component": "precPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "?obj",
+          "?loc"
+        ],
+        "negated": false,
+        "pddl": "(at ?obj ?loc)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "walk",
+      "component": "precPos",
+      "atom": {
+        "predicate": "path",
+        "args": [
+          "?loc-from",
+          "?loc-to"
+        ],
+        "negated": false,
+        "pddl": "(path ?loc-from ?loc-to)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "driverlog-joint-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "empty",
+        "args": [
+          "truck2"
+        ],
+        "negated": false,
+        "pddl": "(empty truck2)"
+      },
+      "operation": 1
+    }
+  ],
+  "seconds": 0.105124
+}

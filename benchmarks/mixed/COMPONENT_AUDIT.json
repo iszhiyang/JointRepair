@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "dataset": "benchmarks/mixed",
+  "totals": {
+    "domains": 20,
+    "tasks": 200,
+    "grounding_errors": 200,
+    "action_errors": 40
+  },
+  "failure_count": 0,
+  "failure_reasons": {},
+  "failures": []
+}

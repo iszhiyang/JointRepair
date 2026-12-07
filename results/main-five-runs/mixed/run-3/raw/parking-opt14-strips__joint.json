@@ -1,0 +1,372 @@
+{
+  "domain": "parking-opt14-strips",
+  "method": "joint",
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "move-car-to-curb",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "curb-clear",
+        "args": [
+          "?curbdest"
+        ],
+        "negated": true,
+        "pddl": "(not (curb-clear ?curbdest))"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "move-curb-to-car",
+      "component": "effPos",
+      "atom": {
+        "predicate": "behind-car",
+        "args": [
+          "?cardest",
+          "?car"
+        ],
+        "negated": false,
+        "pddl": "(behind-car ?cardest ?car)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "parking-opt14-strips-joint-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "behind-car",
+        "args": [
+          "car_10",
+          "car_00"
+        ],
+        "negated": false,
+        "pddl": "(behind-car car_10 car_00)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "parking-opt14-strips-joint-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at-curb",
+        "args": [
+          "car_06"
+        ],
+        "negated": false,
+        "pddl": "(at-curb car_06)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "parking-opt14-strips-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "behind-car",
+        "args": [
+          "car_15",
+          "car_10"
+        ],
+        "negated": false,
+        "pddl": "(behind-car car_15 car_10)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "parking-opt14-strips-joint-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "behind-car",
+        "args": [
+          "car_06",
+          "car_03"
+        ],
+        "negated": false,
+        "pddl": "(behind-car car_06 car_03)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "parking-opt14-strips-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "behind-car",
+        "args": [
+          "car_05",
+          "car_01"
+        ],
+        "negated": false,
+        "pddl": "(behind-car car_05 car_01)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "parking-opt14-strips-joint-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at-curb-num",
+        "args": [
+          "car_02",
+          "curb_6"
+        ],
+        "negated": false,
+        "pddl": "(at-curb-num car_02 curb_6)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "parking-opt14-strips-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "car-clear",
+        "args": [
+          "car_02"
+        ],
+        "negated": false,
+        "pddl": "(car-clear car_02)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "parking-opt14-strips-joint-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at-curb-num",
+        "args": [
+          "car_05",
+          "curb_1"
+        ],
+        "negated": false,
+        "pddl": "(at-curb-num car_05 curb_1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "parking-opt14-strips-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at-curb-num",
+        "args": [
+          "car_01",
+          "curb_3"
+        ],
+        "negated": false,
+        "pddl": "(at-curb-num car_01 curb_3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "parking-opt14-strips-joint-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "behind-car",
+        "args": [
+          "car_09",
+          "car_00"
+        ],
+        "negated": false,
+        "pddl": "(behind-car car_09 car_00)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "move-car-to-car",
+      "component": "precPos",
+      "atom": {
+        "predicate": "behind-car",
+        "args": [
+          "?car",
+          "?carsrc"
+        ],
+        "negated": false,
+        "pddl": "(behind-car ?car ?carsrc)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "move-car-to-curb",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "curb-clear",
+        "args": [
+          "?curbdest"
+        ],
+        "negated": true,
+        "pddl": "(not (curb-clear ?curbdest))"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "parking-opt14-strips-joint-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "behind-car",
+        "args": [
+          "car_00",
+          "car_14"
+        ],
+        "negated": false,
+        "pddl": "(behind-car car_00 car_14)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "parking-opt14-strips-joint-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at-curb",
+        "args": [
+          "car_06"
+        ],
+        "negated": false,
+        "pddl": "(at-curb car_06)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "parking-opt14-strips-joint-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "behind-car",
+        "args": [
+          "car_06",
+          "car_03"
+        ],
+        "negated": false,
+        "pddl": "(behind-car car_06 car_03)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "parking-opt14-strips-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "behind-car",
+        "args": [
+          "car_05",
+          "car_01"
+        ],
+        "negated": false,
+        "pddl": "(behind-car car_05 car_01)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "parking-opt14-strips-joint-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at-curb-num",
+        "args": [
+          "car_02",
+          "curb_6"
+        ],
+        "negated": false,
+        "pddl": "(at-curb-num car_02 curb_6)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "parking-opt14-strips-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "car-clear",
+        "args": [
+          "car_02"
+        ],
+        "negated": false,
+        "pddl": "(car-clear car_02)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "parking-opt14-strips-joint-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at-curb-num",
+        "args": [
+          "car_05",
+          "curb_1"
+        ],
+        "negated": false,
+        "pddl": "(at-curb-num car_05 curb_1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "parking-opt14-strips-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at-curb-num",
+        "args": [
+          "car_01",
+          "curb_3"
+        ],
+        "negated": false,
+        "pddl": "(at-curb-num car_01 curb_3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "parking-opt14-strips-joint-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "behind-car",
+        "args": [
+          "car_09",
+          "car_00"
+        ],
+        "negated": false,
+        "pddl": "(behind-car car_09 car_00)"
+      },
+      "operation": -1
+    }
+  ],
+  "seconds": 0.284178
+}

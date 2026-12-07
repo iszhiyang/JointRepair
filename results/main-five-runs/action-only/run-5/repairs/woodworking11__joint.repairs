@@ -1,0 +1,3 @@
+do-plane,unused,effPos,1,(unused ?x)
+cut-board-small,boardsize,precPos,-1,(boardsize ?b ?size_before)
+do-saw-large,available,precNeg,1,(not (available ?p))

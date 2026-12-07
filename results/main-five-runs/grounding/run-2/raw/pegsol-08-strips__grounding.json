@@ -1,0 +1,326 @@
+{
+  "domain": "pegsol-08-strips",
+  "method": "grounding",
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-grounding-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "occupied",
+        "args": [
+          "pos-6-2"
+        ],
+        "negated": false,
+        "pddl": "(occupied pos-6-2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pegsol-08-strips-grounding-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "in-line",
+        "args": [
+          "pos-0-2",
+          "pos-1-4",
+          "pos-3-6"
+        ],
+        "negated": false,
+        "pddl": "(in-line pos-0-2 pos-1-4 pos-3-6)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "occupied",
+        "args": [
+          "pos-4-3"
+        ],
+        "negated": false,
+        "pddl": "(occupied pos-4-3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pegsol-08-strips-grounding-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "in-line",
+        "args": [
+          "pos-0-2",
+          "pos-4-1",
+          "pos-3-6"
+        ],
+        "negated": false,
+        "pddl": "(in-line pos-0-2 pos-4-1 pos-3-6)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "occupied",
+        "args": [
+          "pos-3-2"
+        ],
+        "negated": false,
+        "pddl": "(occupied pos-3-2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pegsol-08-strips-grounding-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "in-line",
+        "args": [
+          "pos-0-2",
+          "pos-4-1",
+          "pos-3-2"
+        ],
+        "negated": false,
+        "pddl": "(in-line pos-0-2 pos-4-1 pos-3-2)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "occupied",
+        "args": [
+          "pos-1-2"
+        ],
+        "negated": false,
+        "pddl": "(occupied pos-1-2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pegsol-08-strips-grounding-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "in-line",
+        "args": [
+          "pos-0-3",
+          "pos-1-4",
+          "pos-3-0"
+        ],
+        "negated": false,
+        "pddl": "(in-line pos-0-3 pos-1-4 pos-3-0)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "move-ended",
+        "args": [],
+        "negated": false,
+        "pddl": "(move-ended )"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pegsol-08-strips-grounding-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "in-line",
+        "args": [
+          "pos-0-2",
+          "pos-1-3",
+          "pos-0-4"
+        ],
+        "negated": false,
+        "pddl": "(in-line pos-0-2 pos-1-3 pos-0-4)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-grounding-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "occupied",
+        "args": [
+          "pos-6-2"
+        ],
+        "negated": false,
+        "pddl": "(occupied pos-6-2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-grounding-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "in-line",
+        "args": [
+          "pos-0-2",
+          "pos-1-4",
+          "pos-3-6"
+        ],
+        "negated": false,
+        "pddl": "(in-line pos-0-2 pos-1-4 pos-3-6)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "occupied",
+        "args": [
+          "pos-4-3"
+        ],
+        "negated": false,
+        "pddl": "(occupied pos-4-3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-grounding-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "in-line",
+        "args": [
+          "pos-0-2",
+          "pos-4-1",
+          "pos-3-6"
+        ],
+        "negated": false,
+        "pddl": "(in-line pos-0-2 pos-4-1 pos-3-6)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "occupied",
+        "args": [
+          "pos-3-2"
+        ],
+        "negated": false,
+        "pddl": "(occupied pos-3-2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-grounding-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "in-line",
+        "args": [
+          "pos-0-2",
+          "pos-4-1",
+          "pos-3-2"
+        ],
+        "negated": false,
+        "pddl": "(in-line pos-0-2 pos-4-1 pos-3-2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "occupied",
+        "args": [
+          "pos-1-2"
+        ],
+        "negated": false,
+        "pddl": "(occupied pos-1-2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-grounding-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "in-line",
+        "args": [
+          "pos-0-3",
+          "pos-1-4",
+          "pos-3-0"
+        ],
+        "negated": false,
+        "pddl": "(in-line pos-0-3 pos-1-4 pos-3-0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "move-ended",
+        "args": [],
+        "negated": false,
+        "pddl": "(move-ended )"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-grounding-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "in-line",
+        "args": [
+          "pos-0-2",
+          "pos-1-3",
+          "pos-0-4"
+        ],
+        "negated": false,
+        "pddl": "(in-line pos-0-2 pos-1-3 pos-0-4)"
+      },
+      "operation": 1
+    }
+  ],
+  "seconds": 0.038323
+}

@@ -1,0 +1,73 @@
+{
+  "domain": "elevators-opt08-strips",
+  "method": "grounding",
+  "status": "no_solution",
+  "truth": [
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "move-down-slow",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "lift-at",
+        "args": [
+          "?lift",
+          "?f1"
+        ],
+        "negated": true,
+        "pddl": "(not (lift-at ?lift ?f1))"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "move-down-slow",
+      "component": "effPos",
+      "atom": {
+        "predicate": "next",
+        "args": [
+          "?f2",
+          "?f1"
+        ],
+        "negated": false,
+        "pddl": "(next ?f2 ?f1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "elevators-opt08-strips-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "can-hold",
+        "args": [
+          "slow0-0",
+          "n2"
+        ],
+        "negated": false,
+        "pddl": "(can-hold slow0-0 n2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "elevators-opt08-strips-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "n3",
+          "n6"
+        ],
+        "negated": false,
+        "pddl": "(above n3 n6)"
+      },
+      "operation": 1
+    }
+  ],
+  "error": "MaxSATNoSolutionError('No grounding repair conflict can be generated for task elevators-opt08-strips-joint-0001')",
+  "seconds": 0.040163
+}

@@ -1,0 +1,6 @@
+{
+  "domain": "tpp",
+  "config": "scope-alpha-0.25",
+  "status": "timeout",
+  "seconds": 300
+}

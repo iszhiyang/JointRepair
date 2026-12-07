@@ -1,0 +1,97 @@
+[
+  {
+    "scope": "action",
+    "error": {
+      "type": "action_error",
+      "kind": "add-positive-effect",
+      "action": "move-down-slow",
+      "predicate": "next",
+      "component": "effPos",
+      "operation": 1,
+      "literal": "(next ?f2 ?f1)",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 8,
+      "negative_action_count": 24,
+      "negative_true_failure_atom": "Atom next(n0, n2)",
+      "witness_source_problem": "p11.pddl"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "negative",
+      "task": "elevators-opt08-strips-joint-0001",
+      "full": {
+        "ok": true
+      },
+      "without": {
+        "ok": false,
+        "pos": 8,
+        "atom": "Atom next(n0, n2)"
+      }
+    }
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-init",
+      "literal": "(can-hold slow0-0 n2)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 16,
+        "atom": "Atom can-hold(slow0-0, n2)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "elevators-opt08-strips-joint-0003",
+      "full": {
+        "ok": false,
+        "pos": 16,
+        "atom": "Atom can-hold(slow0-0, n2)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "elevators-opt08-strips-joint-0003"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-init",
+      "literal": "(above n3 n6)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 3,
+        "atom": "Atom above(n3, n6)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "elevators-opt08-strips-joint-0007",
+      "full": {
+        "ok": false,
+        "pos": 3,
+        "atom": "Atom above(n3, n6)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "elevators-opt08-strips-joint-0007"
+  }
+]

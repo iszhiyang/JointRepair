@@ -1,0 +1,7 @@
+{
+  "benchmark": "benchmarks/action",
+  "domain_file": "domain-modified.pddl",
+  "workers": 8,
+  "timeout_seconds": 300,
+  "python_hash_seed": 0
+}

@@ -1,0 +1,398 @@
+{
+  "domain": "tetris-opt14-strips",
+  "method": "grounding",
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tetris-opt14-strips-grounding-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "f1-2f"
+        ],
+        "negated": false,
+        "pddl": "(clear f1-2f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-grounding-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f0-1f",
+          "f0-0f"
+        ],
+        "negated": false,
+        "pddl": "(connected f0-1f f0-0f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tetris-opt14-strips-grounding-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at_right_l",
+        "args": [
+          "rightl0",
+          "f0-0f",
+          "f2-1f",
+          "f4-1f"
+        ],
+        "negated": false,
+        "pddl": "(at_right_l rightl0 f0-0f f2-1f f4-1f)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tetris-opt14-strips-grounding-0003",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "f2-1f"
+        ],
+        "negated": false,
+        "pddl": "(clear f2-1f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f4-1f",
+          "f5-1f"
+        ],
+        "negated": false,
+        "pddl": "(connected f4-1f f5-1f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tetris-opt14-strips-grounding-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "f1-2f"
+        ],
+        "negated": false,
+        "pddl": "(clear f1-2f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f1-0f",
+          "f0-0f"
+        ],
+        "negated": false,
+        "pddl": "(connected f1-0f f0-0f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tetris-opt14-strips-grounding-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at_right_l",
+        "args": [
+          "rightl1",
+          "f0-0f",
+          "f3-2f",
+          "f6-2f"
+        ],
+        "negated": false,
+        "pddl": "(at_right_l rightl1 f0-0f f3-2f f6-2f)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f2-3f",
+          "f3-3f"
+        ],
+        "negated": false,
+        "pddl": "(connected f2-3f f3-3f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tetris-opt14-strips-grounding-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at_right_l",
+        "args": [
+          "rightl0",
+          "f2-1f",
+          "f1-2f",
+          "f5-1f"
+        ],
+        "negated": false,
+        "pddl": "(at_right_l rightl0 f2-1f f1-2f f5-1f)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "f6-0f"
+        ],
+        "negated": false,
+        "pddl": "(clear f6-0f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tetris-opt14-strips-grounding-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f3-2f",
+          "f2-3f"
+        ],
+        "negated": false,
+        "pddl": "(connected f3-2f f2-3f)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tetris-opt14-strips-grounding-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "f4-3f"
+        ],
+        "negated": false,
+        "pddl": "(clear f4-3f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-grounding-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f0-1f",
+          "f0-0f"
+        ],
+        "negated": false,
+        "pddl": "(connected f0-1f f0-0f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-grounding-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at_right_l",
+        "args": [
+          "rightl0",
+          "f0-0f",
+          "f2-1f",
+          "f4-1f"
+        ],
+        "negated": false,
+        "pddl": "(at_right_l rightl0 f0-0f f2-1f f4-1f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tetris-opt14-strips-grounding-0003",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "f5-3f"
+        ],
+        "negated": false,
+        "pddl": "(clear f5-3f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f4-1f",
+          "f5-1f"
+        ],
+        "negated": false,
+        "pddl": "(connected f4-1f f5-1f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tetris-opt14-strips-grounding-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "f1-2f"
+        ],
+        "negated": false,
+        "pddl": "(clear f1-2f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f1-0f",
+          "f0-0f"
+        ],
+        "negated": false,
+        "pddl": "(connected f1-0f f0-0f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-grounding-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at_right_l",
+        "args": [
+          "rightl1",
+          "f0-0f",
+          "f3-2f",
+          "f6-2f"
+        ],
+        "negated": false,
+        "pddl": "(at_right_l rightl1 f0-0f f3-2f f6-2f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f2-3f",
+          "f3-3f"
+        ],
+        "negated": false,
+        "pddl": "(connected f2-3f f3-3f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-grounding-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at_right_l",
+        "args": [
+          "rightl0",
+          "f2-1f",
+          "f1-2f",
+          "f5-1f"
+        ],
+        "negated": false,
+        "pddl": "(at_right_l rightl0 f2-1f f1-2f f5-1f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "f6-0f"
+        ],
+        "negated": false,
+        "pddl": "(clear f6-0f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-grounding-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f3-2f",
+          "f2-3f"
+        ],
+        "negated": false,
+        "pddl": "(connected f3-2f f2-3f)"
+      },
+      "operation": 1
+    }
+  ],
+  "seconds": 0.053384
+}

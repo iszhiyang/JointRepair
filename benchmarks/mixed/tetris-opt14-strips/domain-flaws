@@ -1,0 +1,2 @@
+add-precondition,move_two,at_two,1,(at_two ?element ?xy_initial1 ?xy_final)
+delete-precondition,move_square,at_square,-1,

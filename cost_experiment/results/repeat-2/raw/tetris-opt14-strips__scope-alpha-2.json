@@ -1,0 +1,444 @@
+{
+  "domain": "tetris-opt14-strips",
+  "config": "scope-alpha-2",
+  "cost_model": {
+    "name": "scope-alpha-2",
+    "kind": "scope",
+    "alpha": 2,
+    "integer_scale": 1000
+  },
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "move_square",
+      "component": "precPos",
+      "atom": {
+        "predicate": "at_square",
+        "args": [
+          "?element",
+          "?xy_initial"
+        ],
+        "negated": false,
+        "pddl": "(at_square ?element ?xy_initial)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "move_two",
+      "component": "precPos",
+      "atom": {
+        "predicate": "at_two",
+        "args": [
+          "?element",
+          "?xy_initial1",
+          "?xy_final"
+        ],
+        "negated": false,
+        "pddl": "(at_two ?element ?xy_initial1 ?xy_final)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-joint-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at_square",
+        "args": [
+          "square0",
+          "f0-2f"
+        ],
+        "negated": false,
+        "pddl": "(at_square square0 f0-2f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-joint-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f3-0f",
+          "f3-1f"
+        ],
+        "negated": false,
+        "pddl": "(connected f3-0f f3-1f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f5-1f",
+          "f6-1f"
+        ],
+        "negated": false,
+        "pddl": "(connected f5-1f f6-1f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tetris-opt14-strips-joint-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f4-1f",
+          "f5-3f"
+        ],
+        "negated": false,
+        "pddl": "(connected f4-1f f5-3f)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f1-2f",
+          "f2-2f"
+        ],
+        "negated": false,
+        "pddl": "(connected f1-2f f2-2f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tetris-opt14-strips-joint-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f1-1f",
+          "f0-0f"
+        ],
+        "negated": false,
+        "pddl": "(connected f1-1f f0-0f)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "f6-2f"
+        ],
+        "negated": false,
+        "pddl": "(clear f6-2f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tetris-opt14-strips-joint-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f1-2f",
+          "f2-1f"
+        ],
+        "negated": false,
+        "pddl": "(connected f1-2f f2-1f)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f1-2f",
+          "f1-1f"
+        ],
+        "negated": false,
+        "pddl": "(connected f1-2f f1-1f)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "tetris-opt14-strips-joint-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at_right_l",
+        "args": [
+          "rightl0",
+          "f2-0f",
+          "f3-1f",
+          "f3-3f"
+        ],
+        "negated": false,
+        "pddl": "(at_right_l rightl0 f2-0f f3-1f f3-3f)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-joint-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f1-1f",
+          "f0-0f"
+        ],
+        "negated": false,
+        "pddl": "(connected f1-1f f0-0f)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f1-2f",
+          "f1-1f"
+        ],
+        "negated": false,
+        "pddl": "(connected f1-2f f1-1f)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-joint-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f1-2f",
+          "f2-1f"
+        ],
+        "negated": false,
+        "pddl": "(connected f1-2f f2-1f)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f1-2f",
+          "f2-2f"
+        ],
+        "negated": false,
+        "pddl": "(connected f1-2f f2-2f)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-joint-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f2-0f",
+          "f1-0f"
+        ],
+        "negated": false,
+        "pddl": "(connected f2-0f f1-0f)"
+      },
+      "operation": -1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-joint-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f3-0f",
+          "f3-1f"
+        ],
+        "negated": false,
+        "pddl": "(connected f3-0f f3-1f)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-joint-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f4-1f",
+          "f5-3f"
+        ],
+        "negated": false,
+        "pddl": "(connected f4-1f f5-3f)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "f5-1f",
+          "f6-1f"
+        ],
+        "negated": false,
+        "pddl": "(connected f5-1f f6-1f)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "f6-2f"
+        ],
+        "negated": false,
+        "pddl": "(clear f6-2f)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "tetris-opt14-strips-joint-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at_right_l",
+        "args": [
+          "rightl0",
+          "f2-0f",
+          "f3-1f",
+          "f3-3f"
+        ],
+        "negated": false,
+        "pddl": "(at_right_l rightl0 f2-0f f3-1f f3-3f)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "move_two",
+      "component": "precPos",
+      "atom": {
+        "predicate": "at_two",
+        "args": [
+          "?element",
+          "?xy_initial1",
+          "?xy_final"
+        ],
+        "negated": false,
+        "pddl": "(at_two ?element ?xy_initial1 ?xy_final)"
+      },
+      "operation": -1,
+      "cost": 9.496990484098719,
+      "affected_ground_actions": 69
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "move_two",
+      "component": "effPos",
+      "atom": {
+        "predicate": "connected",
+        "args": [
+          "?xy_final",
+          "?xy_initial2"
+        ],
+        "negated": false,
+        "pddl": "(connected ?xy_final ?xy_initial2)"
+      },
+      "operation": 1,
+      "cost": 9.496990484098719,
+      "affected_ground_actions": 69
+    }
+  ],
+  "repair_count": 12,
+  "action_edits": 2,
+  "grounding_edits": 10,
+  "total_repair_cost": 28.993980968197437,
+  "evidence_scope": {
+    "move_l_down": 46,
+    "move_two": 69,
+    "move_square": 123,
+    "move_l_right": 9,
+    "move_l_left": 7,
+    "move_l_up": 1
+  },
+  "trusted_plan_preservation": {
+    "total": 10,
+    "preserved": 10
+  },
+  "seconds": 0.142032
+}

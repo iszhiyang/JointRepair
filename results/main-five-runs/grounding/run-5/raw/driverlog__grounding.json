@@ -1,0 +1,424 @@
+{
+  "domain": "driverlog",
+  "method": "grounding",
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "driverlog-grounding-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package3",
+          "s1"
+        ],
+        "negated": false,
+        "pddl": "(at package3 s1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "driverlog-grounding-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "path",
+        "args": [
+          "s1",
+          "p2-1"
+        ],
+        "negated": false,
+        "pddl": "(path s1 p2-1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "driverlog-grounding-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "path",
+        "args": [
+          "p0-3",
+          "p1-0"
+        ],
+        "negated": false,
+        "pddl": "(path p0-3 p1-0)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "driverlog-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "truck2",
+          "s1"
+        ],
+        "negated": false,
+        "pddl": "(at truck2 s1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "driverlog-grounding-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package2",
+          "p6-4"
+        ],
+        "negated": false,
+        "pddl": "(at package2 p6-4)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "driverlog-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "path",
+        "args": [
+          "p0-2",
+          "s0"
+        ],
+        "negated": false,
+        "pddl": "(path p0-2 s0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "driverlog-grounding-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "path",
+        "args": [
+          "p2-0",
+          "s0"
+        ],
+        "negated": false,
+        "pddl": "(path p2-0 s0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "driverlog-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "link",
+        "args": [
+          "s4",
+          "s0"
+        ],
+        "negated": false,
+        "pddl": "(link s4 s0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "driverlog-grounding-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package25",
+          "p8-4"
+        ],
+        "negated": false,
+        "pddl": "(at package25 p8-4)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "driverlog-grounding-0009",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "driver2",
+          "s11"
+        ],
+        "negated": false,
+        "pddl": "(at driver2 s11)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "driverlog-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "link",
+        "args": [
+          "s0",
+          "s10"
+        ],
+        "negated": false,
+        "pddl": "(link s0 s10)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "driverlog-grounding-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package3",
+          "s1"
+        ],
+        "negated": false,
+        "pddl": "(at package3 s1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "driverlog-grounding-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package3",
+          "s2"
+        ],
+        "negated": false,
+        "pddl": "(at package3 s2)"
+      },
+      "operation": 1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "driverlog-grounding-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "empty",
+        "args": [
+          "truck2"
+        ],
+        "negated": false,
+        "pddl": "(empty truck2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "driverlog-grounding-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "path",
+        "args": [
+          "s1",
+          "p2-1"
+        ],
+        "negated": false,
+        "pddl": "(path s1 p2-1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "driverlog-grounding-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "path",
+        "args": [
+          "p0-3",
+          "p1-0"
+        ],
+        "negated": false,
+        "pddl": "(path p0-3 p1-0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "driverlog-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "truck2",
+          "s1"
+        ],
+        "negated": false,
+        "pddl": "(at truck2 s1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "driverlog-grounding-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package2",
+          "p6-4"
+        ],
+        "negated": false,
+        "pddl": "(at package2 p6-4)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "driverlog-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "path",
+        "args": [
+          "p0-2",
+          "s0"
+        ],
+        "negated": false,
+        "pddl": "(path p0-2 s0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "driverlog-grounding-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "path",
+        "args": [
+          "p2-0",
+          "s0"
+        ],
+        "negated": false,
+        "pddl": "(path p2-0 s0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "driverlog-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "link",
+        "args": [
+          "s4",
+          "s0"
+        ],
+        "negated": false,
+        "pddl": "(link s4 s0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "driverlog-grounding-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package25",
+          "p8-4"
+        ],
+        "negated": false,
+        "pddl": "(at package25 p8-4)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "driverlog-grounding-0009",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "empty",
+        "args": [
+          "truck3"
+        ],
+        "negated": false,
+        "pddl": "(empty truck3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "driverlog-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "link",
+        "args": [
+          "s0",
+          "s10"
+        ],
+        "negated": false,
+        "pddl": "(link s0 s10)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "driverlog-grounding-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package3",
+          "s2"
+        ],
+        "negated": false,
+        "pddl": "(at package3 s2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "driverlog-grounding-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "package3",
+          "s1"
+        ],
+        "negated": false,
+        "pddl": "(at package3 s1)"
+      },
+      "operation": 1
+    }
+  ],
+  "seconds": 0.154599
+}

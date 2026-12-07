@@ -1,0 +1,2 @@
+put-up,object-goal,effPos,-1,(object-goal ?o ?gxabs ?oy)
+gripper-right,leftof,precPos,-1,(leftof ?basex ?basex)

@@ -1,0 +1,2 @@
+add-positive-effect,move-down-slow,next,1,(next ?f2 ?f1)
+delete-negative-effect,move-down-slow,lift-at,-1,

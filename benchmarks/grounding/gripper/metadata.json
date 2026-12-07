@@ -1,0 +1,320 @@
+[
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "gripper",
+    "task": "gripper-grounding-0001",
+    "task_dir": "benchmarks/grounding/gripper/gripper-grounding-0001",
+    "source_problem": "prob01.pddl",
+    "positive_plan_length": 13,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(gripper right)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 9,
+          "atom": "Atom gripper(right)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "gripper",
+    "task": "gripper-grounding-0002",
+    "task_dir": "benchmarks/grounding/gripper/gripper-grounding-0002",
+    "source_problem": "prob03.pddl",
+    "positive_plan_length": 29,
+    "accepted_errors": [
+      {
+        "kind": "extra-init",
+        "literal": "(carry ball5 left)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 2,
+        "negative_action_count": 26,
+        "negative_true_failure_atom": "Atom carry(ball5, left)"
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(at ball4 roomb)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 2,
+        "negative_action_count": 22,
+        "negative_true_failure_atom": "Atom carry(ball5, left)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 0,
+    "negative_witnesses": 2
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "gripper",
+    "task": "gripper-grounding-0003",
+    "task_dir": "benchmarks/grounding/gripper/gripper-grounding-0003",
+    "source_problem": "prob18.pddl",
+    "positive_plan_length": 149,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(ball ball32)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 100,
+          "atom": "Atom ball(ball32)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "gripper",
+    "task": "gripper-grounding-0004",
+    "task_dir": "benchmarks/grounding/gripper/gripper-grounding-0004",
+    "source_problem": "prob04.pddl",
+    "positive_plan_length": 37,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(at ball3 rooma)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 37,
+          "atom": "Atom at(ball3, rooma)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "gripper",
+    "task": "gripper-grounding-0005",
+    "task_dir": "benchmarks/grounding/gripper/gripper-grounding-0005",
+    "source_problem": "prob12.pddl",
+    "positive_plan_length": 101,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(at ball15 rooma)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 24,
+          "atom": "Atom at(ball15, rooma)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(at ball15 roomb)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 97,
+        "negative_action_count": 97,
+        "negative_true_failure_atom": "Atom at(ball15, roomb)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "gripper",
+    "task": "gripper-grounding-0006",
+    "task_dir": "benchmarks/grounding/gripper/gripper-grounding-0006",
+    "source_problem": "prob08.pddl",
+    "positive_plan_length": 69,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(carry ball13 left)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 69,
+          "atom": "Atom carry(ball13, left)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "gripper",
+    "task": "gripper-grounding-0007",
+    "task_dir": "benchmarks/grounding/gripper/gripper-grounding-0007",
+    "source_problem": "prob09.pddl",
+    "positive_plan_length": 77,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(at ball11 rooma)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 8,
+          "atom": "Atom at(ball11, rooma)"
+        }
+      },
+      {
+        "kind": "extra-init",
+        "literal": "(at ball11 roomb)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 73,
+        "negative_action_count": 73,
+        "negative_true_failure_atom": "Atom at(ball11, roomb)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "gripper",
+    "task": "gripper-grounding-0008",
+    "task_dir": "benchmarks/grounding/gripper/gripper-grounding-0008",
+    "source_problem": "prob07.pddl",
+    "positive_plan_length": 61,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(at ball5 rooma)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 61,
+          "atom": "Atom at(ball5, rooma)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "gripper",
+    "task": "gripper-grounding-0009",
+    "task_dir": "benchmarks/grounding/gripper/gripper-grounding-0009",
+    "source_problem": "prob06.pddl",
+    "positive_plan_length": 53,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(room rooma)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom room(rooma)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "gripper",
+    "task": "gripper-grounding-0010",
+    "task_dir": "benchmarks/grounding/gripper/gripper-grounding-0010",
+    "source_problem": "prob02.pddl",
+    "positive_plan_length": 21,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(at ball1 rooma)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 21,
+          "atom": "Atom at(ball1, rooma)"
+        }
+      },
+      {
+        "kind": "extra-init",
+        "literal": "(at ball1 roomb)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 17,
+        "negative_action_count": 17,
+        "negative_true_failure_atom": "Atom at(ball1, roomb)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  }
+]

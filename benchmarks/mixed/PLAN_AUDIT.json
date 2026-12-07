@@ -1,0 +1,268 @@
+{
+  "ok": true,
+  "dataset": "benchmarks/mixed",
+  "domains": 20,
+  "totals": {
+    "grounding_errors": 200,
+    "positive_plans": 200,
+    "positive_plans_valid_flawed": 28,
+    "negative_plans": 55,
+    "positive_plans_invalid_flawed": 172,
+    "tasks": 200,
+    "action_errors": 40
+  },
+  "failure_count": 0,
+  "failures": [],
+  "by_domain": [
+    {
+      "domain": "barman-opt14-strips",
+      "counts": {
+        "grounding_errors": 10,
+        "positive_plans": 10,
+        "positive_plans_valid_flawed": 1,
+        "negative_plans": 2,
+        "positive_plans_invalid_flawed": 9,
+        "tasks": 10,
+        "action_errors": 2
+      },
+      "failures": []
+    },
+    {
+      "domain": "blocks",
+      "counts": {
+        "grounding_errors": 10,
+        "positive_plans": 10,
+        "positive_plans_valid_flawed": 1,
+        "negative_plans": 3,
+        "positive_plans_invalid_flawed": 9,
+        "tasks": 10,
+        "action_errors": 2
+      },
+      "failures": []
+    },
+    {
+      "domain": "driverlog",
+      "counts": {
+        "grounding_errors": 10,
+        "positive_plans": 10,
+        "positive_plans_valid_flawed": 1,
+        "negative_plans": 3,
+        "positive_plans_invalid_flawed": 9,
+        "tasks": 10,
+        "action_errors": 2
+      },
+      "failures": []
+    },
+    {
+      "domain": "elevators-opt08-strips",
+      "counts": {
+        "grounding_errors": 10,
+        "positive_plans": 10,
+        "positive_plans_valid_flawed": 4,
+        "negative_plans": 6,
+        "positive_plans_invalid_flawed": 6,
+        "tasks": 10,
+        "action_errors": 2
+      },
+      "failures": []
+    },
+    {
+      "domain": "hiking-opt14-strips",
+      "counts": {
+        "grounding_errors": 10,
+        "positive_plans": 10,
+        "positive_plans_valid_flawed": 4,
+        "negative_plans": 6,
+        "positive_plans_invalid_flawed": 6,
+        "tasks": 10,
+        "action_errors": 2
+      },
+      "failures": []
+    },
+    {
+      "domain": "hiking-sat14-strips",
+      "counts": {
+        "grounding_errors": 10,
+        "positive_plans": 10,
+        "positive_plans_invalid_flawed": 10,
+        "negative_plans": 1,
+        "tasks": 10,
+        "action_errors": 2
+      },
+      "failures": []
+    },
+    {
+      "domain": "logistics98",
+      "counts": {
+        "grounding_errors": 10,
+        "positive_plans": 10,
+        "positive_plans_valid_flawed": 3,
+        "negative_plans": 5,
+        "positive_plans_invalid_flawed": 7,
+        "tasks": 10,
+        "action_errors": 2
+      },
+      "failures": []
+    },
+    {
+      "domain": "miconic",
+      "counts": {
+        "grounding_errors": 10,
+        "positive_plans": 10,
+        "positive_plans_invalid_flawed": 10,
+        "negative_plans": 1,
+        "tasks": 10,
+        "action_errors": 2
+      },
+      "failures": []
+    },
+    {
+      "domain": "parking-opt14-strips",
+      "counts": {
+        "grounding_errors": 10,
+        "positive_plans": 10,
+        "positive_plans_valid_flawed": 2,
+        "negative_plans": 4,
+        "positive_plans_invalid_flawed": 8,
+        "tasks": 10,
+        "action_errors": 2
+      },
+      "failures": []
+    },
+    {
+      "domain": "pegsol-08-strips",
+      "counts": {
+        "grounding_errors": 10,
+        "positive_plans": 10,
+        "positive_plans_invalid_flawed": 10,
+        "negative_plans": 1,
+        "tasks": 10,
+        "action_errors": 2
+      },
+      "failures": []
+    },
+    {
+      "domain": "pipesworld-notankage",
+      "counts": {
+        "grounding_errors": 10,
+        "positive_plans": 10,
+        "positive_plans_invalid_flawed": 9,
+        "negative_plans": 2,
+        "positive_plans_valid_flawed": 1,
+        "tasks": 10,
+        "action_errors": 2
+      },
+      "failures": []
+    },
+    {
+      "domain": "pipesworld-tankage",
+      "counts": {
+        "grounding_errors": 10,
+        "positive_plans": 10,
+        "positive_plans_invalid_flawed": 10,
+        "tasks": 10,
+        "action_errors": 2
+      },
+      "failures": []
+    },
+    {
+      "domain": "rovers",
+      "counts": {
+        "grounding_errors": 10,
+        "positive_plans": 10,
+        "positive_plans_invalid_flawed": 10,
+        "tasks": 10,
+        "action_errors": 2
+      },
+      "failures": []
+    },
+    {
+      "domain": "satellite",
+      "counts": {
+        "grounding_errors": 10,
+        "positive_plans": 10,
+        "positive_plans_valid_flawed": 2,
+        "negative_plans": 4,
+        "positive_plans_invalid_flawed": 8,
+        "tasks": 10,
+        "action_errors": 2
+      },
+      "failures": []
+    },
+    {
+      "domain": "scanalyzer-08-strips",
+      "counts": {
+        "grounding_errors": 10,
+        "positive_plans": 10,
+        "positive_plans_valid_flawed": 2,
+        "negative_plans": 3,
+        "positive_plans_invalid_flawed": 8,
+        "tasks": 10,
+        "action_errors": 2
+      },
+      "failures": []
+    },
+    {
+      "domain": "sokoban-opt08-strips",
+      "counts": {
+        "grounding_errors": 10,
+        "positive_plans": 10,
+        "positive_plans_invalid_flawed": 10,
+        "negative_plans": 1,
+        "tasks": 10,
+        "action_errors": 2
+      },
+      "failures": []
+    },
+    {
+      "domain": "termes-opt18-strips",
+      "counts": {
+        "grounding_errors": 10,
+        "positive_plans": 10,
+        "positive_plans_invalid_flawed": 10,
+        "negative_plans": 1,
+        "tasks": 10,
+        "action_errors": 2
+      },
+      "failures": []
+    },
+    {
+      "domain": "tetris-opt14-strips",
+      "counts": {
+        "grounding_errors": 10,
+        "positive_plans": 10,
+        "positive_plans_invalid_flawed": 10,
+        "negative_plans": 1,
+        "tasks": 10,
+        "action_errors": 2
+      },
+      "failures": []
+    },
+    {
+      "domain": "tpp",
+      "counts": {
+        "grounding_errors": 10,
+        "positive_plans": 10,
+        "positive_plans_valid_flawed": 3,
+        "negative_plans": 5,
+        "positive_plans_invalid_flawed": 7,
+        "tasks": 10,
+        "action_errors": 2
+      },
+      "failures": []
+    },
+    {
+      "domain": "transport-opt14-strips",
+      "counts": {
+        "grounding_errors": 10,
+        "positive_plans": 10,
+        "positive_plans_valid_flawed": 4,
+        "negative_plans": 6,
+        "positive_plans_invalid_flawed": 6,
+        "tasks": 10,
+        "action_errors": 2
+      },
+      "failures": []
+    }
+  ]
+}

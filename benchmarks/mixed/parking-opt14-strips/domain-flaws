@@ -1,0 +1,2 @@
+add-positive-effect,move-curb-to-car,behind-car,1,(behind-car ?cardest ?car)
+delete-negative-effect,move-car-to-curb,curb-clear,-1,

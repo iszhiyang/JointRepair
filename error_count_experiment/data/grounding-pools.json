@@ -1,0 +1,49 @@
+{
+  "selected_domains": [
+    "driverlog",
+    "elevators-opt08-strips",
+    "hiking-opt14-strips",
+    "logistics98",
+    "rovers"
+  ],
+  "excluded_domains": [
+    "blocks",
+    "pegsol-08-strips",
+    "pipesworld-tankage",
+    "scanalyzer-08-strips"
+  ],
+  "by_domain": {
+    "blocks": {
+      "count": 18,
+      "rejected": 192
+    },
+    "driverlog": {
+      "count": 20,
+      "rejected": 94
+    },
+    "elevators-opt08-strips": {
+      "count": 20,
+      "rejected": 63
+    },
+    "hiking-opt14-strips": {
+      "count": 20,
+      "rejected": 70
+    },
+    "logistics98": {
+      "count": 20,
+      "rejected": 155
+    },
+    "pegsol-08-strips": {
+      "count": 10,
+      "rejected": 650
+    },
+    "rovers": {
+      "count": 20,
+      "rejected": 183
+    },
+    "scanalyzer-08-strips": {
+      "count": 19,
+      "rejected": 498
+    }
+  }
+}

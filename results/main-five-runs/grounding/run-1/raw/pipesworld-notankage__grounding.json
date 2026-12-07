@@ -1,0 +1,408 @@
+{
+  "domain": "pipesworld-notankage",
+  "method": "grounding",
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-notankage-grounding-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "gasoleo",
+          "lco"
+        ],
+        "negated": false,
+        "pddl": "(may-interface gasoleo lco)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-notankage-grounding-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "follow",
+        "args": [
+          "b2",
+          "b9"
+        ],
+        "negated": false,
+        "pddl": "(follow b2 b9)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-notankage-grounding-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "push-updating",
+        "args": [
+          "s13"
+        ],
+        "negated": false,
+        "pddl": "(push-updating s13)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pipesworld-notankage-grounding-0003",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "b2",
+          "a3"
+        ],
+        "negated": false,
+        "pddl": "(on b2 a3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-notankage-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "gasoleo",
+          "gasoleo"
+        ],
+        "negated": false,
+        "pddl": "(may-interface gasoleo gasoleo)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pipesworld-notankage-grounding-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "follow",
+        "args": [
+          "b12",
+          "b9"
+        ],
+        "negated": false,
+        "pddl": "(follow b12 b9)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-notankage-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "lco",
+          "gasoleo"
+        ],
+        "negated": false,
+        "pddl": "(may-interface lco gasoleo)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pipesworld-notankage-grounding-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "is-product",
+        "args": [
+          "b0",
+          "lco"
+        ],
+        "negated": false,
+        "pddl": "(is-product b0 lco)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pipesworld-notankage-grounding-0007",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "b5",
+          "a1"
+        ],
+        "negated": false,
+        "pddl": "(on b5 a1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-notankage-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "rat-a",
+          "gasoleo"
+        ],
+        "negated": false,
+        "pddl": "(may-interface rat-a gasoleo)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pipesworld-notankage-grounding-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "is-product",
+        "args": [
+          "b1",
+          "lco"
+        ],
+        "negated": false,
+        "pddl": "(is-product b1 lco)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-notankage-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "lco",
+          "rat-a"
+        ],
+        "negated": false,
+        "pddl": "(may-interface lco rat-a)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pipesworld-notankage-grounding-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "b2",
+          "a3"
+        ],
+        "negated": false,
+        "pddl": "(on b2 a3)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-notankage-grounding-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "gasoleo",
+          "lco"
+        ],
+        "negated": false,
+        "pddl": "(may-interface gasoleo lco)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-notankage-grounding-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "push-updating",
+        "args": [
+          "s13"
+        ],
+        "negated": false,
+        "pddl": "(push-updating s13)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pipesworld-notankage-grounding-0003",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "b7",
+          "a1"
+        ],
+        "negated": false,
+        "pddl": "(on b7 a1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-notankage-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "gasoleo",
+          "gasoleo"
+        ],
+        "negated": false,
+        "pddl": "(may-interface gasoleo gasoleo)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-notankage-grounding-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "follow",
+        "args": [
+          "b12",
+          "b9"
+        ],
+        "negated": false,
+        "pddl": "(follow b12 b9)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-notankage-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "lco",
+          "gasoleo"
+        ],
+        "negated": false,
+        "pddl": "(may-interface lco gasoleo)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-notankage-grounding-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "is-product",
+        "args": [
+          "b0",
+          "lco"
+        ],
+        "negated": false,
+        "pddl": "(is-product b0 lco)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pipesworld-notankage-grounding-0007",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "b5",
+          "a1"
+        ],
+        "negated": false,
+        "pddl": "(on b5 a1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-notankage-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "rat-a",
+          "gasoleo"
+        ],
+        "negated": false,
+        "pddl": "(may-interface rat-a gasoleo)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-notankage-grounding-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "is-product",
+        "args": [
+          "b1",
+          "lco"
+        ],
+        "negated": false,
+        "pddl": "(is-product b1 lco)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-notankage-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "lco",
+          "rat-a"
+        ],
+        "negated": false,
+        "pddl": "(may-interface lco rat-a)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-notankage-grounding-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "b2",
+          "a3"
+        ],
+        "negated": false,
+        "pddl": "(on b2 a3)"
+      },
+      "operation": 1
+    }
+  ],
+  "seconds": 0.060328
+}

@@ -1,0 +1,34 @@
+{
+  "data": "error_count_experiment/data",
+  "variants": [
+    "a1-g10",
+    "a1-g15",
+    "a1-g2",
+    "a1-g20",
+    "a1-g5",
+    "a2-g10",
+    "a2-g15",
+    "a2-g2",
+    "a2-g20",
+    "a2-g5",
+    "a4-g10",
+    "a4-g15",
+    "a4-g2",
+    "a4-g20",
+    "a4-g5",
+    "a6-g10",
+    "a6-g15",
+    "a6-g2",
+    "a6-g20",
+    "a6-g5"
+  ],
+  "variant_workers": 4,
+  "domain_workers_per_variant": 2,
+  "repair_timeout_seconds": 300,
+  "python_hash_seed": 0,
+  "method_display_names": {
+    "action": "ActionRepair",
+    "grounding": "GroundingRepair",
+    "joint": "JointRepair"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "variant": "a4-g15",
+  "action_errors_per_domain": 4,
+  "grounding_errors_per_domain": 15,
+  "domains": 5,
+  "tasks": 50,
+  "action_errors": 20,
+  "grounding_errors": 75,
+  "unexposed_errors": 24,
+  "positive_plans": 50,
+  "negative_plans": 21,
+  "by_domain": [
+    {
+      "domain": "driverlog",
+      "tasks": 10,
+      "action_errors": 4,
+      "grounding_errors": 15,
+      "unexposed_errors": 3,
+      "positive_plans": 10,
+      "negative_plans": 4
+    },
+    {
+      "domain": "elevators-opt08-strips",
+      "tasks": 10,
+      "action_errors": 4,
+      "grounding_errors": 15,
+      "unexposed_errors": 3,
+      "positive_plans": 10,
+      "negative_plans": 9
+    },
+    {
+      "domain": "hiking-opt14-strips",
+      "tasks": 10,
+      "action_errors": 4,
+      "grounding_errors": 15,
+      "unexposed_errors": 6,
+      "positive_plans": 10,
+      "negative_plans": 4
+    },
+    {
+      "domain": "logistics98",
+      "tasks": 10,
+      "action_errors": 4,
+      "grounding_errors": 15,
+      "unexposed_errors": 7,
+      "positive_plans": 10,
+      "negative_plans": 4
+    },
+    {
+      "domain": "rovers",
+      "tasks": 10,
+      "action_errors": 4,
+      "grounding_errors": 15,
+      "unexposed_errors": 5,
+      "positive_plans": 10,
+      "negative_plans": 0
+    }
+  ],
+  "failures": [],
+  "planner_runs": []
+}

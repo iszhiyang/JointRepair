@@ -1,0 +1,347 @@
+{
+  "domain": "sokoban-opt08-strips",
+  "method": "joint",
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "sokoban-opt08-strips-grounding-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "pos-6-2"
+        ],
+        "negated": false,
+        "pddl": "(clear pos-6-2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "sokoban-opt08-strips-grounding-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "stone-01",
+          "pos-04-03"
+        ],
+        "negated": false,
+        "pddl": "(at stone-01 pos-04-03)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "sokoban-opt08-strips-grounding-0003",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at-goal",
+        "args": [
+          "stone-08"
+        ],
+        "negated": false,
+        "pddl": "(at-goal stone-08)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "sokoban-opt08-strips-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "stone-03",
+          "pos-5-3"
+        ],
+        "negated": false,
+        "pddl": "(at stone-03 pos-5-3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "sokoban-opt08-strips-grounding-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "player-01",
+          "pos-6-4"
+        ],
+        "negated": false,
+        "pddl": "(at player-01 pos-6-4)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "sokoban-opt08-strips-grounding-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "move-dir",
+        "args": [
+          "pos-3-5",
+          "pos-5-4",
+          "dir-right"
+        ],
+        "negated": false,
+        "pddl": "(move-dir pos-3-5 pos-5-4 dir-right)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "sokoban-opt08-strips-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "pos-4-6"
+        ],
+        "negated": false,
+        "pddl": "(clear pos-4-6)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "sokoban-opt08-strips-grounding-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "move-dir",
+        "args": [
+          "pos-01-09",
+          "pos-06-05",
+          "dir-up"
+        ],
+        "negated": false,
+        "pddl": "(move-dir pos-01-09 pos-06-05 dir-up)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "sokoban-opt08-strips-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "stone-05",
+          "pos-08-06"
+        ],
+        "negated": false,
+        "pddl": "(at stone-05 pos-08-06)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "sokoban-opt08-strips-grounding-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "move-dir",
+        "args": [
+          "pos-02-03",
+          "pos-03-04",
+          "dir-left"
+        ],
+        "negated": false,
+        "pddl": "(move-dir pos-02-03 pos-03-04 dir-left)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "sokoban-opt08-strips-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "pos-11-04"
+        ],
+        "negated": false,
+        "pddl": "(clear pos-11-04)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "sokoban-opt08-strips-grounding-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "move-dir",
+        "args": [
+          "pos-1-6",
+          "pos-6-5",
+          "dir-up"
+        ],
+        "negated": false,
+        "pddl": "(move-dir pos-1-6 pos-6-5 dir-up)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "move",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "?p",
+          "?from"
+        ],
+        "negated": true,
+        "pddl": "(not (at ?p ?from))"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "move",
+      "component": "precPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "?to"
+        ],
+        "negated": false,
+        "pddl": "(clear ?to)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "push-to-nongoal",
+      "component": "precPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "?s",
+          "?from"
+        ],
+        "negated": false,
+        "pddl": "(at ?s ?from)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "sokoban-opt08-strips-grounding-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "pos-03-03"
+        ],
+        "negated": false,
+        "pddl": "(clear pos-03-03)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "sokoban-opt08-strips-grounding-0003",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "pos-4-4"
+        ],
+        "negated": false,
+        "pddl": "(clear pos-4-4)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "sokoban-opt08-strips-grounding-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "move-dir",
+        "args": [
+          "pos-3-5",
+          "pos-5-4",
+          "dir-right"
+        ],
+        "negated": false,
+        "pddl": "(move-dir pos-3-5 pos-5-4 dir-right)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "sokoban-opt08-strips-grounding-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "move-dir",
+        "args": [
+          "pos-01-09",
+          "pos-06-05",
+          "dir-up"
+        ],
+        "negated": false,
+        "pddl": "(move-dir pos-01-09 pos-06-05 dir-up)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "sokoban-opt08-strips-grounding-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "move-dir",
+        "args": [
+          "pos-02-03",
+          "pos-03-04",
+          "dir-left"
+        ],
+        "negated": false,
+        "pddl": "(move-dir pos-02-03 pos-03-04 dir-left)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "sokoban-opt08-strips-grounding-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "move-dir",
+        "args": [
+          "pos-1-6",
+          "pos-6-5",
+          "dir-up"
+        ],
+        "negated": false,
+        "pddl": "(move-dir pos-1-6 pos-6-5 dir-up)"
+      },
+      "operation": -1
+    }
+  ],
+  "seconds": 1.890351
+}

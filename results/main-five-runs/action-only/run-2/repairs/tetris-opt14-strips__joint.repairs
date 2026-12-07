@@ -1,0 +1,2 @@
+move_l_left,at_right_l,effNeg,1,(not (at_right_l ?element ?xy_initial1 ?xy_initial2 ?xy_initial3))
+move_l_right,clear,precPos,-1,(clear ?xy_final2)

@@ -1,0 +1,450 @@
+{
+  "domain": "barman-opt11-strips",
+  "method": "joint",
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt11-strips-grounding-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "contains",
+        "args": [
+          "shot2",
+          "cocktail2"
+        ],
+        "negated": false,
+        "pddl": "(contains shot2 cocktail2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "barman-opt11-strips-grounding-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "dispenses",
+        "args": [
+          "dispenser1",
+          "ingredient1"
+        ],
+        "negated": false,
+        "pddl": "(dispenses dispenser1 ingredient1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt11-strips-grounding-0003",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "contains",
+        "args": [
+          "shot1",
+          "cocktail2"
+        ],
+        "negated": false,
+        "pddl": "(contains shot1 cocktail2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "barman-opt11-strips-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "cocktail-part1",
+        "args": [
+          "cocktail2",
+          "ingredient1"
+        ],
+        "negated": false,
+        "pddl": "(cocktail-part1 cocktail2 ingredient1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt11-strips-grounding-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "contains",
+        "args": [
+          "shot4",
+          "cocktail1"
+        ],
+        "negated": false,
+        "pddl": "(contains shot4 cocktail1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt11-strips-grounding-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "contains",
+        "args": [
+          "shot4",
+          "cocktail2"
+        ],
+        "negated": false,
+        "pddl": "(contains shot4 cocktail2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "barman-opt11-strips-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "clean",
+        "args": [
+          "shaker1"
+        ],
+        "negated": false,
+        "pddl": "(clean shaker1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt11-strips-grounding-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "used",
+        "args": [
+          "shot5",
+          "ingredient3"
+        ],
+        "negated": false,
+        "pddl": "(used shot5 ingredient3)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt11-strips-grounding-0007",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "contains",
+        "args": [
+          "shot4",
+          "cocktail1"
+        ],
+        "negated": false,
+        "pddl": "(contains shot4 cocktail1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "barman-opt11-strips-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "empty",
+        "args": [
+          "shot5"
+        ],
+        "negated": false,
+        "pddl": "(empty shot5)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt11-strips-grounding-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "contains",
+        "args": [
+          "shot3",
+          "cocktail3"
+        ],
+        "negated": false,
+        "pddl": "(contains shot3 cocktail3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt11-strips-grounding-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "ontable",
+        "args": [
+          "shaker1"
+        ],
+        "negated": false,
+        "pddl": "(ontable shaker1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "barman-opt11-strips-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "clean",
+        "args": [
+          "shot1"
+        ],
+        "negated": false,
+        "pddl": "(clean shot1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt11-strips-grounding-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "contains",
+        "args": [
+          "shot8",
+          "cocktail6"
+        ],
+        "negated": false,
+        "pddl": "(contains shot8 cocktail6)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "fill-shot",
+      "component": "precPos",
+      "atom": {
+        "predicate": "dispenses",
+        "args": [
+          "?d",
+          "?i"
+        ],
+        "negated": false,
+        "pddl": "(dispenses ?d ?i)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "fill-shot",
+      "component": "precPos",
+      "atom": {
+        "predicate": "empty",
+        "args": [
+          "?s"
+        ],
+        "negated": false,
+        "pddl": "(empty ?s)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "pour-shaker-to-shot",
+      "component": "precPos",
+      "atom": {
+        "predicate": "clean",
+        "args": [
+          "?d"
+        ],
+        "negated": false,
+        "pddl": "(clean ?d)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "pour-shot-to-clean-shaker",
+      "component": "precPos",
+      "atom": {
+        "predicate": "clean",
+        "args": [
+          "?d"
+        ],
+        "negated": false,
+        "pddl": "(clean ?d)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "shake",
+      "component": "precPos",
+      "atom": {
+        "predicate": "cocktail-part1",
+        "args": [
+          "?b",
+          "?d1"
+        ],
+        "negated": false,
+        "pddl": "(cocktail-part1 ?b ?d1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt11-strips-grounding-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "holding",
+        "args": [
+          "left",
+          "shaker1"
+        ],
+        "negated": false,
+        "pddl": "(holding left shaker1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt11-strips-grounding-0003",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "contains",
+        "args": [
+          "shot1",
+          "cocktail2"
+        ],
+        "negated": false,
+        "pddl": "(contains shot1 cocktail2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt11-strips-grounding-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "used",
+        "args": [
+          "shot6",
+          "ingredient3"
+        ],
+        "negated": false,
+        "pddl": "(used shot6 ingredient3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "barman-opt11-strips-grounding-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "contains",
+        "args": [
+          "shot4",
+          "cocktail1"
+        ],
+        "negated": false,
+        "pddl": "(contains shot4 cocktail1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt11-strips-grounding-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "used",
+        "args": [
+          "shot5",
+          "ingredient3"
+        ],
+        "negated": false,
+        "pddl": "(used shot5 ingredient3)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt11-strips-grounding-0007",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "used",
+        "args": [
+          "shot5",
+          "ingredient3"
+        ],
+        "negated": false,
+        "pddl": "(used shot5 ingredient3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt11-strips-grounding-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "ontable",
+        "args": [
+          "shaker1"
+        ],
+        "negated": false,
+        "pddl": "(ontable shaker1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "barman-opt11-strips-grounding-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "used",
+        "args": [
+          "shot4",
+          "ingredient2"
+        ],
+        "negated": false,
+        "pddl": "(used shot4 ingredient2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "barman-opt11-strips-grounding-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "contains",
+        "args": [
+          "shot8",
+          "cocktail6"
+        ],
+        "negated": false,
+        "pddl": "(contains shot8 cocktail6)"
+      },
+      "operation": 1
+    }
+  ],
+  "seconds": 0.170073
+}

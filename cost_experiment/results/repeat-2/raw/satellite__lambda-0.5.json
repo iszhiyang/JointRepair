@@ -1,0 +1,6 @@
+{
+  "domain": "satellite",
+  "config": "lambda-0.5",
+  "status": "timeout",
+  "seconds": 300
+}

@@ -1,0 +1,4 @@
+begin-cut,last-cut-point,effPos,1,(last-cut-point ?x)
+reset-1,idle,effPos,1,(idle )
+continue-cut,inverse-splice-next,precPos,-1,(inverse-splice-next ?y)
+reset-1,last-cut-point,precPos,1,(last-cut-point ?x)

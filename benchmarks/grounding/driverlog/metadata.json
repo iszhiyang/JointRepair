@@ -1,0 +1,312 @@
+[
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "driverlog",
+    "task": "driverlog-grounding-0001",
+    "task_dir": "benchmarks/grounding/driverlog/driverlog-grounding-0001",
+    "source_problem": "p08.pddl",
+    "positive_plan_length": 25,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(path s1 p2-1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 18,
+          "atom": "Atom path(s1, p2-1)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(at package3 s1)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 29,
+        "negative_action_count": 29,
+        "negative_true_failure_atom": "Atom at(package3, s1)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "driverlog",
+    "task": "driverlog-grounding-0002",
+    "task_dir": "benchmarks/grounding/driverlog/driverlog-grounding-0002",
+    "source_problem": "p11.pddl",
+    "positive_plan_length": 32,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(path p0-3 p1-0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 32,
+          "atom": "Atom path(p0-3, p1-0)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "driverlog",
+    "task": "driverlog-grounding-0003",
+    "task_dir": "benchmarks/grounding/driverlog/driverlog-grounding-0003",
+    "source_problem": "p05.pddl",
+    "positive_plan_length": 21,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(at truck2 s1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 19,
+          "atom": "Atom at(truck2, s1)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "driverlog",
+    "task": "driverlog-grounding-0004",
+    "task_dir": "benchmarks/grounding/driverlog/driverlog-grounding-0004",
+    "source_problem": "p12.pddl",
+    "positive_plan_length": 40,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(at package2 p6-4)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 40,
+          "atom": "Atom at(package2, p6-4)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "driverlog",
+    "task": "driverlog-grounding-0005",
+    "task_dir": "benchmarks/grounding/driverlog/driverlog-grounding-0005",
+    "source_problem": "p07.pddl",
+    "positive_plan_length": 17,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(path p0-2 s0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 4,
+          "atom": "Atom path(p0-2, s0)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "driverlog",
+    "task": "driverlog-grounding-0006",
+    "task_dir": "benchmarks/grounding/driverlog/driverlog-grounding-0006",
+    "source_problem": "p06.pddl",
+    "positive_plan_length": 15,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(path p2-0 s0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom path(p2-0, s0)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "driverlog",
+    "task": "driverlog-grounding-0007",
+    "task_dir": "benchmarks/grounding/driverlog/driverlog-grounding-0007",
+    "source_problem": "p10.pddl",
+    "positive_plan_length": 18,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(link s4 s0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 4,
+          "atom": "Atom link(s4, s0)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "driverlog",
+    "task": "driverlog-grounding-0008",
+    "task_dir": "benchmarks/grounding/driverlog/driverlog-grounding-0008",
+    "source_problem": "p20.pddl",
+    "positive_plan_length": 220,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(at package25 p8-4)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 220,
+          "atom": "Atom at(package25, p8-4)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "driverlog",
+    "task": "driverlog-grounding-0009",
+    "task_dir": "benchmarks/grounding/driverlog/driverlog-grounding-0009",
+    "source_problem": "p16.pddl",
+    "positive_plan_length": 137,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(link s0 s10)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 6,
+          "atom": "Atom link(s0, s10)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(at driver2 s11)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 174,
+        "negative_action_count": 174,
+        "negative_true_failure_atom": "Atom at(driver2, s11)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "driverlog",
+    "task": "driverlog-grounding-0010",
+    "task_dir": "benchmarks/grounding/driverlog/driverlog-grounding-0010",
+    "source_problem": "p04.pddl",
+    "positive_plan_length": 25,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(at package3 s1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 25,
+          "atom": "Atom at(package3, s1)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(at package3 s2)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 20,
+        "negative_action_count": 20,
+        "negative_true_failure_atom": "Atom at(package3, s2)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  }
+]

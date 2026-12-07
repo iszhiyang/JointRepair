@@ -1,0 +1,409 @@
+{
+  "domain": "blocks",
+  "config": "lambda-5",
+  "cost_model": {
+    "name": "lambda-5",
+    "kind": "fixed",
+    "lambda": "5"
+  },
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "put-down",
+      "component": "effPos",
+      "atom": {
+        "predicate": "handempty",
+        "args": [],
+        "negated": false,
+        "pddl": "(handempty )"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "stack",
+      "component": "effPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "?y",
+          "?x"
+        ],
+        "negated": false,
+        "pddl": "(on ?y ?x)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "blocks-joint-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "c",
+          "b"
+        ],
+        "negated": false,
+        "pddl": "(on c b)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "blocks-joint-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "b",
+          "e"
+        ],
+        "negated": false,
+        "pddl": "(on b e)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "blocks-joint-0003",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "e",
+          "a"
+        ],
+        "negated": false,
+        "pddl": "(on e a)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "blocks-joint-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "g"
+        ],
+        "negated": false,
+        "pddl": "(clear g)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "blocks-joint-0005",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "e",
+          "c"
+        ],
+        "negated": false,
+        "pddl": "(on e c)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "blocks-joint-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "c",
+          "a"
+        ],
+        "negated": false,
+        "pddl": "(on c a)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "blocks-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "c",
+          "a"
+        ],
+        "negated": false,
+        "pddl": "(on c a)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "blocks-joint-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "holding",
+        "args": [
+          "b"
+        ],
+        "negated": false,
+        "pddl": "(holding b)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "blocks-joint-0009",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "a",
+          "e"
+        ],
+        "negated": false,
+        "pddl": "(on a e)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "blocks-joint-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "j",
+          "h"
+        ],
+        "negated": false,
+        "pddl": "(on j h)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "blocks-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "a",
+          "e"
+        ],
+        "negated": false,
+        "pddl": "(on a e)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "blocks-joint-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "b",
+          "c"
+        ],
+        "negated": false,
+        "pddl": "(on b c)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "blocks-joint-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "b",
+          "e"
+        ],
+        "negated": false,
+        "pddl": "(on b e)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "blocks-joint-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "holding",
+        "args": [
+          "b"
+        ],
+        "negated": false,
+        "pddl": "(holding b)"
+      },
+      "operation": -1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "blocks-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "c",
+          "a"
+        ],
+        "negated": false,
+        "pddl": "(on c a)"
+      },
+      "operation": -1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "blocks-joint-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "c",
+          "a"
+        ],
+        "negated": false,
+        "pddl": "(on c a)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "blocks-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "e",
+          "a"
+        ],
+        "negated": false,
+        "pddl": "(on e a)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "blocks-joint-0005",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "e",
+          "c"
+        ],
+        "negated": false,
+        "pddl": "(on e c)"
+      },
+      "operation": -1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "blocks-joint-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "g"
+        ],
+        "negated": false,
+        "pddl": "(clear g)"
+      },
+      "operation": -1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "blocks-joint-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "j",
+          "h"
+        ],
+        "negated": false,
+        "pddl": "(on j h)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "unstack",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "handempty",
+        "args": [],
+        "negated": true,
+        "pddl": "(not (handempty ))"
+      },
+      "operation": -1,
+      "cost": 5.0,
+      "affected_ground_actions": 65
+    }
+  ],
+  "repair_count": 11,
+  "action_edits": 1,
+  "grounding_edits": 10,
+  "total_repair_cost": 15.0,
+  "evidence_scope": {
+    "unstack": 65,
+    "stack": 60,
+    "pick-up": 49,
+    "put-down": 37
+  },
+  "trusted_plan_preservation": {
+    "total": 10,
+    "preserved": 10
+  },
+  "seconds": 0.043463
+}

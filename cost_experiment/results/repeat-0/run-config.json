@@ -1,0 +1,80 @@
+{
+  "benchmark": "benchmarks/mixed",
+  "domains": 20,
+  "configs": [
+    {
+      "name": "lambda-0.25",
+      "kind": "fixed",
+      "lambda": "0.25"
+    },
+    {
+      "name": "lambda-0.5",
+      "kind": "fixed",
+      "lambda": "0.5"
+    },
+    {
+      "name": "lambda-1",
+      "kind": "fixed",
+      "lambda": "1"
+    },
+    {
+      "name": "lambda-10",
+      "kind": "fixed",
+      "lambda": "10"
+    },
+    {
+      "name": "lambda-15",
+      "kind": "fixed",
+      "lambda": "15"
+    },
+    {
+      "name": "lambda-2",
+      "kind": "fixed",
+      "lambda": "2"
+    },
+    {
+      "name": "lambda-20",
+      "kind": "fixed",
+      "lambda": "20"
+    },
+    {
+      "name": "lambda-5",
+      "kind": "fixed",
+      "lambda": "5"
+    },
+    {
+      "name": "scope-alpha-0.25",
+      "kind": "scope",
+      "alpha": 0.25,
+      "integer_scale": 1000
+    },
+    {
+      "name": "scope-alpha-0.5",
+      "kind": "scope",
+      "alpha": 0.5,
+      "integer_scale": 1000
+    },
+    {
+      "name": "scope-alpha-1",
+      "kind": "scope",
+      "alpha": 1.0,
+      "integer_scale": 1000
+    },
+    {
+      "name": "scope-alpha-2",
+      "kind": "scope",
+      "alpha": 2,
+      "integer_scale": 1000
+    },
+    {
+      "name": "scope-alpha-5",
+      "kind": "scope",
+      "alpha": 5,
+      "integer_scale": 1000
+    }
+  ],
+  "workers": 8,
+  "timeout_seconds": 300,
+  "python_hash_seed": 0,
+  "scope": "distinct (task, grounded action) instances in all evidence plans"
+}

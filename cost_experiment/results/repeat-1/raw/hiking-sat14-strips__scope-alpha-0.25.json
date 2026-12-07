@@ -1,0 +1,441 @@
+{
+  "domain": "hiking-sat14-strips",
+  "config": "scope-alpha-0.25",
+  "cost_model": {
+    "name": "scope-alpha-0.25",
+    "kind": "scope",
+    "alpha": 0.25,
+    "integer_scale": 1000
+  },
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "drive_tent",
+      "component": "precPos",
+      "atom": {
+        "predicate": "at_person",
+        "args": [
+          "?x1",
+          "?x2"
+        ],
+        "negated": false,
+        "pddl": "(at_person ?x1 ?x2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "put_up",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "at_person",
+        "args": [
+          "?x1",
+          "?x2"
+        ],
+        "negated": true,
+        "pddl": "(not (at_person ?x1 ?x2))"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "hiking-sat14-strips-joint-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "next",
+        "args": [
+          "place2",
+          "place3"
+        ],
+        "negated": false,
+        "pddl": "(next place2 place3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "hiking-sat14-strips-joint-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at_person",
+        "args": [
+          "guy0",
+          "place1"
+        ],
+        "negated": false,
+        "pddl": "(at_person guy0 place1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "hiking-sat14-strips-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "down",
+        "args": [
+          "tent0"
+        ],
+        "negated": false,
+        "pddl": "(down tent0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "hiking-sat14-strips-joint-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at_person",
+        "args": [
+          "girl2",
+          "place1"
+        ],
+        "negated": false,
+        "pddl": "(at_person girl2 place1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "hiking-sat14-strips-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "walked",
+        "args": [
+          "couple2",
+          "place0"
+        ],
+        "negated": false,
+        "pddl": "(walked couple2 place0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "hiking-sat14-strips-joint-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "partners",
+        "args": [
+          "couple2",
+          "guy0",
+          "girl2"
+        ],
+        "negated": false,
+        "pddl": "(partners couple2 guy0 girl2)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "hiking-sat14-strips-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at_car",
+        "args": [
+          "car1",
+          "place0"
+        ],
+        "negated": false,
+        "pddl": "(at_car car1 place0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "hiking-sat14-strips-joint-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at_tent",
+        "args": [
+          "tent1",
+          "place0"
+        ],
+        "negated": false,
+        "pddl": "(at_tent tent1 place0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "hiking-sat14-strips-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at_person",
+        "args": [
+          "guy0",
+          "place0"
+        ],
+        "negated": false,
+        "pddl": "(at_person guy0 place0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "hiking-sat14-strips-joint-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at_person",
+        "args": [
+          "girl1",
+          "place5"
+        ],
+        "negated": false,
+        "pddl": "(at_person girl1 place5)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "hiking-sat14-strips-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at_car",
+        "args": [
+          "car1",
+          "place0"
+        ],
+        "negated": false,
+        "pddl": "(at_car car1 place0)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "hiking-sat14-strips-joint-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "partners",
+        "args": [
+          "couple2",
+          "guy0",
+          "girl2"
+        ],
+        "negated": false,
+        "pddl": "(partners couple2 guy0 girl2)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "hiking-sat14-strips-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "walked",
+        "args": [
+          "couple2",
+          "place0"
+        ],
+        "negated": false,
+        "pddl": "(walked couple2 place0)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "hiking-sat14-strips-joint-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at_person",
+        "args": [
+          "girl1",
+          "place5"
+        ],
+        "negated": false,
+        "pddl": "(at_person girl1 place5)"
+      },
+      "operation": -1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "hiking-sat14-strips-joint-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at_person",
+        "args": [
+          "girl2",
+          "place1"
+        ],
+        "negated": false,
+        "pddl": "(at_person girl2 place1)"
+      },
+      "operation": -1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "hiking-sat14-strips-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at_person",
+        "args": [
+          "guy0",
+          "place0"
+        ],
+        "negated": false,
+        "pddl": "(at_person guy0 place0)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "hiking-sat14-strips-joint-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at_person",
+        "args": [
+          "guy0",
+          "place1"
+        ],
+        "negated": false,
+        "pddl": "(at_person guy0 place1)"
+      },
+      "operation": -1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "hiking-sat14-strips-joint-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "next",
+        "args": [
+          "place2",
+          "place3"
+        ],
+        "negated": false,
+        "pddl": "(next place2 place3)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "hiking-sat14-strips-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "down",
+        "args": [
+          "tent0"
+        ],
+        "negated": false,
+        "pddl": "(down tent0)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "hiking-sat14-strips-joint-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at_tent",
+        "args": [
+          "tent1",
+          "place0"
+        ],
+        "negated": false,
+        "pddl": "(at_tent tent1 place0)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "put_up",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "at_person",
+        "args": [
+          "?x1",
+          "?x2"
+        ],
+        "negated": true,
+        "pddl": "(not (at_person ?x1 ?x2))"
+      },
+      "operation": -1,
+      "cost": 2.158682247057409,
+      "affected_ground_actions": 102
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "drive_tent",
+      "component": "precPos",
+      "atom": {
+        "predicate": "at_person",
+        "args": [
+          "?x1",
+          "?x2"
+        ],
+        "negated": false,
+        "pddl": "(at_person ?x1 ?x2)"
+      },
+      "operation": 1,
+      "cost": 2.2441834356051436,
+      "affected_ground_actions": 144
+    }
+  ],
+  "repair_count": 12,
+  "action_edits": 2,
+  "grounding_edits": 10,
+  "total_repair_cost": 14.402865682662553,
+  "evidence_scope": {
+    "drive_tent": 144,
+    "drive_tent_passenger": 7,
+    "put_up": 102,
+    "drive": 155,
+    "walk_together": 139,
+    "put_down": 98,
+    "drive_passenger": 20
+  },
+  "trusted_plan_preservation": {
+    "total": 10,
+    "preserved": 10
+  },
+  "seconds": 0.345113
+}

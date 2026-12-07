@@ -1,0 +1,361 @@
+{
+  "domain": "sokoban-opt08-strips",
+  "config": "lambda-0.25",
+  "cost_model": {
+    "name": "lambda-0.25",
+    "kind": "fixed",
+    "lambda": "0.25"
+  },
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "move",
+      "component": "effPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "?p",
+          "?to"
+        ],
+        "negated": false,
+        "pddl": "(at ?p ?to)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "push-to-nongoal",
+      "component": "precPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "?p",
+          "?ppos"
+        ],
+        "negated": false,
+        "pddl": "(at ?p ?ppos)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "sokoban-opt08-strips-joint-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "pos-4-3"
+        ],
+        "negated": false,
+        "pddl": "(clear pos-4-3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "sokoban-opt08-strips-joint-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "pos-05-02"
+        ],
+        "negated": false,
+        "pddl": "(clear pos-05-02)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "sokoban-opt08-strips-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "pos-04-07"
+        ],
+        "negated": false,
+        "pddl": "(clear pos-04-07)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "sokoban-opt08-strips-joint-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "move-dir",
+        "args": [
+          "pos-2-3",
+          "pos-6-4",
+          "dir-left"
+        ],
+        "negated": false,
+        "pddl": "(move-dir pos-2-3 pos-6-4 dir-left)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "sokoban-opt08-strips-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "pos-7-6"
+        ],
+        "negated": false,
+        "pddl": "(clear pos-7-6)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "sokoban-opt08-strips-joint-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "stone-02",
+          "pos-3-4"
+        ],
+        "negated": false,
+        "pddl": "(at stone-02 pos-3-4)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "sokoban-opt08-strips-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "pos-03-06"
+        ],
+        "negated": false,
+        "pddl": "(clear pos-03-06)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "sokoban-opt08-strips-joint-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "move-dir",
+        "args": [
+          "pos-01-04",
+          "pos-05-03",
+          "dir-right"
+        ],
+        "negated": false,
+        "pddl": "(move-dir pos-01-04 pos-05-03 dir-right)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "sokoban-opt08-strips-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "pos-04-02"
+        ],
+        "negated": false,
+        "pddl": "(clear pos-04-02)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "sokoban-opt08-strips-joint-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "move-dir",
+        "args": [
+          "pos-2-4",
+          "pos-4-2",
+          "dir-left"
+        ],
+        "negated": false,
+        "pddl": "(move-dir pos-2-4 pos-4-2 dir-left)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "sokoban-opt08-strips-joint-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "move-dir",
+        "args": [
+          "pos-01-04",
+          "pos-05-03",
+          "dir-right"
+        ],
+        "negated": false,
+        "pddl": "(move-dir pos-01-04 pos-05-03 dir-right)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "sokoban-opt08-strips-joint-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "move-dir",
+        "args": [
+          "pos-2-3",
+          "pos-6-4",
+          "dir-left"
+        ],
+        "negated": false,
+        "pddl": "(move-dir pos-2-3 pos-6-4 dir-left)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "sokoban-opt08-strips-joint-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "move-dir",
+        "args": [
+          "pos-2-4",
+          "pos-4-2",
+          "dir-left"
+        ],
+        "negated": false,
+        "pddl": "(move-dir pos-2-4 pos-4-2 dir-left)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "sokoban-opt08-strips-joint-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "stone-02",
+          "pos-3-4"
+        ],
+        "negated": false,
+        "pddl": "(at stone-02 pos-3-4)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "push-to-nongoal",
+      "component": "precNeg",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "?ppos"
+        ],
+        "negated": true,
+        "pddl": "(not (clear ?ppos))"
+      },
+      "operation": 1,
+      "cost": 0.25,
+      "affected_ground_actions": 226
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "push-to-nongoal",
+      "component": "precPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "?to"
+        ],
+        "negated": false,
+        "pddl": "(clear ?to)"
+      },
+      "operation": -1,
+      "cost": 0.25,
+      "affected_ground_actions": 226
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "move",
+      "component": "effPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "?p",
+          "?to"
+        ],
+        "negated": false,
+        "pddl": "(at ?p ?to)"
+      },
+      "operation": 1,
+      "cost": 0.25,
+      "affected_ground_actions": 434
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "move",
+      "component": "precPos",
+      "atom": {
+        "predicate": "clear",
+        "args": [
+          "?to"
+        ],
+        "negated": false,
+        "pddl": "(clear ?to)"
+      },
+      "operation": -1,
+      "cost": 0.25,
+      "affected_ground_actions": 434
+    }
+  ],
+  "repair_count": 8,
+  "action_edits": 4,
+  "grounding_edits": 4,
+  "total_repair_cost": 5.0,
+  "evidence_scope": {
+    "move": 434,
+    "push-to-nongoal": 226,
+    "push-to-goal": 61
+  },
+  "trusted_plan_preservation": {
+    "total": 10,
+    "preserved": 10
+  },
+  "seconds": 0.933568
+}

@@ -1,0 +1,2 @@
+link-1-0,node-degree0,effNeg,1,(not (node-degree0 ?n1))
+link-1-0,cell-capacity-inc,precNeg,-1,(not (cell-capacity-inc ?c1capfrom ?c2capfrom))

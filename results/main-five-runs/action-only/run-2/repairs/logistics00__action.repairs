@@ -1,0 +1,2 @@
+load-airplane,at,precPos,1,(at ?airplane ?loc)
+unload-truck,in-city,precPos,-1,(in-city ?truck ?loc)

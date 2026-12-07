@@ -1,0 +1,6 @@
+{
+  "domain": "logistics98",
+  "config": "lambda-0.25",
+  "status": "timeout",
+  "seconds": 300
+}

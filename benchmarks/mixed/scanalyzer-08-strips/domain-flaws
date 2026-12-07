@@ -1,0 +1,2 @@
+delete-negative-effect,rotate-2,on,-1,
+add-negative-effect,analyze-4,cycle-4-with-analysis,1,(not (cycle-4-with-analysis ?s1 ?s2 ?s3 ?s4))

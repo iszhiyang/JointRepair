@@ -1,0 +1,292 @@
+[
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "visitall-opt11-strips",
+    "task": "visitall-opt11-strips-grounding-0001",
+    "task_dir": "benchmarks/grounding/visitall-opt11-strips/visitall-opt11-strips-grounding-0001",
+    "source_problem": "problem04-half.pddl",
+    "positive_plan_length": 19,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(connected loc-x0-y1 loc-x0-y0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 5,
+          "atom": "Atom connected(loc-x0-y1, loc-x0-y0)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 1,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "visitall-opt11-strips",
+    "task": "visitall-opt11-strips-grounding-0002",
+    "task_dir": "benchmarks/grounding/visitall-opt11-strips/visitall-opt11-strips-grounding-0002",
+    "source_problem": "problem03-half.pddl",
+    "positive_plan_length": 10,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(connected loc-x1-y2 loc-x2-y0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 10,
+          "atom": "Atom connected(loc-x1-y2, loc-x2-y0)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 1,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "visitall-opt11-strips",
+    "task": "visitall-opt11-strips-grounding-0003",
+    "task_dir": "benchmarks/grounding/visitall-opt11-strips/visitall-opt11-strips-grounding-0003",
+    "source_problem": "problem03-full.pddl",
+    "positive_plan_length": 10,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(connected loc-x2-y1 loc-x1-y1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 5,
+          "atom": "Atom connected(loc-x2-y1, loc-x1-y1)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 1,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "visitall-opt11-strips",
+    "task": "visitall-opt11-strips-grounding-0004",
+    "task_dir": "benchmarks/grounding/visitall-opt11-strips/visitall-opt11-strips-grounding-0004",
+    "source_problem": "problem04-full.pddl",
+    "positive_plan_length": 23,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(connected loc-x3-y1 loc-x0-y1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 23,
+          "atom": "Atom connected(loc-x3-y1, loc-x0-y1)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 1,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "visitall-opt11-strips",
+    "task": "visitall-opt11-strips-grounding-0005",
+    "task_dir": "benchmarks/grounding/visitall-opt11-strips/visitall-opt11-strips-grounding-0005",
+    "source_problem": "problem07-half.pddl",
+    "positive_plan_length": 70,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(connected loc-x1-y5 loc-x1-y6)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 4,
+          "atom": "Atom connected(loc-x1-y5, loc-x1-y6)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 1,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "visitall-opt11-strips",
+    "task": "visitall-opt11-strips-grounding-0006",
+    "task_dir": "benchmarks/grounding/visitall-opt11-strips/visitall-opt11-strips-grounding-0006",
+    "source_problem": "problem05-full.pddl",
+    "positive_plan_length": 42,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(connected loc-x3-y0 loc-x4-y4)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 42,
+          "atom": "Atom connected(loc-x3-y0, loc-x4-y4)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 1,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "visitall-opt11-strips",
+    "task": "visitall-opt11-strips-grounding-0007",
+    "task_dir": "benchmarks/grounding/visitall-opt11-strips/visitall-opt11-strips-grounding-0007",
+    "source_problem": "problem05-half.pddl",
+    "positive_plan_length": 28,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(connected loc-x1-y2 loc-x0-y2)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 9,
+          "atom": "Atom connected(loc-x1-y2, loc-x0-y2)"
+        }
+      },
+      {
+        "kind": "extra-init",
+        "literal": "(connected loc-x0-y2 loc-x3-y4)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 8,
+        "negative_action_count": 24,
+        "negative_true_failure_atom": "Atom connected(loc-x0-y2, loc-x3-y4)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 1,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "visitall-opt11-strips",
+    "task": "visitall-opt11-strips-grounding-0008",
+    "task_dir": "benchmarks/grounding/visitall-opt11-strips/visitall-opt11-strips-grounding-0008",
+    "source_problem": "problem02-full.pddl",
+    "positive_plan_length": 3,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(connected loc-x1-y1 loc-x0-y1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom connected(loc-x1-y1, loc-x0-y1)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 1,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "visitall-opt11-strips",
+    "task": "visitall-opt11-strips-grounding-0009",
+    "task_dir": "benchmarks/grounding/visitall-opt11-strips/visitall-opt11-strips-grounding-0009",
+    "source_problem": "problem06-half.pddl",
+    "positive_plan_length": 49,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(connected loc-x1-y3 loc-x0-y3)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 4,
+          "atom": "Atom connected(loc-x1-y3, loc-x0-y3)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 1,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "visitall-opt11-strips",
+    "task": "visitall-opt11-strips-grounding-0010",
+    "task_dir": "benchmarks/grounding/visitall-opt11-strips/visitall-opt11-strips-grounding-0010",
+    "source_problem": "problem06-full.pddl",
+    "positive_plan_length": 90,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(connected loc-x2-y2 loc-x4-y5)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 90,
+          "atom": "Atom connected(loc-x2-y2, loc-x4-y5)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 1,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  }
+]

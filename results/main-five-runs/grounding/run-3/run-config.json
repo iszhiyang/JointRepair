@@ -1,0 +1,13 @@
+{
+  "benchmark": "benchmarks/grounding",
+  "domains": 24,
+  "methods": [
+    "action",
+    "grounding",
+    "joint"
+  ],
+  "workers": 8,
+  "timeout_seconds": 300,
+  "precision": "micro exact inverse edits / all returned edits",
+  "recall": "micro recovered inverse edits / all true inverse edits; failures count as zero"
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "task": "barman-opt11-strips-grounding-0002",
+    "reason": "no-natural-replacement-found",
+    "removed_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(next l1 l1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 109,
+          "atom": "Atom next(l1, l1)"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,300 @@
+[
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "elevators-opt08-strips",
+    "task": "elevators-opt08-strips-grounding-0001",
+    "task_dir": "benchmarks/grounding/elevators-opt08-strips/elevators-opt08-strips-grounding-0001",
+    "source_problem": "p26.pddl",
+    "positive_plan_length": 27,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(can-hold slow2-0 n1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 2,
+          "atom": "Atom can-hold(slow2-0, n1)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "elevators-opt08-strips",
+    "task": "elevators-opt08-strips-grounding-0002",
+    "task_dir": "benchmarks/grounding/elevators-opt08-strips/elevators-opt08-strips-grounding-0002",
+    "source_problem": "p07.pddl",
+    "positive_plan_length": 48,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(next n7 n2)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 48,
+          "atom": "Atom next(n7, n2)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "elevators-opt08-strips",
+    "task": "elevators-opt08-strips-grounding-0003",
+    "task_dir": "benchmarks/grounding/elevators-opt08-strips/elevators-opt08-strips-grounding-0003",
+    "source_problem": "p29.pddl",
+    "positive_plan_length": 47,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(passenger-at p0 n11)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 13,
+          "atom": "Atom passenger-at(p0, n11)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "elevators-opt08-strips",
+    "task": "elevators-opt08-strips-grounding-0004",
+    "task_dir": "benchmarks/grounding/elevators-opt08-strips/elevators-opt08-strips-grounding-0004",
+    "source_problem": "p17.pddl",
+    "positive_plan_length": 41,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(lift-at slow0-0 n8)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 41,
+          "atom": "Atom lift-at(slow0-0, n8)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "elevators-opt08-strips",
+    "task": "elevators-opt08-strips-grounding-0005",
+    "task_dir": "benchmarks/grounding/elevators-opt08-strips/elevators-opt08-strips-grounding-0005",
+    "source_problem": "p21.pddl",
+    "positive_plan_length": 19,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(reachable-floor slow2-0 n11)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 5,
+          "atom": "Atom reachable-floor(slow2-0, n11)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(passenger-at p0 n10)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 15,
+        "negative_action_count": 15,
+        "negative_true_failure_atom": "Atom passenger-at(p0, n10)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "elevators-opt08-strips",
+    "task": "elevators-opt08-strips-grounding-0006",
+    "task_dir": "benchmarks/grounding/elevators-opt08-strips/elevators-opt08-strips-grounding-0006",
+    "source_problem": "p13.pddl",
+    "positive_plan_length": 22,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(lift-at slow0-0 n12)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 22,
+          "atom": "Atom lift-at(slow0-0, n12)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "elevators-opt08-strips",
+    "task": "elevators-opt08-strips-grounding-0007",
+    "task_dir": "benchmarks/grounding/elevators-opt08-strips/elevators-opt08-strips-grounding-0007",
+    "source_problem": "p11.pddl",
+    "positive_plan_length": 22,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(passenger-at p2 n2)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 4,
+          "atom": "Atom passenger-at(p2, n2)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(passenger-at p2 n7)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 12,
+        "negative_action_count": 12,
+        "negative_true_failure_atom": "Atom passenger-at(p2, n7)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "elevators-opt08-strips",
+    "task": "elevators-opt08-strips-grounding-0008",
+    "task_dir": "benchmarks/grounding/elevators-opt08-strips/elevators-opt08-strips-grounding-0008",
+    "source_problem": "p14.pddl",
+    "positive_plan_length": 32,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(lift-at fast0 n2)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 32,
+          "atom": "Atom lift-at(fast0, n2)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "elevators-opt08-strips",
+    "task": "elevators-opt08-strips-grounding-0009",
+    "task_dir": "benchmarks/grounding/elevators-opt08-strips/elevators-opt08-strips-grounding-0009",
+    "source_problem": "p05.pddl",
+    "positive_plan_length": 30,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(above n4 n8)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 19,
+          "atom": "Atom above(n4, n8)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "elevators-opt08-strips",
+    "task": "elevators-opt08-strips-grounding-0010",
+    "task_dir": "benchmarks/grounding/elevators-opt08-strips/elevators-opt08-strips-grounding-0010",
+    "source_problem": "p04.pddl",
+    "positive_plan_length": 28,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(passenger-at p1 n3)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 24,
+        "negative_action_count": 24,
+        "negative_true_failure_atom": "Atom passenger-at(p1, n3)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 6,
+    "positive_witnesses": 0,
+    "negative_witnesses": 1
+  }
+]

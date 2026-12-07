@@ -1,0 +1,8 @@
+(drive_tent girl0 place0 place1 car0 tent0)
+(put_up girl0 place1 tent0)
+(walk_together tent0 place1 guy1 place0 girl1 couple1)
+(put_down girl0 place1 tent0)
+(drive_tent girl0 place1 place2 car0 tent0)
+(put_up girl0 place2 tent0)
+(walk_together tent0 place2 guy1 place1 girl1 couple1)
+; cost = 7 (unit cost)

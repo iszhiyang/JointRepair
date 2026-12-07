@@ -1,0 +1,413 @@
+{
+  "domain": "satellite",
+  "config": "lambda-5",
+  "cost_model": {
+    "name": "lambda-5",
+    "kind": "fixed",
+    "lambda": "5"
+  },
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "switch_on",
+      "component": "precPos",
+      "atom": {
+        "predicate": "on_board",
+        "args": [
+          "?i",
+          "?s"
+        ],
+        "negated": false,
+        "pddl": "(on_board ?i ?s)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "turn_to",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "pointing",
+        "args": [
+          "?s",
+          "?d_prev"
+        ],
+        "negated": true,
+        "pddl": "(not (pointing ?s ?d_prev))"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "satellite-joint-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "have_image",
+        "args": [
+          "star14",
+          "thermograph1"
+        ],
+        "negated": false,
+        "pddl": "(have_image star14 thermograph1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-joint-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "pointing",
+        "args": [
+          "satellite1",
+          "star9"
+        ],
+        "negated": false,
+        "pddl": "(pointing satellite1 star9)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "satellite",
+        "args": [
+          "satellite1"
+        ],
+        "negated": false,
+        "pddl": "(satellite satellite1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "satellite-joint-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "calibration_target",
+        "args": [
+          "instrument5",
+          "star4"
+        ],
+        "negated": false,
+        "pddl": "(calibration_target instrument5 star4)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "instrument",
+        "args": [
+          "instrument4"
+        ],
+        "negated": false,
+        "pddl": "(instrument instrument4)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "satellite-joint-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "pointing",
+        "args": [
+          "satellite3",
+          "phenomenon40"
+        ],
+        "negated": false,
+        "pddl": "(pointing satellite3 phenomenon40)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "supports",
+        "args": [
+          "instrument6",
+          "image1"
+        ],
+        "negated": false,
+        "pddl": "(supports instrument6 image1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "satellite-joint-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on_board",
+        "args": [
+          "instrument3",
+          "satellite1"
+        ],
+        "negated": false,
+        "pddl": "(on_board instrument3 satellite1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "power_avail",
+        "args": [
+          "satellite0"
+        ],
+        "negated": false,
+        "pddl": "(power_avail satellite0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "satellite-joint-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "supports",
+        "args": [
+          "instrument8",
+          "thermograph2"
+        ],
+        "negated": false,
+        "pddl": "(supports instrument8 thermograph2)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-joint-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "on_board",
+        "args": [
+          "instrument3",
+          "satellite1"
+        ],
+        "negated": false,
+        "pddl": "(on_board instrument3 satellite1)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "instrument",
+        "args": [
+          "instrument4"
+        ],
+        "negated": false,
+        "pddl": "(instrument instrument4)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-joint-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "calibration_target",
+        "args": [
+          "instrument5",
+          "star4"
+        ],
+        "negated": false,
+        "pddl": "(calibration_target instrument5 star4)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "supports",
+        "args": [
+          "instrument6",
+          "image1"
+        ],
+        "negated": false,
+        "pddl": "(supports instrument6 image1)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-joint-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "supports",
+        "args": [
+          "instrument8",
+          "thermograph2"
+        ],
+        "negated": false,
+        "pddl": "(supports instrument8 thermograph2)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "power_avail",
+        "args": [
+          "satellite0"
+        ],
+        "negated": false,
+        "pddl": "(power_avail satellite0)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-joint-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "pointing",
+        "args": [
+          "satellite1",
+          "star9"
+        ],
+        "negated": false,
+        "pddl": "(pointing satellite1 star9)"
+      },
+      "operation": -1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "satellite",
+        "args": [
+          "satellite1"
+        ],
+        "negated": false,
+        "pddl": "(satellite satellite1)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-joint-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "pointing",
+        "args": [
+          "satellite3",
+          "phenomenon40"
+        ],
+        "negated": false,
+        "pddl": "(pointing satellite3 phenomenon40)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "satellite-joint-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "have_image",
+        "args": [
+          "star14",
+          "thermograph1"
+        ],
+        "negated": false,
+        "pddl": "(have_image star14 thermograph1)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "turn_to",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "pointing",
+        "args": [
+          "?s",
+          "?d_prev"
+        ],
+        "negated": true,
+        "pddl": "(not (pointing ?s ?d_prev))"
+      },
+      "operation": 1,
+      "cost": 5.0,
+      "affected_ground_actions": 241
+    }
+  ],
+  "repair_count": 11,
+  "action_edits": 1,
+  "grounding_edits": 10,
+  "total_repair_cost": 15.0,
+  "evidence_scope": {
+    "switch_on": 28,
+    "turn_to": 241,
+    "calibrate": 26,
+    "take_image": 168
+  },
+  "trusted_plan_preservation": {
+    "total": 10,
+    "preserved": 10
+  },
+  "seconds": 16.301555
+}

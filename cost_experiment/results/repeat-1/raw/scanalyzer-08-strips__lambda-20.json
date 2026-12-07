@@ -1,0 +1,422 @@
+{
+  "domain": "scanalyzer-08-strips",
+  "config": "lambda-20",
+  "cost_model": {
+    "name": "lambda-20",
+    "kind": "fixed",
+    "lambda": "20"
+  },
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "analyze-4",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "cycle-4-with-analysis",
+        "args": [
+          "?s1",
+          "?s2",
+          "?s3",
+          "?s4"
+        ],
+        "negated": true,
+        "pddl": "(not (cycle-4-with-analysis ?s1 ?s2 ?s3 ?s4))"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "rotate-2",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "?c1",
+          "?s1"
+        ],
+        "negated": true,
+        "pddl": "(not (on ?c1 ?s1))"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "scanalyzer-08-strips-joint-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "analyzed",
+        "args": [
+          "car-in-2"
+        ],
+        "negated": false,
+        "pddl": "(analyzed car-in-2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "scanalyzer-08-strips-joint-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "car-in-1a",
+          "seg-out-1a"
+        ],
+        "negated": false,
+        "pddl": "(on car-in-1a seg-out-1a)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "scanalyzer-08-strips-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "car-out-1",
+          "seg-out-1"
+        ],
+        "negated": false,
+        "pddl": "(on car-out-1 seg-out-1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "scanalyzer-08-strips-joint-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "car-out-2",
+          "seg-in-9"
+        ],
+        "negated": false,
+        "pddl": "(on car-out-2 seg-in-9)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "scanalyzer-08-strips-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "car-out-2b",
+          "seg-out-2b"
+        ],
+        "negated": false,
+        "pddl": "(on car-out-2b seg-out-2b)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "scanalyzer-08-strips-joint-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "car-out-4",
+          "seg-in-4"
+        ],
+        "negated": false,
+        "pddl": "(on car-out-4 seg-in-4)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "scanalyzer-08-strips-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "car-in-1a",
+          "seg-in-1a"
+        ],
+        "negated": false,
+        "pddl": "(on car-in-1a seg-in-1a)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "scanalyzer-08-strips-joint-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "car-in-2",
+          "seg-out-2"
+        ],
+        "negated": false,
+        "pddl": "(on car-in-2 seg-out-2)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "scanalyzer-08-strips-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "car-out-3",
+          "seg-out-3"
+        ],
+        "negated": false,
+        "pddl": "(on car-out-3 seg-out-3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "scanalyzer-08-strips-joint-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "car-out-1a",
+          "seg-out-1a"
+        ],
+        "negated": false,
+        "pddl": "(on car-out-1a seg-out-1a)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "scanalyzer-08-strips-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "car-in-1a",
+          "seg-in-1a"
+        ],
+        "negated": false,
+        "pddl": "(on car-in-1a seg-in-1a)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "scanalyzer-08-strips-joint-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "car-in-1a",
+          "seg-out-1a"
+        ],
+        "negated": false,
+        "pddl": "(on car-in-1a seg-out-1a)"
+      },
+      "operation": -1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "scanalyzer-08-strips-joint-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "car-in-2",
+          "seg-out-2"
+        ],
+        "negated": false,
+        "pddl": "(on car-in-2 seg-out-2)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "scanalyzer-08-strips-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "car-out-1",
+          "seg-out-1"
+        ],
+        "negated": false,
+        "pddl": "(on car-out-1 seg-out-1)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "scanalyzer-08-strips-joint-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "car-out-1a",
+          "seg-out-1a"
+        ],
+        "negated": false,
+        "pddl": "(on car-out-1a seg-out-1a)"
+      },
+      "operation": -1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "scanalyzer-08-strips-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "car-out-2b",
+          "seg-out-2b"
+        ],
+        "negated": false,
+        "pddl": "(on car-out-2b seg-out-2b)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "scanalyzer-08-strips-joint-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "car-out-3",
+          "seg-in-1"
+        ],
+        "negated": false,
+        "pddl": "(on car-out-3 seg-in-1)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "scanalyzer-08-strips-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "car-out-3",
+          "seg-out-3"
+        ],
+        "negated": false,
+        "pddl": "(on car-out-3 seg-out-3)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "scanalyzer-08-strips-joint-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "car-out-4",
+          "seg-in-4"
+        ],
+        "negated": false,
+        "pddl": "(on car-out-4 seg-in-4)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "analyze-4",
+      "component": "precPos",
+      "atom": {
+        "predicate": "cycle-4-with-analysis",
+        "args": [
+          "?s1",
+          "?s2",
+          "?s3",
+          "?s4"
+        ],
+        "negated": false,
+        "pddl": "(cycle-4-with-analysis ?s1 ?s2 ?s3 ?s4)"
+      },
+      "operation": -1,
+      "cost": 20.0,
+      "affected_ground_actions": 20
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "analyze-2",
+      "component": "precNeg",
+      "atom": {
+        "predicate": "on",
+        "args": [
+          "?c1",
+          "?s2"
+        ],
+        "negated": true,
+        "pddl": "(not (on ?c1 ?s2))"
+      },
+      "operation": 1,
+      "cost": 20.0,
+      "affected_ground_actions": 84
+    }
+  ],
+  "repair_count": 11,
+  "action_edits": 2,
+  "grounding_edits": 9,
+  "total_repair_cost": 49.0,
+  "evidence_scope": {
+    "analyze-2": 84,
+    "rotate-2": 140,
+    "analyze-4": 20,
+    "rotate-4": 41
+  },
+  "trusted_plan_preservation": {
+    "total": 10,
+    "preserved": 10
+  },
+  "seconds": 0.19971
+}

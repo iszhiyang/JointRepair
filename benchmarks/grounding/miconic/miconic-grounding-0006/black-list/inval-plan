@@ -1,0 +1,7 @@
+(up f0 f1)
+(board f1 p0)
+(board f1 p1)
+(up f1 f3)
+(depart f3 p1)
+(depart f3 p0)
+; cost = 6 (unit cost)

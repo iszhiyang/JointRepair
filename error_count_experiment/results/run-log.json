@@ -1,0 +1,122 @@
+[
+  {
+    "variant": "a1-g10",
+    "returncode": 0,
+    "stdout": "driverlog grounding ok 0.122743\ndriverlog action no_solution 0.177388\nelevators-opt08-strips action no_solution 0.132053\ndriverlog joint ok 0.332936\nelevators-opt08-strips grounding no_solution 0.051291\nhiking-opt14-strips action no_solution 0.105865\nhiking-opt14-strips grounding no_solution 0.034056\nhiking-opt14-strips joint ok 1.198114\nlogistics98 action no_solution 0.708012\nlogistics98 grounding no_solution 0.080733\nelevators-opt08-strips joint ok 4.847222\nrovers action no_solution 0.327271\nrovers grounding no_solution 0.147781\nrovers joint ok 0.224594\nlogistics98 joint ok 11.869868\n",
+    "stderr": ""
+  },
+  {
+    "variant": "a1-g15",
+    "returncode": 0,
+    "stdout": "driverlog grounding ok 0.151944\ndriverlog action no_solution 0.327607\nelevators-opt08-strips action no_solution 0.145168\nelevators-opt08-strips grounding no_solution 0.05101\ndriverlog joint ok 10.549841\nhiking-opt14-strips action no_solution 0.068924\nhiking-opt14-strips grounding no_solution 0.022467\nelevators-opt08-strips joint ok 12.917783\nlogistics98 action no_solution 0.720781\nlogistics98 grounding no_solution 0.05788\nlogistics98 joint ok 38.805823\nrovers action no_solution 1.228279\nrovers grounding no_solution 0.143653\nrovers joint ok 10.719497\nhiking-opt14-strips joint timeout 300.104301\n",
+    "stderr": ""
+  },
+  {
+    "variant": "a1-g2",
+    "returncode": 0,
+    "stdout": "driverlog grounding ok 0.070454\ndriverlog action ok 0.119249\ndriverlog joint ok 0.105124\nelevators-opt08-strips grounding no_solution 0.041126\nelevators-opt08-strips action ok 1.525973\nhiking-opt14-strips action no_solution 0.111266\nhiking-opt14-strips grounding no_solution 0.033092\nelevators-opt08-strips joint ok 1.751201\nhiking-opt14-strips joint ok 0.784931\nlogistics98 grounding no_solution 0.060955\nlogistics98 joint ok 0.330551\nrovers action no_solution 0.160164\nrovers grounding no_solution 0.086799\nrovers joint ok 0.227347\nlogistics98 action timeout 300.104282\n",
+    "stderr": ""
+  },
+  {
+    "variant": "a1-g20",
+    "returncode": 0,
+    "stdout": "driverlog grounding ok 0.179455\ndriverlog action no_solution 0.406144\nelevators-opt08-strips action no_solution 0.139208\nelevators-opt08-strips grounding no_solution 0.05844\nelevators-opt08-strips joint ok 34.174973\nhiking-opt14-strips action no_solution 0.117683\nhiking-opt14-strips grounding no_solution 0.038472\ndriverlog joint ok 39.370639\nlogistics98 action no_solution 0.651379\nlogistics98 grounding no_solution 0.108209\nlogistics98 joint ok 67.089732\nrovers action no_solution 0.35019\nrovers grounding no_solution 0.083446\nrovers joint ok 7.069749\nhiking-opt14-strips joint timeout 300.10381\n",
+    "stderr": ""
+  },
+  {
+    "variant": "a1-g5",
+    "returncode": 0,
+    "stdout": "driverlog grounding ok 0.111045\ndriverlog action no_solution 0.267977\ndriverlog joint ok 0.25212\nelevators-opt08-strips action no_solution 0.167841\nelevators-opt08-strips grounding no_solution 0.040301\nhiking-opt14-strips action no_solution 0.068256\nhiking-opt14-strips grounding no_solution 0.021329\nhiking-opt14-strips joint ok 0.519611\nelevators-opt08-strips joint ok 3.809505\nlogistics98 grounding no_solution 0.039083\nlogistics98 joint ok 6.074435\nrovers action no_solution 0.153203\nrovers grounding no_solution 0.097972\nrovers joint ok 0.230536\nlogistics98 action timeout 300.105102\n",
+    "stderr": ""
+  },
+  {
+    "variant": "a2-g10",
+    "returncode": 0,
+    "stdout": "driverlog grounding no_solution 0.032255\ndriverlog action no_solution 0.17185\ndriverlog joint ok 0.242922\nelevators-opt08-strips action no_solution 0.135304\nelevators-opt08-strips grounding no_solution 0.033422\nhiking-opt14-strips action no_solution 0.114899\nhiking-opt14-strips grounding no_solution 0.028929\nhiking-opt14-strips joint ok 1.542393\nlogistics98 action no_solution 1.47351\nlogistics98 grounding no_solution 0.077824\nelevators-opt08-strips joint ok 5.271324\nrovers action no_solution 0.204002\nrovers grounding no_solution 0.083079\nrovers joint ok 0.216948\nlogistics98 joint ok 33.836339\n",
+    "stderr": ""
+  },
+  {
+    "variant": "a2-g15",
+    "returncode": 0,
+    "stdout": "driverlog grounding no_solution 0.041123\ndriverlog action no_solution 0.155998\nelevators-opt08-strips action no_solution 0.147711\nelevators-opt08-strips grounding no_solution 0.047953\ndriverlog joint ok 0.509432\nhiking-opt14-strips action no_solution 0.074115\nhiking-opt14-strips grounding no_solution 0.020231\nelevators-opt08-strips joint ok 41.170647\nlogistics98 action no_solution 0.925969\nlogistics98 grounding no_solution 0.09368\nlogistics98 joint ok 140.373479\nrovers action no_solution 0.332077\nrovers grounding no_solution 0.144818\nrovers joint ok 0.352004\nhiking-opt14-strips joint timeout 300.106428\n",
+    "stderr": ""
+  },
+  {
+    "variant": "a2-g2",
+    "returncode": 0,
+    "stdout": "driverlog grounding no_solution 0.047726\ndriverlog action ok 0.108439\ndriverlog joint ok 0.120451\nelevators-opt08-strips grounding no_solution 0.040163\nelevators-opt08-strips action ok 0.940075\nhiking-opt14-strips action no_solution 0.112617\nhiking-opt14-strips grounding no_solution 0.029846\nelevators-opt08-strips joint ok 1.256368\nhiking-opt14-strips joint ok 0.782486\nlogistics98 grounding no_solution 0.05706\nlogistics98 joint ok 141.643844\nrovers action no_solution 0.235948\nrovers grounding no_solution 0.121084\nrovers joint ok 0.360335\nlogistics98 action timeout 300.105311\n",
+    "stderr": ""
+  },
+  {
+    "variant": "a2-g20",
+    "returncode": 0,
+    "stdout": "driverlog grounding no_solution 0.063609\ndriverlog action no_solution 0.233216\nelevators-opt08-strips action no_solution 0.153213\nelevators-opt08-strips grounding no_solution 0.060237\ndriverlog joint ok 0.718433\nhiking-opt14-strips action no_solution 0.135995\nhiking-opt14-strips grounding no_solution 0.036239\nelevators-opt08-strips joint ok 15.187545\nlogistics98 action no_solution 0.44176\nlogistics98 grounding no_solution 0.078962\nlogistics98 joint ok 148.824045\nrovers action no_solution 0.324656\nrovers grounding no_solution 0.084107\nrovers joint ok 0.224852\nhiking-opt14-strips joint timeout 300.103893\n",
+    "stderr": ""
+  },
+  {
+    "variant": "a2-g5",
+    "returncode": 0,
+    "stdout": "driverlog grounding no_solution 0.048671\ndriverlog action no_solution 0.273197\ndriverlog joint ok 0.314452\nelevators-opt08-strips action no_solution 0.120134\nelevators-opt08-strips grounding no_solution 0.046137\nhiking-opt14-strips action no_solution 0.120512\nhiking-opt14-strips grounding no_solution 0.031068\nhiking-opt14-strips joint ok 0.889758\nelevators-opt08-strips joint ok 4.201599\nlogistics98 grounding no_solution 0.059673\nlogistics98 joint ok 150.868599\nrovers action no_solution 0.237038\nrovers grounding no_solution 0.148468\nrovers joint ok 0.366939\nlogistics98 action timeout 300.104365\n",
+    "stderr": ""
+  },
+  {
+    "variant": "a4-g10",
+    "returncode": 0,
+    "stdout": "driverlog grounding no_solution 0.052027\ndriverlog action no_solution 0.107943\nelevators-opt08-strips action no_solution 0.12786\ndriverlog joint ok 0.274044\nelevators-opt08-strips grounding no_solution 0.050954\nhiking-opt14-strips action no_solution 0.63253\nhiking-opt14-strips grounding no_solution 0.018934\nhiking-opt14-strips joint ok 1.161382\nelevators-opt08-strips joint ok 4.822071\nlogistics98 grounding no_solution 0.02978\nlogistics98 joint ok 105.283223\nrovers action no_solution 0.322072\nrovers grounding no_solution 0.183184\nrovers joint ok 0.334104\nlogistics98 action timeout 300.10488\n",
+    "stderr": ""
+  },
+  {
+    "variant": "a4-g15",
+    "returncode": 0,
+    "stdout": "driverlog grounding no_solution 0.069091\ndriverlog action no_solution 0.143858\nelevators-opt08-strips action no_solution 0.130633\nelevators-opt08-strips grounding no_solution 0.048442\ndriverlog joint ok 0.387528\nhiking-opt14-strips action no_solution 0.146396\nhiking-opt14-strips grounding no_solution 0.017259\nhiking-opt14-strips joint ok 3.263044\nelevators-opt08-strips joint ok 21.958948\nlogistics98 grounding no_solution 0.054184\nlogistics98 joint ok 100.492001\nrovers action no_solution 0.191155\nrovers grounding no_solution 0.108887\nrovers joint ok 0.208416\nlogistics98 action timeout 300.106378\n",
+    "stderr": ""
+  },
+  {
+    "variant": "a4-g2",
+    "returncode": 0,
+    "stdout": "driverlog grounding no_solution 0.045938\ndriverlog action ok 0.124797\ndriverlog joint ok 0.132575\nelevators-opt08-strips grounding no_solution 0.040357\nelevators-opt08-strips action ok 1.228177\nelevators-opt08-strips joint ok 1.24758\nhiking-opt14-strips grounding no_solution 0.017141\nhiking-opt14-strips action ok 0.533221\nhiking-opt14-strips joint ok 0.688199\nlogistics98 grounding no_solution 0.050836\nlogistics98 joint ok 134.779564\nrovers action no_solution 0.205222\nrovers grounding no_solution 0.091942\nrovers joint ok 0.208301\nlogistics98 action timeout 300.103572\n",
+    "stderr": ""
+  },
+  {
+    "variant": "a4-g20",
+    "returncode": 0,
+    "stdout": "driverlog grounding no_solution 0.041445\ndriverlog action no_solution 0.232237\nelevators-opt08-strips action no_solution 0.139668\nelevators-opt08-strips grounding no_solution 0.055359\ndriverlog joint ok 0.627999\nhiking-opt14-strips action no_solution 0.136997\nhiking-opt14-strips grounding no_solution 0.018873\nelevators-opt08-strips joint ok 15.735998\nhiking-opt14-strips joint ok 58.36122\nlogistics98 grounding no_solution 0.055112\nlogistics98 joint ok 30.411782\nrovers action no_solution 0.540044\nrovers grounding no_solution 0.186378\nrovers joint ok 0.366866\nlogistics98 action timeout 300.027559\n",
+    "stderr": ""
+  },
+  {
+    "variant": "a4-g5",
+    "returncode": 0,
+    "stdout": "driverlog grounding no_solution 0.02874\ndriverlog action no_solution 0.12138\ndriverlog joint ok 0.10201\nelevators-opt08-strips grounding no_solution 0.024271\nelevators-opt08-strips action no_solution 0.286306\nhiking-opt14-strips action no_solution 0.525735\nhiking-opt14-strips grounding no_solution 0.016981\nhiking-opt14-strips joint ok 0.788098\nelevators-opt08-strips joint ok 4.65319\nlogistics98 grounding no_solution 0.047262\nlogistics98 joint ok 19.047861\nrovers action no_solution 0.263234\nrovers grounding no_solution 0.17453\nrovers joint ok 0.182203\nlogistics98 action timeout 300.104561\n",
+    "stderr": ""
+  },
+  {
+    "variant": "a6-g10",
+    "returncode": 0,
+    "stdout": "driverlog action no_solution 0.088882\ndriverlog grounding no_solution 0.051827\nelevators-opt08-strips action no_solution 0.158357\ndriverlog joint ok 0.222651\nelevators-opt08-strips grounding no_solution 0.045353\nhiking-opt14-strips action no_solution 0.532784\nhiking-opt14-strips grounding no_solution 0.015785\nhiking-opt14-strips joint ok 1.313299\nlogistics98 action no_solution 3.150059\nlogistics98 grounding no_solution 0.030417\nelevators-opt08-strips joint ok 5.963518\nrovers action no_solution 0.192387\nrovers grounding no_solution 0.106799\nrovers joint ok 0.211738\nlogistics98 joint ok 3.367305\n",
+    "stderr": ""
+  },
+  {
+    "variant": "a6-g15",
+    "returncode": 0,
+    "stdout": "driverlog action no_solution 0.085266\ndriverlog grounding no_solution 0.06065\nelevators-opt08-strips action no_solution 0.159726\ndriverlog joint ok 0.328058\nelevators-opt08-strips grounding no_solution 0.049525\nhiking-opt14-strips action no_solution 0.098718\nhiking-opt14-strips grounding no_solution 0.017224\nhiking-opt14-strips joint ok 7.708989\nlogistics98 action no_solution 0.325989\nlogistics98 grounding no_solution 0.047761\nlogistics98 joint ok 5.292597\nrovers action no_solution 0.239672\nrovers grounding no_solution 0.106247\nrovers joint ok 0.319351\nelevators-opt08-strips joint ok 18.880107\n",
+    "stderr": ""
+  },
+  {
+    "variant": "a6-g2",
+    "returncode": 0,
+    "stdout": "driverlog grounding no_solution 0.027949\ndriverlog action ok 0.117967\ndriverlog joint ok 0.077992\nelevators-opt08-strips grounding no_solution 0.024703\nelevators-opt08-strips action ok 0.935381\nelevators-opt08-strips joint ok 1.013703\nhiking-opt14-strips grounding no_solution 0.010689\nhiking-opt14-strips action ok 0.30597\nhiking-opt14-strips joint ok 0.414809\nlogistics98 grounding no_solution 0.030685\nlogistics98 action no_solution 3.081253\nlogistics98 joint ok 3.066314\nrovers grounding no_solution 0.091751\nrovers action no_solution 2.280241\nrovers joint ok 1.923146\n",
+    "stderr": ""
+  },
+  {
+    "variant": "a6-g20",
+    "returncode": 0,
+    "stdout": "driverlog grounding no_solution 0.062522\ndriverlog action no_solution 0.131564\nelevators-opt08-strips action no_solution 0.098613\nelevators-opt08-strips grounding no_solution 0.031755\ndriverlog joint ok 0.77442\nhiking-opt14-strips action no_solution 0.094063\nhiking-opt14-strips grounding no_solution 0.016872\nelevators-opt08-strips joint ok 26.597972\nlogistics98 action no_solution 0.353537\nlogistics98 grounding no_solution 0.029013\nhiking-opt14-strips joint ok 33.075686\nrovers action no_solution 0.297107\nrovers grounding no_solution 0.100008\nrovers joint ok 0.200225\nlogistics98 joint ok 21.60894\n",
+    "stderr": ""
+  },
+  {
+    "variant": "a6-g5",
+    "returncode": 0,
+    "stdout": "driverlog grounding no_solution 0.027719\ndriverlog action no_solution 0.11599\ndriverlog joint ok 0.140484\nelevators-opt08-strips grounding no_solution 0.04098\nelevators-opt08-strips action no_solution 0.247061\nhiking-opt14-strips action no_solution 0.338231\nhiking-opt14-strips grounding no_solution 0.010522\nhiking-opt14-strips joint ok 0.46314\nlogistics98 action no_solution 2.57949\nlogistics98 grounding no_solution 0.031083\nelevators-opt08-strips joint ok 4.630831\nrovers action no_solution 0.144127\nrovers grounding no_solution 0.104363\nrovers joint ok 0.16547\nlogistics98 joint ok 3.834175\n",
+    "stderr": ""
+  }
+]

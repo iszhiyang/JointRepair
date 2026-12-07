@@ -1,0 +1,708 @@
+[
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "driverlog",
+    "task": "driverlog-joint-0001",
+    "task_dir": "error_count_experiment/data/a4-g2/driverlog/driverlog-joint-0001",
+    "source_problem": "p10.pddl",
+    "positive_plan_length": 18,
+    "accepted_errors": [],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "drive-truck",
+        "predicate": "at",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(at ?driver ?loc-from)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 18,
+        "negative_action_count": 18,
+        "negative_true_failure_atom": "Atom at(driver1, s1)",
+        "witness_source_problem": "p10.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "disembark-truck",
+        "predicate": "at",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 32,
+          "atom": "Atom at(driver2, s4)"
+        },
+        "witness_source_problem": "p11.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "disembark-truck",
+        "predicate": "driver",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (driver ?driver))",
+        "witness_preference": "positive",
+        "witness_source_problem": "p02.pddl",
+        "witness": "positive"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "disembark-truck",
+        "predicate": "empty",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness_source_problem": "p02.pddl",
+        "witness": "negative"
+      }
+    ],
+    "positive_witnesses": 0,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "driverlog",
+    "task": "driverlog-joint-0002",
+    "task_dir": "error_count_experiment/data/a4-g2/driverlog/driverlog-joint-0002",
+    "source_problem": "p11.pddl",
+    "positive_plan_length": 32,
+    "accepted_errors": [],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "drive-truck",
+        "predicate": "at",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(at ?driver ?loc-from)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 18,
+        "negative_action_count": 18,
+        "negative_true_failure_atom": "Atom at(driver1, s1)",
+        "witness_source_problem": "p10.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "disembark-truck",
+        "predicate": "at",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 32,
+          "atom": "Atom at(driver2, s4)"
+        },
+        "witness_source_problem": "p11.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "disembark-truck",
+        "predicate": "driver",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (driver ?driver))",
+        "witness_preference": "positive",
+        "witness_source_problem": "p02.pddl",
+        "witness": "positive"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "disembark-truck",
+        "predicate": "empty",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness_source_problem": "p02.pddl",
+        "witness": "negative"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "driverlog",
+    "task": "driverlog-joint-0003",
+    "task_dir": "error_count_experiment/data/a4-g2/driverlog/driverlog-joint-0003",
+    "source_problem": "p02.pddl",
+    "positive_plan_length": 23,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(path p0-1 s1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 2,
+          "atom": "Atom path(p0-1, s1)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "drive-truck",
+        "predicate": "at",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(at ?driver ?loc-from)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 18,
+        "negative_action_count": 18,
+        "negative_true_failure_atom": "Atom at(driver1, s1)",
+        "witness_source_problem": "p10.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "disembark-truck",
+        "predicate": "at",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 32,
+          "atom": "Atom at(driver2, s4)"
+        },
+        "witness_source_problem": "p11.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "disembark-truck",
+        "predicate": "driver",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (driver ?driver))",
+        "witness_preference": "positive",
+        "witness_source_problem": "p02.pddl",
+        "witness": "positive"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "disembark-truck",
+        "predicate": "empty",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness_source_problem": "p02.pddl",
+        "witness": "negative"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "driverlog",
+    "task": "driverlog-joint-0004",
+    "task_dir": "error_count_experiment/data/a4-g2/driverlog/driverlog-joint-0004",
+    "source_problem": "p12.pddl",
+    "positive_plan_length": 40,
+    "accepted_errors": [],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "drive-truck",
+        "predicate": "at",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(at ?driver ?loc-from)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 18,
+        "negative_action_count": 18,
+        "negative_true_failure_atom": "Atom at(driver1, s1)",
+        "witness_source_problem": "p10.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "disembark-truck",
+        "predicate": "at",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 32,
+          "atom": "Atom at(driver2, s4)"
+        },
+        "witness_source_problem": "p11.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "disembark-truck",
+        "predicate": "driver",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (driver ?driver))",
+        "witness_preference": "positive",
+        "witness_source_problem": "p02.pddl",
+        "witness": "positive"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "disembark-truck",
+        "predicate": "empty",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness_source_problem": "p02.pddl",
+        "witness": "negative"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "driverlog",
+    "task": "driverlog-joint-0005",
+    "task_dir": "error_count_experiment/data/a4-g2/driverlog/driverlog-joint-0005",
+    "source_problem": "p03.pddl",
+    "positive_plan_length": 13,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(at package2 s0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 5,
+          "atom": "Atom at(package2, s0)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "drive-truck",
+        "predicate": "at",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(at ?driver ?loc-from)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 18,
+        "negative_action_count": 18,
+        "negative_true_failure_atom": "Atom at(driver1, s1)",
+        "witness_source_problem": "p10.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "disembark-truck",
+        "predicate": "at",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 32,
+          "atom": "Atom at(driver2, s4)"
+        },
+        "witness_source_problem": "p11.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "disembark-truck",
+        "predicate": "driver",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (driver ?driver))",
+        "witness_preference": "positive",
+        "witness_source_problem": "p02.pddl",
+        "witness": "positive"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "disembark-truck",
+        "predicate": "empty",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness_source_problem": "p02.pddl",
+        "witness": "negative"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "driverlog",
+    "task": "driverlog-joint-0006",
+    "task_dir": "error_count_experiment/data/a4-g2/driverlog/driverlog-joint-0006",
+    "source_problem": "p15.pddl",
+    "positive_plan_length": 53,
+    "accepted_errors": [],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "drive-truck",
+        "predicate": "at",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(at ?driver ?loc-from)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 18,
+        "negative_action_count": 18,
+        "negative_true_failure_atom": "Atom at(driver1, s1)",
+        "witness_source_problem": "p10.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "disembark-truck",
+        "predicate": "at",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 32,
+          "atom": "Atom at(driver2, s4)"
+        },
+        "witness_source_problem": "p11.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "disembark-truck",
+        "predicate": "driver",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (driver ?driver))",
+        "witness_preference": "positive",
+        "witness_source_problem": "p02.pddl",
+        "witness": "positive"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "disembark-truck",
+        "predicate": "empty",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness_source_problem": "p02.pddl",
+        "witness": "negative"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "driverlog",
+    "task": "driverlog-joint-0007",
+    "task_dir": "error_count_experiment/data/a4-g2/driverlog/driverlog-joint-0007",
+    "source_problem": "p07.pddl",
+    "positive_plan_length": 17,
+    "accepted_errors": [],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "drive-truck",
+        "predicate": "at",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(at ?driver ?loc-from)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 18,
+        "negative_action_count": 18,
+        "negative_true_failure_atom": "Atom at(driver1, s1)",
+        "witness_source_problem": "p10.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "disembark-truck",
+        "predicate": "at",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 32,
+          "atom": "Atom at(driver2, s4)"
+        },
+        "witness_source_problem": "p11.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "disembark-truck",
+        "predicate": "driver",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (driver ?driver))",
+        "witness_preference": "positive",
+        "witness_source_problem": "p02.pddl",
+        "witness": "positive"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "disembark-truck",
+        "predicate": "empty",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness_source_problem": "p02.pddl",
+        "witness": "negative"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "driverlog",
+    "task": "driverlog-joint-0008",
+    "task_dir": "error_count_experiment/data/a4-g2/driverlog/driverlog-joint-0008",
+    "source_problem": "p16.pddl",
+    "positive_plan_length": 137,
+    "accepted_errors": [],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "drive-truck",
+        "predicate": "at",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(at ?driver ?loc-from)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 18,
+        "negative_action_count": 18,
+        "negative_true_failure_atom": "Atom at(driver1, s1)",
+        "witness_source_problem": "p10.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "disembark-truck",
+        "predicate": "at",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 32,
+          "atom": "Atom at(driver2, s4)"
+        },
+        "witness_source_problem": "p11.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "disembark-truck",
+        "predicate": "driver",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (driver ?driver))",
+        "witness_preference": "positive",
+        "witness_source_problem": "p02.pddl",
+        "witness": "positive"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "disembark-truck",
+        "predicate": "empty",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness_source_problem": "p02.pddl",
+        "witness": "negative"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "driverlog",
+    "task": "driverlog-joint-0009",
+    "task_dir": "error_count_experiment/data/a4-g2/driverlog/driverlog-joint-0009",
+    "source_problem": "p05.pddl",
+    "positive_plan_length": 21,
+    "accepted_errors": [],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "drive-truck",
+        "predicate": "at",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(at ?driver ?loc-from)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 18,
+        "negative_action_count": 18,
+        "negative_true_failure_atom": "Atom at(driver1, s1)",
+        "witness_source_problem": "p10.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "disembark-truck",
+        "predicate": "at",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 32,
+          "atom": "Atom at(driver2, s4)"
+        },
+        "witness_source_problem": "p11.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "disembark-truck",
+        "predicate": "driver",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (driver ?driver))",
+        "witness_preference": "positive",
+        "witness_source_problem": "p02.pddl",
+        "witness": "positive"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "disembark-truck",
+        "predicate": "empty",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness_source_problem": "p02.pddl",
+        "witness": "negative"
+      }
+    ],
+    "positive_witnesses": 0,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "driverlog",
+    "task": "driverlog-joint-0010",
+    "task_dir": "error_count_experiment/data/a4-g2/driverlog/driverlog-joint-0010",
+    "source_problem": "p14.pddl",
+    "positive_plan_length": 45,
+    "accepted_errors": [],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "drive-truck",
+        "predicate": "at",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(at ?driver ?loc-from)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 18,
+        "negative_action_count": 18,
+        "negative_true_failure_atom": "Atom at(driver1, s1)",
+        "witness_source_problem": "p10.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "disembark-truck",
+        "predicate": "at",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 32,
+          "atom": "Atom at(driver2, s4)"
+        },
+        "witness_source_problem": "p11.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "disembark-truck",
+        "predicate": "driver",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (driver ?driver))",
+        "witness_preference": "positive",
+        "witness_source_problem": "p02.pddl",
+        "witness": "positive"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "disembark-truck",
+        "predicate": "empty",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness_source_problem": "p02.pddl",
+        "witness": "negative"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  }
+]

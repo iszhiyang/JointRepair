@@ -1,0 +1,564 @@
+[
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "transport-opt14-strips",
+    "task": "transport-opt14-strips-joint-0001",
+    "task_dir": "benchmarks/mixed/transport-opt14-strips/transport-opt14-strips-joint-0001",
+    "source_problem": "p02.pddl",
+    "positive_plan_length": 20,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(at package-3 city-loc-10)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 13,
+        "negative_action_count": 13,
+        "negative_true_failure_atom": "Atom at(package-3, city-loc-10)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "drive",
+        "predicate": "at",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 14,
+        "negative_true_failure_atom": "Atom at(truck-1, city-loc-5)",
+        "witness_source_problem": "p02.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "drop",
+        "predicate": "capacity",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 14,
+        "negative_true_failure_atom": "Atom at(truck-1, city-1-loc-4)",
+        "witness_source_problem": "p07.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 3,
+    "positive_witnesses": 0,
+    "negative_witnesses": 2
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "transport-opt14-strips",
+    "task": "transport-opt14-strips-joint-0002",
+    "task_dir": "benchmarks/mixed/transport-opt14-strips/transport-opt14-strips-joint-0002",
+    "source_problem": "p07.pddl",
+    "positive_plan_length": 30,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(at package-1 city-2-loc-3)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 27,
+        "negative_action_count": 27,
+        "negative_true_failure_atom": "Atom at(package-1, city-2-loc-3)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "drive",
+        "predicate": "at",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 14,
+        "negative_true_failure_atom": "Atom at(truck-1, city-loc-5)",
+        "witness_source_problem": "p02.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "drop",
+        "predicate": "capacity",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 14,
+        "negative_true_failure_atom": "Atom at(truck-1, city-1-loc-4)",
+        "witness_source_problem": "p07.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 3,
+    "positive_witnesses": 0,
+    "negative_witnesses": 2
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "transport-opt14-strips",
+    "task": "transport-opt14-strips-joint-0003",
+    "task_dir": "benchmarks/mixed/transport-opt14-strips/transport-opt14-strips-joint-0003",
+    "source_problem": "p06.pddl",
+    "positive_plan_length": 56,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(road city-loc-7 city-loc-14)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 24,
+          "atom": "Atom road(city-loc-7, city-loc-14)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "drive",
+        "predicate": "at",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 14,
+        "negative_true_failure_atom": "Atom at(truck-1, city-loc-5)",
+        "witness_source_problem": "p02.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "drop",
+        "predicate": "capacity",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 14,
+        "negative_true_failure_atom": "Atom at(truck-1, city-1-loc-4)",
+        "witness_source_problem": "p07.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "transport-opt14-strips",
+    "task": "transport-opt14-strips-joint-0004",
+    "task_dir": "benchmarks/mixed/transport-opt14-strips/transport-opt14-strips-joint-0004",
+    "source_problem": "p10.pddl",
+    "positive_plan_length": 60,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(at package-2 city-2-loc-13)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 51,
+        "negative_action_count": 51,
+        "negative_true_failure_atom": "Atom at(package-2, city-2-loc-13)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "drive",
+        "predicate": "at",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 14,
+        "negative_true_failure_atom": "Atom at(truck-1, city-loc-5)",
+        "witness_source_problem": "p02.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "drop",
+        "predicate": "capacity",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 14,
+        "negative_true_failure_atom": "Atom at(truck-1, city-1-loc-4)",
+        "witness_source_problem": "p07.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 3,
+    "positive_witnesses": 0,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "transport-opt14-strips",
+    "task": "transport-opt14-strips-joint-0005",
+    "task_dir": "benchmarks/mixed/transport-opt14-strips/transport-opt14-strips-joint-0005",
+    "source_problem": "p03.pddl",
+    "positive_plan_length": 28,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(capacity truck-2 capacity-2)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 2,
+          "atom": "Atom capacity(truck-2, capacity-2)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "drive",
+        "predicate": "at",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 14,
+        "negative_true_failure_atom": "Atom at(truck-1, city-loc-5)",
+        "witness_source_problem": "p02.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "drop",
+        "predicate": "capacity",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 14,
+        "negative_true_failure_atom": "Atom at(truck-1, city-1-loc-4)",
+        "witness_source_problem": "p07.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "transport-opt14-strips",
+    "task": "transport-opt14-strips-joint-0006",
+    "task_dir": "benchmarks/mixed/transport-opt14-strips/transport-opt14-strips-joint-0006",
+    "source_problem": "p08.pddl",
+    "positive_plan_length": 42,
+    "accepted_errors": [
+      {
+        "kind": "extra-init",
+        "literal": "(at package-3 city-1-loc-10)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 3,
+        "negative_action_count": 41,
+        "negative_true_failure_atom": "Atom at(package-3, city-1-loc-10)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "drive",
+        "predicate": "at",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 14,
+        "negative_true_failure_atom": "Atom at(truck-1, city-loc-5)",
+        "witness_source_problem": "p02.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "drop",
+        "predicate": "capacity",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 14,
+        "negative_true_failure_atom": "Atom at(truck-1, city-1-loc-4)",
+        "witness_source_problem": "p07.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 3,
+    "positive_witnesses": 0,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "transport-opt14-strips",
+    "task": "transport-opt14-strips-joint-0007",
+    "task_dir": "benchmarks/mixed/transport-opt14-strips/transport-opt14-strips-joint-0007",
+    "source_problem": "p05.pddl",
+    "positive_plan_length": 63,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(road city-loc-10 city-loc-1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 19,
+          "atom": "Atom road(city-loc-10, city-loc-1)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "drive",
+        "predicate": "at",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 14,
+        "negative_true_failure_atom": "Atom at(truck-1, city-loc-5)",
+        "witness_source_problem": "p02.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "drop",
+        "predicate": "capacity",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 14,
+        "negative_true_failure_atom": "Atom at(truck-1, city-1-loc-4)",
+        "witness_source_problem": "p07.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "transport-opt14-strips",
+    "task": "transport-opt14-strips-joint-0008",
+    "task_dir": "benchmarks/mixed/transport-opt14-strips/transport-opt14-strips-joint-0008",
+    "source_problem": "p04.pddl",
+    "positive_plan_length": 28,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(road city-loc-8 city-loc-9)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 28,
+          "atom": "Atom road(city-loc-8, city-loc-9)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "drive",
+        "predicate": "at",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 14,
+        "negative_true_failure_atom": "Atom at(truck-1, city-loc-5)",
+        "witness_source_problem": "p02.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "drop",
+        "predicate": "capacity",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 14,
+        "negative_true_failure_atom": "Atom at(truck-1, city-1-loc-4)",
+        "witness_source_problem": "p07.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "transport-opt14-strips",
+    "task": "transport-opt14-strips-joint-0009",
+    "task_dir": "benchmarks/mixed/transport-opt14-strips/transport-opt14-strips-joint-0009",
+    "source_problem": "p09.pddl",
+    "positive_plan_length": 52,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(road city-2-loc-11 city-2-loc-12)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 50,
+          "atom": "Atom road(city-2-loc-11, city-2-loc-12)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "drive",
+        "predicate": "at",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 14,
+        "negative_true_failure_atom": "Atom at(truck-1, city-loc-5)",
+        "witness_source_problem": "p02.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "drop",
+        "predicate": "capacity",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 14,
+        "negative_true_failure_atom": "Atom at(truck-1, city-1-loc-4)",
+        "witness_source_problem": "p07.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "transport-opt14-strips",
+    "task": "transport-opt14-strips-joint-0010",
+    "task_dir": "benchmarks/mixed/transport-opt14-strips/transport-opt14-strips-joint-0010",
+    "source_problem": "p01.pddl",
+    "positive_plan_length": 15,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(at package-2 city-loc-1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 15,
+          "atom": "Atom at(package-2, city-loc-1)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "drive",
+        "predicate": "at",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 14,
+        "negative_true_failure_atom": "Atom at(truck-1, city-loc-5)",
+        "witness_source_problem": "p02.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-negative-effect",
+        "action": "drop",
+        "predicate": "capacity",
+        "component": "effNeg",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 14,
+        "negative_true_failure_atom": "Atom at(truck-1, city-1-loc-4)",
+        "witness_source_problem": "p07.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  }
+]

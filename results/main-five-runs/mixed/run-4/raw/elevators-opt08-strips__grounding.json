@@ -1,0 +1,201 @@
+{
+  "domain": "elevators-opt08-strips",
+  "method": "grounding",
+  "status": "no_solution",
+  "truth": [
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "move-down-slow",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "lift-at",
+        "args": [
+          "?lift",
+          "?f1"
+        ],
+        "negated": true,
+        "pddl": "(not (lift-at ?lift ?f1))"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "move-down-slow",
+      "component": "effPos",
+      "atom": {
+        "predicate": "next",
+        "args": [
+          "?f2",
+          "?f1"
+        ],
+        "negated": false,
+        "pddl": "(next ?f2 ?f1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "elevators-opt08-strips-joint-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "passenger-at",
+        "args": [
+          "p0",
+          "n3"
+        ],
+        "negated": false,
+        "pddl": "(passenger-at p0 n3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "elevators-opt08-strips-joint-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "passenger-at",
+        "args": [
+          "p4",
+          "n0"
+        ],
+        "negated": false,
+        "pddl": "(passenger-at p4 n0)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "elevators-opt08-strips-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "can-hold",
+        "args": [
+          "slow0-0",
+          "n2"
+        ],
+        "negated": false,
+        "pddl": "(can-hold slow0-0 n2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "elevators-opt08-strips-joint-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "passenger-at",
+        "args": [
+          "p2",
+          "n3"
+        ],
+        "negated": false,
+        "pddl": "(passenger-at p2 n3)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "elevators-opt08-strips-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "reachable-floor",
+        "args": [
+          "fast0",
+          "n4"
+        ],
+        "negated": false,
+        "pddl": "(reachable-floor fast0 n4)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "elevators-opt08-strips-joint-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "next",
+        "args": [
+          "n3",
+          "n1"
+        ],
+        "negated": false,
+        "pddl": "(next n3 n1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "elevators-opt08-strips-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "n3",
+          "n6"
+        ],
+        "negated": false,
+        "pddl": "(above n3 n6)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "elevators-opt08-strips-joint-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "lift-at",
+        "args": [
+          "slow0-0",
+          "n2"
+        ],
+        "negated": false,
+        "pddl": "(lift-at slow0-0 n2)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "elevators-opt08-strips-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "above",
+        "args": [
+          "n1",
+          "n2"
+        ],
+        "negated": false,
+        "pddl": "(above n1 n2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "elevators-opt08-strips-joint-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "passenger-at",
+        "args": [
+          "p1",
+          "n6"
+        ],
+        "negated": false,
+        "pddl": "(passenger-at p1 n6)"
+      },
+      "operation": 1
+    }
+  ],
+  "error": "MaxSATNoSolutionError('No grounding repair conflict can be generated for task elevators-opt08-strips-joint-0001')",
+  "seconds": 0.024345
+}

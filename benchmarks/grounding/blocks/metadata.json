@@ -1,0 +1,282 @@
+[
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "blocks",
+    "task": "blocks-grounding-0001",
+    "task_dir": "benchmarks/grounding/blocks/blocks-grounding-0001",
+    "source_problem": "probBLOCKS-6-2.pddl",
+    "positive_plan_length": 32,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(ON A B)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 14,
+        "negative_action_count": 14,
+        "negative_true_failure_atom": "Atom on(a, b)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 0,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "blocks",
+    "task": "blocks-grounding-0002",
+    "task_dir": "benchmarks/grounding/blocks/blocks-grounding-0002",
+    "source_problem": "probBLOCKS-15-0.pddl",
+    "positive_plan_length": 158,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(on a i)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 158,
+          "atom": "Atom on(a, i)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "blocks",
+    "task": "blocks-grounding-0003",
+    "task_dir": "benchmarks/grounding/blocks/blocks-grounding-0003",
+    "source_problem": "probBLOCKS-12-0.pddl",
+    "positive_plan_length": 78,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(ON I C)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 80,
+        "negative_action_count": 80,
+        "negative_true_failure_atom": "Atom on(i, c)"
+      },
+      {
+        "kind": "extra-init",
+        "literal": "(on c f)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 18,
+        "negative_action_count": 64,
+        "negative_true_failure_atom": "Atom on(c, f)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 0,
+    "negative_witnesses": 2
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "blocks",
+    "task": "blocks-grounding-0004",
+    "task_dir": "benchmarks/grounding/blocks/blocks-grounding-0004",
+    "source_problem": "probBLOCKS-8-2.pddl",
+    "positive_plan_length": 26,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(on c e)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 26,
+          "atom": "Atom on(c, e)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "blocks",
+    "task": "blocks-grounding-0005",
+    "task_dir": "benchmarks/grounding/blocks/blocks-grounding-0005",
+    "source_problem": "probBLOCKS-4-0.pddl",
+    "positive_plan_length": 6,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(ON C B)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 4,
+        "negative_action_count": 4,
+        "negative_true_failure_atom": "Atom on(c, b)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 0,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "blocks",
+    "task": "blocks-grounding-0006",
+    "task_dir": "benchmarks/grounding/blocks/blocks-grounding-0006",
+    "source_problem": "probBLOCKS-11-2.pddl",
+    "positive_plan_length": 68,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(on k d)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 68,
+          "atom": "Atom on(k, d)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "blocks",
+    "task": "blocks-grounding-0007",
+    "task_dir": "benchmarks/grounding/blocks/blocks-grounding-0007",
+    "source_problem": "probBLOCKS-6-0.pddl",
+    "positive_plan_length": 12,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(ON B A)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 10,
+        "negative_action_count": 10,
+        "negative_true_failure_atom": "Atom on(b, a)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 0,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "blocks",
+    "task": "blocks-grounding-0008",
+    "task_dir": "benchmarks/grounding/blocks/blocks-grounding-0008",
+    "source_problem": "probBLOCKS-4-2.pddl",
+    "positive_plan_length": 6,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(clear c)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 6,
+          "atom": "Atom clear(c)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "blocks",
+    "task": "blocks-grounding-0009",
+    "task_dir": "benchmarks/grounding/blocks/blocks-grounding-0009",
+    "source_problem": "probBLOCKS-13-0.pddl",
+    "positive_plan_length": 88,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(ON C D)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 80,
+        "negative_action_count": 80,
+        "negative_true_failure_atom": "Atom on(c, d)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 0,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "blocks",
+    "task": "blocks-grounding-0010",
+    "task_dir": "benchmarks/grounding/blocks/blocks-grounding-0010",
+    "source_problem": "probBLOCKS-14-1.pddl",
+    "positive_plan_length": 74,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(on j n)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 74,
+          "atom": "Atom on(j, n)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  }
+]

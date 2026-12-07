@@ -1,0 +1,296 @@
+[
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "parking-opt11-strips",
+    "task": "parking-opt11-strips-grounding-0001",
+    "task_dir": "benchmarks/grounding/parking-opt11-strips/parking-opt11-strips-grounding-0001",
+    "source_problem": "pfile07-026.pddl",
+    "positive_plan_length": 68,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(behind-car car_17 car_06)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 61,
+        "negative_action_count": 61,
+        "negative_true_failure_atom": "Atom behind-car(car_17, car_06)"
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(behind-car car_16 car_05)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 53,
+        "negative_action_count": 53,
+        "negative_true_failure_atom": "Atom behind-car(car_16, car_05)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 0,
+    "negative_witnesses": 2
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "parking-opt11-strips",
+    "task": "parking-opt11-strips-grounding-0002",
+    "task_dir": "benchmarks/grounding/parking-opt11-strips/parking-opt11-strips-grounding-0002",
+    "source_problem": "pfile06-024.pddl",
+    "positive_plan_length": 77,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(behind-car car_12 car_05)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 77,
+          "atom": "Atom behind-car(car_12, car_05)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "parking-opt11-strips",
+    "task": "parking-opt11-strips-grounding-0003",
+    "task_dir": "benchmarks/grounding/parking-opt11-strips/parking-opt11-strips-grounding-0003",
+    "source_problem": "pfile06-021.pddl",
+    "positive_plan_length": 65,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(behind-car car_14 car_10)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 8,
+          "atom": "Atom behind-car(car_14, car_10)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "parking-opt11-strips",
+    "task": "parking-opt11-strips-grounding-0004",
+    "task_dir": "benchmarks/grounding/parking-opt11-strips/parking-opt11-strips-grounding-0004",
+    "source_problem": "pfile04-014.pddl",
+    "positive_plan_length": 51,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(behind-car car_05 car_04)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 51,
+          "atom": "Atom behind-car(car_05, car_04)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "parking-opt11-strips",
+    "task": "parking-opt11-strips-grounding-0005",
+    "task_dir": "benchmarks/grounding/parking-opt11-strips/parking-opt11-strips-grounding-0005",
+    "source_problem": "pfile05-020.pddl",
+    "positive_plan_length": 46,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(at-curb car_00)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom at-curb(car_00)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "parking-opt11-strips",
+    "task": "parking-opt11-strips-grounding-0006",
+    "task_dir": "benchmarks/grounding/parking-opt11-strips/parking-opt11-strips-grounding-0006",
+    "source_problem": "pfile07-027.pddl",
+    "positive_plan_length": 62,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(behind-car car_05 car_16)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 62,
+          "atom": "Atom behind-car(car_05, car_16)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "parking-opt11-strips",
+    "task": "parking-opt11-strips-grounding-0007",
+    "task_dir": "benchmarks/grounding/parking-opt11-strips/parking-opt11-strips-grounding-0007",
+    "source_problem": "pfile04-016.pddl",
+    "positive_plan_length": 57,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(car-clear car_01)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom car-clear(car_01)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "parking-opt11-strips",
+    "task": "parking-opt11-strips-grounding-0008",
+    "task_dir": "benchmarks/grounding/parking-opt11-strips/parking-opt11-strips-grounding-0008",
+    "source_problem": "pfile08-030.pddl",
+    "positive_plan_length": 82,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(behind-car car_10 car_15)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 82,
+          "atom": "Atom behind-car(car_10, car_15)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "parking-opt11-strips",
+    "task": "parking-opt11-strips-grounding-0009",
+    "task_dir": "benchmarks/grounding/parking-opt11-strips/parking-opt11-strips-grounding-0009",
+    "source_problem": "pfile04-015.pddl",
+    "positive_plan_length": 32,
+    "accepted_errors": [
+      {
+        "kind": "extra-init",
+        "literal": "(at-curb-num car_10 curb_5)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 15,
+        "negative_action_count": 31,
+        "negative_true_failure_atom": "Atom at-curb-num(car_10, curb_5)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 0,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "parking-opt11-strips",
+    "task": "parking-opt11-strips-grounding-0010",
+    "task_dir": "benchmarks/grounding/parking-opt11-strips/parking-opt11-strips-grounding-0010",
+    "source_problem": "pfile06-023.pddl",
+    "positive_plan_length": 57,
+    "accepted_errors": [
+      {
+        "kind": "extra-init",
+        "literal": "(at-curb-num car_10 curb_6)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 2,
+        "negative_action_count": 48,
+        "negative_true_failure_atom": "Atom at-curb-num(car_10, curb_6)"
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(at-curb-num car_00 curb_0)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 2,
+        "negative_action_count": 52,
+        "negative_true_failure_atom": "Atom at-curb-num(car_10, curb_6)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 4,
+    "positive_witnesses": 0,
+    "negative_witnesses": 2
+  }
+]

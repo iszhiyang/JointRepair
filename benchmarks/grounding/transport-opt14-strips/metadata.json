@@ -1,0 +1,340 @@
+[
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "transport-opt14-strips",
+    "task": "transport-opt14-strips-grounding-0001",
+    "task_dir": "benchmarks/grounding/transport-opt14-strips/transport-opt14-strips-grounding-0001",
+    "source_problem": "p03.pddl",
+    "positive_plan_length": 28,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(road city-loc-12 city-loc-11)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 10,
+          "atom": "Atom road(city-loc-12, city-loc-11)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "transport-opt14-strips",
+    "task": "transport-opt14-strips-grounding-0002",
+    "task_dir": "benchmarks/grounding/transport-opt14-strips/transport-opt14-strips-grounding-0002",
+    "source_problem": "p02.pddl",
+    "positive_plan_length": 20,
+    "accepted_errors": [
+      {
+        "kind": "extra-init",
+        "literal": "(at package-3 city-loc-2)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 7,
+        "negative_action_count": 18,
+        "negative_true_failure_atom": "Atom at(package-3, city-loc-2)"
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(at package-1 city-loc-7)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 16,
+        "negative_action_count": 16,
+        "negative_true_failure_atom": "Atom at(package-1, city-loc-7)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 0,
+    "negative_witnesses": 2
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "transport-opt14-strips",
+    "task": "transport-opt14-strips-grounding-0003",
+    "task_dir": "benchmarks/grounding/transport-opt14-strips/transport-opt14-strips-grounding-0003",
+    "source_problem": "p05.pddl",
+    "positive_plan_length": 63,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(at package-4 city-loc-15)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 11,
+          "atom": "Atom at(package-4, city-loc-15)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(at package-4 city-loc-6)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 46,
+        "negative_action_count": 46,
+        "negative_true_failure_atom": "Atom at(package-4, city-loc-6)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "transport-opt14-strips",
+    "task": "transport-opt14-strips-grounding-0004",
+    "task_dir": "benchmarks/grounding/transport-opt14-strips/transport-opt14-strips-grounding-0004",
+    "source_problem": "p01.pddl",
+    "positive_plan_length": 15,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(in package-1 truck-2)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 15,
+          "atom": "Atom in(package-1, truck-2)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(at package-1 city-loc-2)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 12,
+        "negative_action_count": 12,
+        "negative_true_failure_atom": "Atom at(package-1, city-loc-2)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "transport-opt14-strips",
+    "task": "transport-opt14-strips-grounding-0005",
+    "task_dir": "benchmarks/grounding/transport-opt14-strips/transport-opt14-strips-grounding-0005",
+    "source_problem": "p07.pddl",
+    "positive_plan_length": 30,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(road city-1-loc-3 city-1-loc-1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 6,
+          "atom": "Atom road(city-1-loc-3, city-1-loc-1)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(at package-1 city-2-loc-3)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 28,
+        "negative_action_count": 28,
+        "negative_true_failure_atom": "Atom at(package-1, city-2-loc-3)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "transport-opt14-strips",
+    "task": "transport-opt14-strips-grounding-0006",
+    "task_dir": "benchmarks/grounding/transport-opt14-strips/transport-opt14-strips-grounding-0006",
+    "source_problem": "p04.pddl",
+    "positive_plan_length": 28,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(road city-loc-9 city-loc-8)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 28,
+          "atom": "Atom road(city-loc-9, city-loc-8)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "transport-opt14-strips",
+    "task": "transport-opt14-strips-grounding-0007",
+    "task_dir": "benchmarks/grounding/transport-opt14-strips/transport-opt14-strips-grounding-0007",
+    "source_problem": "p08.pddl",
+    "positive_plan_length": 42,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(road city-2-loc-5 city-2-loc-1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 39,
+          "atom": "Atom road(city-2-loc-5, city-2-loc-1)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(at package-1 city-2-loc-6)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 37,
+        "negative_action_count": 37,
+        "negative_true_failure_atom": "Atom at(package-1, city-2-loc-6)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "transport-opt14-strips",
+    "task": "transport-opt14-strips-grounding-0008",
+    "task_dir": "benchmarks/grounding/transport-opt14-strips/transport-opt14-strips-grounding-0008",
+    "source_problem": "p09.pddl",
+    "positive_plan_length": 52,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(road city-1-loc-11 city-2-loc-6)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 52,
+          "atom": "Atom road(city-1-loc-11, city-2-loc-6)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "transport-opt14-strips",
+    "task": "transport-opt14-strips-grounding-0009",
+    "task_dir": "benchmarks/grounding/transport-opt14-strips/transport-opt14-strips-grounding-0009",
+    "source_problem": "p10.pddl",
+    "positive_plan_length": 60,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(road city-2-loc-9 city-2-loc-10)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom road(city-2-loc-9, city-2-loc-10)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(at package-5 city-2-loc-7)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 46,
+        "negative_action_count": 46,
+        "negative_true_failure_atom": "Atom at(package-5, city-2-loc-7)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "transport-opt14-strips",
+    "task": "transport-opt14-strips-grounding-0010",
+    "task_dir": "benchmarks/grounding/transport-opt14-strips/transport-opt14-strips-grounding-0010",
+    "source_problem": "p06.pddl",
+    "positive_plan_length": 56,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(road city-loc-2 city-loc-15)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 56,
+          "atom": "Atom road(city-loc-2, city-loc-15)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  }
+]

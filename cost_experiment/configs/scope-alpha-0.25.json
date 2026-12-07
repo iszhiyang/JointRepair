@@ -1,0 +1,6 @@
+{
+  "name": "scope-alpha-0.25",
+  "kind": "scope",
+  "alpha": 0.25,
+  "integer_scale": 1000
+}

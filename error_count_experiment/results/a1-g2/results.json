@@ -1,0 +1,1216 @@
+[
+  {
+    "domain": "driverlog",
+    "method": "action",
+    "status": "ok",
+    "truth": [
+      {
+        "scope": "action",
+        "class": "RepairEffs",
+        "target": "drive-truck",
+        "component": "effPos",
+        "atom": {
+          "predicate": "at",
+          "args": [
+            "?driver",
+            "?loc-from"
+          ],
+          "negated": false,
+          "pddl": "(at ?driver ?loc-from)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "driverlog-joint-0003",
+        "component": "initPos",
+        "atom": {
+          "predicate": "path",
+          "args": [
+            "p0-1",
+            "s1"
+          ],
+          "negated": false,
+          "pddl": "(path p0-1 s1)"
+        },
+        "operation": 1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "driverlog-joint-0005",
+        "component": "initPos",
+        "atom": {
+          "predicate": "at",
+          "args": [
+            "package2",
+            "s0"
+          ],
+          "negated": false,
+          "pddl": "(at package2 s0)"
+        },
+        "operation": 1
+      }
+    ],
+    "returned": [
+      {
+        "scope": "action",
+        "class": "RepairEffs",
+        "target": "drive-truck",
+        "component": "effPos",
+        "atom": {
+          "predicate": "at",
+          "args": [
+            "?driver",
+            "?loc-from"
+          ],
+          "negated": false,
+          "pddl": "(at ?driver ?loc-from)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "action",
+        "class": "RepairPrec",
+        "target": "load-truck",
+        "component": "precPos",
+        "atom": {
+          "predicate": "at",
+          "args": [
+            "?obj",
+            "?loc"
+          ],
+          "negated": false,
+          "pddl": "(at ?obj ?loc)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "action",
+        "class": "RepairPrec",
+        "target": "walk",
+        "component": "precPos",
+        "atom": {
+          "predicate": "path",
+          "args": [
+            "?loc-from",
+            "?loc-to"
+          ],
+          "negated": false,
+          "pddl": "(path ?loc-from ?loc-to)"
+        },
+        "operation": -1
+      }
+    ],
+    "seconds": 0.119249
+  },
+  {
+    "domain": "driverlog",
+    "method": "grounding",
+    "status": "ok",
+    "truth": [
+      {
+        "scope": "action",
+        "class": "RepairEffs",
+        "target": "drive-truck",
+        "component": "effPos",
+        "atom": {
+          "predicate": "at",
+          "args": [
+            "?driver",
+            "?loc-from"
+          ],
+          "negated": false,
+          "pddl": "(at ?driver ?loc-from)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "driverlog-joint-0003",
+        "component": "initPos",
+        "atom": {
+          "predicate": "path",
+          "args": [
+            "p0-1",
+            "s1"
+          ],
+          "negated": false,
+          "pddl": "(path p0-1 s1)"
+        },
+        "operation": 1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "driverlog-joint-0005",
+        "component": "initPos",
+        "atom": {
+          "predicate": "at",
+          "args": [
+            "package2",
+            "s0"
+          ],
+          "negated": false,
+          "pddl": "(at package2 s0)"
+        },
+        "operation": 1
+      }
+    ],
+    "returned": [
+      {
+        "scope": "grounding",
+        "class": "RepairGoal",
+        "target": "driverlog-joint-0001",
+        "component": "goalPos",
+        "atom": {
+          "predicate": "empty",
+          "args": [
+            "truck2"
+          ],
+          "negated": false,
+          "pddl": "(empty truck2)"
+        },
+        "operation": 1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "driverlog-joint-0003",
+        "component": "initPos",
+        "atom": {
+          "predicate": "path",
+          "args": [
+            "p0-1",
+            "s1"
+          ],
+          "negated": false,
+          "pddl": "(path p0-1 s1)"
+        },
+        "operation": 1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "driverlog-joint-0005",
+        "component": "initPos",
+        "atom": {
+          "predicate": "at",
+          "args": [
+            "package2",
+            "s0"
+          ],
+          "negated": false,
+          "pddl": "(at package2 s0)"
+        },
+        "operation": 1
+      }
+    ],
+    "seconds": 0.070454
+  },
+  {
+    "domain": "driverlog",
+    "method": "joint",
+    "status": "ok",
+    "truth": [
+      {
+        "scope": "action",
+        "class": "RepairEffs",
+        "target": "drive-truck",
+        "component": "effPos",
+        "atom": {
+          "predicate": "at",
+          "args": [
+            "?driver",
+            "?loc-from"
+          ],
+          "negated": false,
+          "pddl": "(at ?driver ?loc-from)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "driverlog-joint-0003",
+        "component": "initPos",
+        "atom": {
+          "predicate": "path",
+          "args": [
+            "p0-1",
+            "s1"
+          ],
+          "negated": false,
+          "pddl": "(path p0-1 s1)"
+        },
+        "operation": 1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "driverlog-joint-0005",
+        "component": "initPos",
+        "atom": {
+          "predicate": "at",
+          "args": [
+            "package2",
+            "s0"
+          ],
+          "negated": false,
+          "pddl": "(at package2 s0)"
+        },
+        "operation": 1
+      }
+    ],
+    "returned": [
+      {
+        "scope": "action",
+        "class": "RepairPrec",
+        "target": "load-truck",
+        "component": "precPos",
+        "atom": {
+          "predicate": "at",
+          "args": [
+            "?obj",
+            "?loc"
+          ],
+          "negated": false,
+          "pddl": "(at ?obj ?loc)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "action",
+        "class": "RepairPrec",
+        "target": "walk",
+        "component": "precPos",
+        "atom": {
+          "predicate": "path",
+          "args": [
+            "?loc-from",
+            "?loc-to"
+          ],
+          "negated": false,
+          "pddl": "(path ?loc-from ?loc-to)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairGoal",
+        "target": "driverlog-joint-0001",
+        "component": "goalPos",
+        "atom": {
+          "predicate": "empty",
+          "args": [
+            "truck2"
+          ],
+          "negated": false,
+          "pddl": "(empty truck2)"
+        },
+        "operation": 1
+      }
+    ],
+    "seconds": 0.105124
+  },
+  {
+    "domain": "elevators-opt08-strips",
+    "method": "action",
+    "status": "ok",
+    "truth": [
+      {
+        "scope": "action",
+        "class": "RepairEffs",
+        "target": "move-down-slow",
+        "component": "effPos",
+        "atom": {
+          "predicate": "next",
+          "args": [
+            "?f2",
+            "?f1"
+          ],
+          "negated": false,
+          "pddl": "(next ?f2 ?f1)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "elevators-opt08-strips-joint-0003",
+        "component": "initPos",
+        "atom": {
+          "predicate": "can-hold",
+          "args": [
+            "slow0-0",
+            "n2"
+          ],
+          "negated": false,
+          "pddl": "(can-hold slow0-0 n2)"
+        },
+        "operation": 1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "elevators-opt08-strips-joint-0007",
+        "component": "initPos",
+        "atom": {
+          "predicate": "above",
+          "args": [
+            "n3",
+            "n6"
+          ],
+          "negated": false,
+          "pddl": "(above n3 n6)"
+        },
+        "operation": 1
+      }
+    ],
+    "returned": [
+      {
+        "scope": "action",
+        "class": "RepairPrec",
+        "target": "board",
+        "component": "precPos",
+        "atom": {
+          "predicate": "can-hold",
+          "args": [
+            "?lift",
+            "?n2"
+          ],
+          "negated": false,
+          "pddl": "(can-hold ?lift ?n2)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "action",
+        "class": "RepairEffs",
+        "target": "move-down-slow",
+        "component": "effPos",
+        "atom": {
+          "predicate": "next",
+          "args": [
+            "?f2",
+            "?f1"
+          ],
+          "negated": false,
+          "pddl": "(next ?f2 ?f1)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "action",
+        "class": "RepairPrec",
+        "target": "move-down-slow",
+        "component": "precPos",
+        "atom": {
+          "predicate": "above",
+          "args": [
+            "?f2",
+            "?f1"
+          ],
+          "negated": false,
+          "pddl": "(above ?f2 ?f1)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "action",
+        "class": "RepairPrec",
+        "target": "move-up-slow",
+        "component": "precPos",
+        "atom": {
+          "predicate": "above",
+          "args": [
+            "?f1",
+            "?f2"
+          ],
+          "negated": false,
+          "pddl": "(above ?f1 ?f2)"
+        },
+        "operation": -1
+      }
+    ],
+    "seconds": 1.525973
+  },
+  {
+    "domain": "elevators-opt08-strips",
+    "method": "grounding",
+    "status": "no_solution",
+    "truth": [
+      {
+        "scope": "action",
+        "class": "RepairEffs",
+        "target": "move-down-slow",
+        "component": "effPos",
+        "atom": {
+          "predicate": "next",
+          "args": [
+            "?f2",
+            "?f1"
+          ],
+          "negated": false,
+          "pddl": "(next ?f2 ?f1)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "elevators-opt08-strips-joint-0003",
+        "component": "initPos",
+        "atom": {
+          "predicate": "can-hold",
+          "args": [
+            "slow0-0",
+            "n2"
+          ],
+          "negated": false,
+          "pddl": "(can-hold slow0-0 n2)"
+        },
+        "operation": 1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "elevators-opt08-strips-joint-0007",
+        "component": "initPos",
+        "atom": {
+          "predicate": "above",
+          "args": [
+            "n3",
+            "n6"
+          ],
+          "negated": false,
+          "pddl": "(above n3 n6)"
+        },
+        "operation": 1
+      }
+    ],
+    "error": "MaxSATNoSolutionError('No grounding repair conflict can be generated for task elevators-opt08-strips-joint-0001')",
+    "seconds": 0.041126
+  },
+  {
+    "domain": "elevators-opt08-strips",
+    "method": "joint",
+    "status": "ok",
+    "truth": [
+      {
+        "scope": "action",
+        "class": "RepairEffs",
+        "target": "move-down-slow",
+        "component": "effPos",
+        "atom": {
+          "predicate": "next",
+          "args": [
+            "?f2",
+            "?f1"
+          ],
+          "negated": false,
+          "pddl": "(next ?f2 ?f1)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "elevators-opt08-strips-joint-0003",
+        "component": "initPos",
+        "atom": {
+          "predicate": "can-hold",
+          "args": [
+            "slow0-0",
+            "n2"
+          ],
+          "negated": false,
+          "pddl": "(can-hold slow0-0 n2)"
+        },
+        "operation": 1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "elevators-opt08-strips-joint-0007",
+        "component": "initPos",
+        "atom": {
+          "predicate": "above",
+          "args": [
+            "n3",
+            "n6"
+          ],
+          "negated": false,
+          "pddl": "(above n3 n6)"
+        },
+        "operation": 1
+      }
+    ],
+    "returned": [
+      {
+        "scope": "action",
+        "class": "RepairPrec",
+        "target": "board",
+        "component": "precPos",
+        "atom": {
+          "predicate": "can-hold",
+          "args": [
+            "?lift",
+            "?n2"
+          ],
+          "negated": false,
+          "pddl": "(can-hold ?lift ?n2)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "action",
+        "class": "RepairEffs",
+        "target": "move-down-slow",
+        "component": "effPos",
+        "atom": {
+          "predicate": "next",
+          "args": [
+            "?f2",
+            "?f1"
+          ],
+          "negated": false,
+          "pddl": "(next ?f2 ?f1)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "elevators-opt08-strips-joint-0007",
+        "component": "initPos",
+        "atom": {
+          "predicate": "above",
+          "args": [
+            "n3",
+            "n6"
+          ],
+          "negated": false,
+          "pddl": "(above n3 n6)"
+        },
+        "operation": 1
+      }
+    ],
+    "seconds": 1.751201
+  },
+  {
+    "domain": "hiking-opt14-strips",
+    "method": "action",
+    "status": "no_solution",
+    "truth": [
+      {
+        "scope": "action",
+        "class": "RepairEffs",
+        "target": "drive_tent",
+        "component": "effPos",
+        "atom": {
+          "predicate": "next",
+          "args": [
+            "?x2",
+            "?x3"
+          ],
+          "negated": false,
+          "pddl": "(next ?x2 ?x3)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairGoal",
+        "target": "hiking-opt14-strips-joint-0001",
+        "component": "goalPos",
+        "atom": {
+          "predicate": "walked",
+          "args": [
+            "couple1",
+            "place3"
+          ],
+          "negated": false,
+          "pddl": "(walked couple1 place3)"
+        },
+        "operation": 1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairGoal",
+        "target": "hiking-opt14-strips-joint-0006",
+        "component": "goalPos",
+        "atom": {
+          "predicate": "walked",
+          "args": [
+            "couple1",
+            "place4"
+          ],
+          "negated": false,
+          "pddl": "(walked couple1 place4)"
+        },
+        "operation": 1
+      }
+    ],
+    "error": "MaxSATNoSolutionError('No MaxSAT model found; the repair constraints may be unsatisfiable')",
+    "seconds": 0.111266
+  },
+  {
+    "domain": "hiking-opt14-strips",
+    "method": "grounding",
+    "status": "no_solution",
+    "truth": [
+      {
+        "scope": "action",
+        "class": "RepairEffs",
+        "target": "drive_tent",
+        "component": "effPos",
+        "atom": {
+          "predicate": "next",
+          "args": [
+            "?x2",
+            "?x3"
+          ],
+          "negated": false,
+          "pddl": "(next ?x2 ?x3)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairGoal",
+        "target": "hiking-opt14-strips-joint-0001",
+        "component": "goalPos",
+        "atom": {
+          "predicate": "walked",
+          "args": [
+            "couple1",
+            "place3"
+          ],
+          "negated": false,
+          "pddl": "(walked couple1 place3)"
+        },
+        "operation": 1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairGoal",
+        "target": "hiking-opt14-strips-joint-0006",
+        "component": "goalPos",
+        "atom": {
+          "predicate": "walked",
+          "args": [
+            "couple1",
+            "place4"
+          ],
+          "negated": false,
+          "pddl": "(walked couple1 place4)"
+        },
+        "operation": 1
+      }
+    ],
+    "error": "MaxSATNoSolutionError('No MaxSAT model found; the repair constraints may be unsatisfiable')",
+    "seconds": 0.033092
+  },
+  {
+    "domain": "hiking-opt14-strips",
+    "method": "joint",
+    "status": "ok",
+    "truth": [
+      {
+        "scope": "action",
+        "class": "RepairEffs",
+        "target": "drive_tent",
+        "component": "effPos",
+        "atom": {
+          "predicate": "next",
+          "args": [
+            "?x2",
+            "?x3"
+          ],
+          "negated": false,
+          "pddl": "(next ?x2 ?x3)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairGoal",
+        "target": "hiking-opt14-strips-joint-0001",
+        "component": "goalPos",
+        "atom": {
+          "predicate": "walked",
+          "args": [
+            "couple1",
+            "place3"
+          ],
+          "negated": false,
+          "pddl": "(walked couple1 place3)"
+        },
+        "operation": 1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairGoal",
+        "target": "hiking-opt14-strips-joint-0006",
+        "component": "goalPos",
+        "atom": {
+          "predicate": "walked",
+          "args": [
+            "couple1",
+            "place4"
+          ],
+          "negated": false,
+          "pddl": "(walked couple1 place4)"
+        },
+        "operation": 1
+      }
+    ],
+    "returned": [
+      {
+        "scope": "action",
+        "class": "RepairEffs",
+        "target": "drive_tent",
+        "component": "effPos",
+        "atom": {
+          "predicate": "next",
+          "args": [
+            "?x2",
+            "?x3"
+          ],
+          "negated": false,
+          "pddl": "(next ?x2 ?x3)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairGoal",
+        "target": "hiking-opt14-strips-joint-0001",
+        "component": "goalPos",
+        "atom": {
+          "predicate": "walked",
+          "args": [
+            "couple1",
+            "place3"
+          ],
+          "negated": false,
+          "pddl": "(walked couple1 place3)"
+        },
+        "operation": 1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairGoal",
+        "target": "hiking-opt14-strips-joint-0006",
+        "component": "goalPos",
+        "atom": {
+          "predicate": "walked",
+          "args": [
+            "couple1",
+            "place4"
+          ],
+          "negated": false,
+          "pddl": "(walked couple1 place4)"
+        },
+        "operation": 1
+      }
+    ],
+    "seconds": 0.784931
+  },
+  {
+    "domain": "logistics98",
+    "method": "action",
+    "status": "timeout",
+    "seconds": 300.104282
+  },
+  {
+    "domain": "logistics98",
+    "method": "grounding",
+    "status": "no_solution",
+    "truth": [
+      {
+        "scope": "action",
+        "class": "RepairEffs",
+        "target": "drive-truck",
+        "component": "effNeg",
+        "atom": {
+          "predicate": "at",
+          "args": [
+            "?truck",
+            "?loc-from"
+          ],
+          "negated": true,
+          "pddl": "(not (at ?truck ?loc-from))"
+        },
+        "operation": 1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairGoal",
+        "target": "logistics98-joint-0004",
+        "component": "goalPos",
+        "atom": {
+          "predicate": "at",
+          "args": [
+            "plane1",
+            "city2-1"
+          ],
+          "negated": false,
+          "pddl": "(at plane1 city2-1)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "logistics98-joint-0008",
+        "component": "initPos",
+        "atom": {
+          "predicate": "at",
+          "args": [
+            "truck5",
+            "city1-1"
+          ],
+          "negated": false,
+          "pddl": "(at truck5 city1-1)"
+        },
+        "operation": -1
+      }
+    ],
+    "error": "MaxSATNoSolutionError('No grounding repair conflict can be generated for task logistics98-joint-0001')",
+    "seconds": 0.060955
+  },
+  {
+    "domain": "logistics98",
+    "method": "joint",
+    "status": "ok",
+    "truth": [
+      {
+        "scope": "action",
+        "class": "RepairEffs",
+        "target": "drive-truck",
+        "component": "effNeg",
+        "atom": {
+          "predicate": "at",
+          "args": [
+            "?truck",
+            "?loc-from"
+          ],
+          "negated": true,
+          "pddl": "(not (at ?truck ?loc-from))"
+        },
+        "operation": 1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairGoal",
+        "target": "logistics98-joint-0004",
+        "component": "goalPos",
+        "atom": {
+          "predicate": "at",
+          "args": [
+            "plane1",
+            "city2-1"
+          ],
+          "negated": false,
+          "pddl": "(at plane1 city2-1)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "logistics98-joint-0008",
+        "component": "initPos",
+        "atom": {
+          "predicate": "at",
+          "args": [
+            "truck5",
+            "city1-1"
+          ],
+          "negated": false,
+          "pddl": "(at truck5 city1-1)"
+        },
+        "operation": -1
+      }
+    ],
+    "returned": [
+      {
+        "scope": "action",
+        "class": "RepairEffs",
+        "target": "drive-truck",
+        "component": "effNeg",
+        "atom": {
+          "predicate": "at",
+          "args": [
+            "?truck",
+            "?loc-from"
+          ],
+          "negated": true,
+          "pddl": "(not (at ?truck ?loc-from))"
+        },
+        "operation": 1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "logistics98-joint-0004",
+        "component": "initPos",
+        "atom": {
+          "predicate": "at",
+          "args": [
+            "plane1",
+            "city2-1"
+          ],
+          "negated": false,
+          "pddl": "(at plane1 city2-1)"
+        },
+        "operation": 1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "logistics98-joint-0008",
+        "component": "initPos",
+        "atom": {
+          "predicate": "at",
+          "args": [
+            "truck5",
+            "city1-1"
+          ],
+          "negated": false,
+          "pddl": "(at truck5 city1-1)"
+        },
+        "operation": -1
+      }
+    ],
+    "seconds": 0.330551
+  },
+  {
+    "domain": "rovers",
+    "method": "action",
+    "status": "no_solution",
+    "truth": [
+      {
+        "scope": "action",
+        "class": "RepairEffs",
+        "target": "navigate",
+        "component": "effNeg",
+        "atom": {
+          "predicate": "can_traverse",
+          "args": [
+            "?x",
+            "?y",
+            "?z"
+          ],
+          "negated": true,
+          "pddl": "(not (can_traverse ?x ?y ?z))"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairGoal",
+        "target": "rovers-joint-0006",
+        "component": "goalPos",
+        "atom": {
+          "predicate": "can_traverse",
+          "args": [
+            "rover0",
+            "waypoint27",
+            "waypoint10"
+          ],
+          "negated": false,
+          "pddl": "(can_traverse rover0 waypoint27 waypoint10)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "rovers-joint-0009",
+        "component": "initPos",
+        "atom": {
+          "predicate": "available",
+          "args": [
+            "rover3"
+          ],
+          "negated": false,
+          "pddl": "(available rover3)"
+        },
+        "operation": 1
+      }
+    ],
+    "error": "MaxSATNoSolutionError('No action repair conflict can be generated in the supported repair language')",
+    "seconds": 0.160164
+  },
+  {
+    "domain": "rovers",
+    "method": "grounding",
+    "status": "no_solution",
+    "truth": [
+      {
+        "scope": "action",
+        "class": "RepairEffs",
+        "target": "navigate",
+        "component": "effNeg",
+        "atom": {
+          "predicate": "can_traverse",
+          "args": [
+            "?x",
+            "?y",
+            "?z"
+          ],
+          "negated": true,
+          "pddl": "(not (can_traverse ?x ?y ?z))"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairGoal",
+        "target": "rovers-joint-0006",
+        "component": "goalPos",
+        "atom": {
+          "predicate": "can_traverse",
+          "args": [
+            "rover0",
+            "waypoint27",
+            "waypoint10"
+          ],
+          "negated": false,
+          "pddl": "(can_traverse rover0 waypoint27 waypoint10)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "rovers-joint-0009",
+        "component": "initPos",
+        "atom": {
+          "predicate": "available",
+          "args": [
+            "rover3"
+          ],
+          "negated": false,
+          "pddl": "(available rover3)"
+        },
+        "operation": 1
+      }
+    ],
+    "error": "MaxSATNoSolutionError('No grounding repair conflict can be generated for task rovers-joint-0001')",
+    "seconds": 0.086799
+  },
+  {
+    "domain": "rovers",
+    "method": "joint",
+    "status": "ok",
+    "truth": [
+      {
+        "scope": "action",
+        "class": "RepairEffs",
+        "target": "navigate",
+        "component": "effNeg",
+        "atom": {
+          "predicate": "can_traverse",
+          "args": [
+            "?x",
+            "?y",
+            "?z"
+          ],
+          "negated": true,
+          "pddl": "(not (can_traverse ?x ?y ?z))"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairGoal",
+        "target": "rovers-joint-0006",
+        "component": "goalPos",
+        "atom": {
+          "predicate": "can_traverse",
+          "args": [
+            "rover0",
+            "waypoint27",
+            "waypoint10"
+          ],
+          "negated": false,
+          "pddl": "(can_traverse rover0 waypoint27 waypoint10)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "rovers-joint-0009",
+        "component": "initPos",
+        "atom": {
+          "predicate": "available",
+          "args": [
+            "rover3"
+          ],
+          "negated": false,
+          "pddl": "(available rover3)"
+        },
+        "operation": 1
+      }
+    ],
+    "returned": [
+      {
+        "scope": "action",
+        "class": "RepairPrec",
+        "target": "communicate_soil_data",
+        "component": "precPos",
+        "atom": {
+          "predicate": "available",
+          "args": [
+            "?r"
+          ],
+          "negated": false,
+          "pddl": "(available ?r)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "action",
+        "class": "RepairPrec",
+        "target": "navigate",
+        "component": "precPos",
+        "atom": {
+          "predicate": "can_traverse",
+          "args": [
+            "?x",
+            "?y",
+            "?z"
+          ],
+          "negated": false,
+          "pddl": "(can_traverse ?x ?y ?z)"
+        },
+        "operation": -1
+      },
+      {
+        "scope": "grounding",
+        "class": "RepairInit",
+        "target": "rovers-joint-0006",
+        "component": "initPos",
+        "atom": {
+          "predicate": "can_traverse",
+          "args": [
+            "rover0",
+            "waypoint27",
+            "waypoint10"
+          ],
+          "negated": false,
+          "pddl": "(can_traverse rover0 waypoint27 waypoint10)"
+        },
+        "operation": 1
+      }
+    ],
+    "seconds": 0.227347
+  }
+]

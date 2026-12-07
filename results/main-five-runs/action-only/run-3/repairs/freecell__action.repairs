@@ -1,0 +1,3 @@
+sendtofree,cellspace,effNeg,-1,(not (cellspace ?cells))
+sendtofree-b,cellspace,effNeg,1,(not (cellspace ?cells))
+move,suit,precPos,-1,(suit ?oldcard ?card)

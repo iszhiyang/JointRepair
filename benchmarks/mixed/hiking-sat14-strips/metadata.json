@@ -1,0 +1,602 @@
+[
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "hiking-sat14-strips",
+    "task": "hiking-sat14-strips-joint-0001",
+    "task_dir": "benchmarks/mixed/hiking-sat14-strips/hiking-sat14-strips-joint-0001",
+    "source_problem": "ptesting-2-3-6.pddl",
+    "positive_plan_length": 51,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(next place2 place3)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 10,
+          "atom": "Atom next(place2, place3)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "put_up",
+        "predicate": "at_person",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (at_person ?x1 ?x2))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 4,
+          "atom": "Atom at_person(girl1, place2)"
+        },
+        "witness_source_problem": "ptesting-2-3-6.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "drive_tent",
+        "predicate": "at_person",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 9,
+        "negative_action_count": 93,
+        "negative_true_failure_atom": "Atom at_person(guy1, place0)",
+        "witness_source_problem": "ptesting-2-2-6.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 2,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "hiking-sat14-strips",
+    "task": "hiking-sat14-strips-joint-0002",
+    "task_dir": "benchmarks/mixed/hiking-sat14-strips/hiking-sat14-strips-joint-0002",
+    "source_problem": "ptesting-2-2-6.pddl",
+    "positive_plan_length": 54,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(at_person guy0 place1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 54,
+          "atom": "Atom at_person(guy0, place1)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "put_up",
+        "predicate": "at_person",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (at_person ?x1 ?x2))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 4,
+          "atom": "Atom at_person(girl1, place2)"
+        },
+        "witness_source_problem": "ptesting-2-3-6.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "drive_tent",
+        "predicate": "at_person",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 9,
+        "negative_action_count": 93,
+        "negative_true_failure_atom": "Atom at_person(guy1, place0)",
+        "witness_source_problem": "ptesting-2-2-6.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "hiking-sat14-strips",
+    "task": "hiking-sat14-strips-joint-0003",
+    "task_dir": "benchmarks/mixed/hiking-sat14-strips/hiking-sat14-strips-joint-0003",
+    "source_problem": "ptesting-3-3-5.pddl",
+    "positive_plan_length": 56,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(down tent0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom down(tent0)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "put_up",
+        "predicate": "at_person",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (at_person ?x1 ?x2))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 4,
+          "atom": "Atom at_person(girl1, place2)"
+        },
+        "witness_source_problem": "ptesting-2-3-6.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "drive_tent",
+        "predicate": "at_person",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 9,
+        "negative_action_count": 93,
+        "negative_true_failure_atom": "Atom at_person(guy1, place0)",
+        "witness_source_problem": "ptesting-2-2-6.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "hiking-sat14-strips",
+    "task": "hiking-sat14-strips-joint-0004",
+    "task_dir": "benchmarks/mixed/hiking-sat14-strips/hiking-sat14-strips-joint-0004",
+    "source_problem": "ptesting-3-4-7.pddl",
+    "positive_plan_length": 74,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(at_person girl2 place1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 74,
+          "atom": "Atom at_person(girl2, place1)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "put_up",
+        "predicate": "at_person",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (at_person ?x1 ?x2))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 4,
+          "atom": "Atom at_person(girl1, place2)"
+        },
+        "witness_source_problem": "ptesting-2-3-6.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "drive_tent",
+        "predicate": "at_person",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 9,
+        "negative_action_count": 93,
+        "negative_true_failure_atom": "Atom at_person(guy1, place0)",
+        "witness_source_problem": "ptesting-2-2-6.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "hiking-sat14-strips",
+    "task": "hiking-sat14-strips-joint-0005",
+    "task_dir": "benchmarks/mixed/hiking-sat14-strips/hiking-sat14-strips-joint-0005",
+    "source_problem": "ptesting-3-4-6.pddl",
+    "positive_plan_length": 81,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(walked couple2 place0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 5,
+          "atom": "Atom walked(couple2, place0)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "put_up",
+        "predicate": "at_person",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (at_person ?x1 ?x2))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 4,
+          "atom": "Atom at_person(girl1, place2)"
+        },
+        "witness_source_problem": "ptesting-2-3-6.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "drive_tent",
+        "predicate": "at_person",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 9,
+        "negative_action_count": 93,
+        "negative_true_failure_atom": "Atom at_person(guy1, place0)",
+        "witness_source_problem": "ptesting-2-2-6.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "hiking-sat14-strips",
+    "task": "hiking-sat14-strips-joint-0006",
+    "task_dir": "benchmarks/mixed/hiking-sat14-strips/hiking-sat14-strips-joint-0006",
+    "source_problem": "ptesting-3-4-5.pddl",
+    "positive_plan_length": 45,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(partners couple2 guy0 girl2)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 45,
+          "atom": "Atom partners(couple2, guy0, girl2)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "put_up",
+        "predicate": "at_person",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (at_person ?x1 ?x2))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 4,
+          "atom": "Atom at_person(girl1, place2)"
+        },
+        "witness_source_problem": "ptesting-2-3-6.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "drive_tent",
+        "predicate": "at_person",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 9,
+        "negative_action_count": 93,
+        "negative_true_failure_atom": "Atom at_person(guy1, place0)",
+        "witness_source_problem": "ptesting-2-2-6.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "hiking-sat14-strips",
+    "task": "hiking-sat14-strips-joint-0007",
+    "task_dir": "benchmarks/mixed/hiking-sat14-strips/hiking-sat14-strips-joint-0007",
+    "source_problem": "ptesting-3-3-8.pddl",
+    "positive_plan_length": 101,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(at_car car1 place0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 2,
+          "atom": "Atom at_car(car1, place0)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "put_up",
+        "predicate": "at_person",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (at_person ?x1 ?x2))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 4,
+          "atom": "Atom at_person(girl1, place2)"
+        },
+        "witness_source_problem": "ptesting-2-3-6.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "drive_tent",
+        "predicate": "at_person",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 9,
+        "negative_action_count": 93,
+        "negative_true_failure_atom": "Atom at_person(guy1, place0)",
+        "witness_source_problem": "ptesting-2-2-6.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "hiking-sat14-strips",
+    "task": "hiking-sat14-strips-joint-0008",
+    "task_dir": "benchmarks/mixed/hiking-sat14-strips/hiking-sat14-strips-joint-0008",
+    "source_problem": "ptesting-2-3-8.pddl",
+    "positive_plan_length": 68,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(at_tent tent1 place0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 18,
+          "atom": "Atom at_tent(tent1, place0)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "put_up",
+        "predicate": "at_person",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (at_person ?x1 ?x2))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 4,
+          "atom": "Atom at_person(girl1, place2)"
+        },
+        "witness_source_problem": "ptesting-2-3-6.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "drive_tent",
+        "predicate": "at_person",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 9,
+        "negative_action_count": 93,
+        "negative_true_failure_atom": "Atom at_person(guy1, place0)",
+        "witness_source_problem": "ptesting-2-2-6.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "hiking-sat14-strips",
+    "task": "hiking-sat14-strips-joint-0009",
+    "task_dir": "benchmarks/mixed/hiking-sat14-strips/hiking-sat14-strips-joint-0009",
+    "source_problem": "ptesting-2-4-7.pddl",
+    "positive_plan_length": 64,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(at_person guy0 place0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom at_person(guy0, place0)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "put_up",
+        "predicate": "at_person",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (at_person ?x1 ?x2))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 4,
+          "atom": "Atom at_person(girl1, place2)"
+        },
+        "witness_source_problem": "ptesting-2-3-6.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "drive_tent",
+        "predicate": "at_person",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 9,
+        "negative_action_count": 93,
+        "negative_true_failure_atom": "Atom at_person(guy1, place0)",
+        "witness_source_problem": "ptesting-2-2-6.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "hiking-sat14-strips",
+    "task": "hiking-sat14-strips-joint-0010",
+    "task_dir": "benchmarks/mixed/hiking-sat14-strips/hiking-sat14-strips-joint-0010",
+    "source_problem": "ptesting-2-4-6.pddl",
+    "positive_plan_length": 56,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(at_person girl1 place5)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 56,
+          "atom": "Atom at_person(girl1, place5)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "put_up",
+        "predicate": "at_person",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (at_person ?x1 ?x2))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 4,
+          "atom": "Atom at_person(girl1, place2)"
+        },
+        "witness_source_problem": "ptesting-2-3-6.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "drive_tent",
+        "predicate": "at_person",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 9,
+        "negative_action_count": 93,
+        "negative_true_failure_atom": "Atom at_person(guy1, place0)",
+        "witness_source_problem": "ptesting-2-2-6.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  }
+]

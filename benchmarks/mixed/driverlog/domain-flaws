@@ -1,0 +1,2 @@
+add-positive-effect,drive-truck,at,1,(at ?driver ?loc-from)
+delete-positive-effect,disembark-truck,at,-1,

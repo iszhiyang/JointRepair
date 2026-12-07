@@ -1,0 +1,413 @@
+{
+  "domain": "satellite",
+  "method": "grounding",
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "satellite-grounding-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "pointing",
+        "args": [
+          "satellite0",
+          "phenomenon7"
+        ],
+        "negated": false,
+        "pddl": "(pointing satellite0 phenomenon7)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-grounding-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "power_avail",
+        "args": [
+          "satellite1"
+        ],
+        "negated": false,
+        "pddl": "(power_avail satellite1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "satellite-grounding-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "pointing",
+        "args": [
+          "satellite1",
+          "planet9"
+        ],
+        "negated": false,
+        "pddl": "(pointing satellite1 planet9)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "satellite-grounding-0003",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "have_image",
+        "args": [
+          "planet10",
+          "image0"
+        ],
+        "negated": false,
+        "pddl": "(have_image planet10 image0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "satellite",
+        "args": [
+          "satellite0"
+        ],
+        "negated": false,
+        "pddl": "(satellite satellite0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "satellite-grounding-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "pointing",
+        "args": [
+          "satellite4",
+          "star6"
+        ],
+        "negated": false,
+        "pddl": "(pointing satellite4 star6)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "satellite-grounding-0005",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "pointing",
+        "args": [
+          "satellite8",
+          "planet16"
+        ],
+        "negated": false,
+        "pddl": "(pointing satellite8 planet16)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "satellite",
+        "args": [
+          "satellite8"
+        ],
+        "negated": false,
+        "pddl": "(satellite satellite8)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "satellite-grounding-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "on_board",
+        "args": [
+          "instrument17",
+          "satellite3"
+        ],
+        "negated": false,
+        "pddl": "(on_board instrument17 satellite3)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "satellite",
+        "args": [
+          "satellite1"
+        ],
+        "negated": false,
+        "pddl": "(satellite satellite1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "satellite-grounding-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "pointing",
+        "args": [
+          "satellite4",
+          "planet31"
+        ],
+        "negated": false,
+        "pddl": "(pointing satellite4 planet31)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "satellite",
+        "args": [
+          "satellite1"
+        ],
+        "negated": false,
+        "pddl": "(satellite satellite1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "satellite-grounding-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "have_image",
+        "args": [
+          "phenomenon119",
+          "infrared1"
+        ],
+        "negated": false,
+        "pddl": "(have_image phenomenon119 infrared1)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "satellite-grounding-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "power_on",
+        "args": [
+          "instrument3"
+        ],
+        "negated": false,
+        "pddl": "(power_on instrument3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-grounding-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "power_avail",
+        "args": [
+          "satellite1"
+        ],
+        "negated": false,
+        "pddl": "(power_avail satellite1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-grounding-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "pointing",
+        "args": [
+          "satellite1",
+          "planet9"
+        ],
+        "negated": false,
+        "pddl": "(pointing satellite1 planet9)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "satellite-grounding-0003",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "power_on",
+        "args": [
+          "instrument6"
+        ],
+        "negated": false,
+        "pddl": "(power_on instrument6)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "satellite",
+        "args": [
+          "satellite0"
+        ],
+        "negated": false,
+        "pddl": "(satellite satellite0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-grounding-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "pointing",
+        "args": [
+          "satellite4",
+          "star6"
+        ],
+        "negated": false,
+        "pddl": "(pointing satellite4 star6)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "satellite-grounding-0005",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "power_on",
+        "args": [
+          "instrument17"
+        ],
+        "negated": false,
+        "pddl": "(power_on instrument17)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "satellite",
+        "args": [
+          "satellite8"
+        ],
+        "negated": false,
+        "pddl": "(satellite satellite8)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-grounding-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "on_board",
+        "args": [
+          "instrument17",
+          "satellite3"
+        ],
+        "negated": false,
+        "pddl": "(on_board instrument17 satellite3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "satellite",
+        "args": [
+          "satellite1"
+        ],
+        "negated": false,
+        "pddl": "(satellite satellite1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "satellite-grounding-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "pointing",
+        "args": [
+          "satellite4",
+          "planet31"
+        ],
+        "negated": false,
+        "pddl": "(pointing satellite4 planet31)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "satellite",
+        "args": [
+          "satellite1"
+        ],
+        "negated": false,
+        "pddl": "(satellite satellite1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "satellite-grounding-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "have_image",
+        "args": [
+          "phenomenon119",
+          "infrared1"
+        ],
+        "negated": false,
+        "pddl": "(have_image phenomenon119 infrared1)"
+      },
+      "operation": 1
+    }
+  ],
+  "seconds": 0.098409
+}

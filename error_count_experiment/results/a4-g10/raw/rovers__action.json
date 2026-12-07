@@ -1,0 +1,230 @@
+{
+  "domain": "rovers",
+  "method": "action",
+  "status": "no_solution",
+  "truth": [
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "communicate_soil_data",
+      "component": "effPos",
+      "atom": {
+        "predicate": "communicated_soil_data",
+        "args": [
+          "?p"
+        ],
+        "negated": false,
+        "pddl": "(communicated_soil_data ?p)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "navigate",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "can_traverse",
+        "args": [
+          "?x",
+          "?y",
+          "?z"
+        ],
+        "negated": true,
+        "pddl": "(not (can_traverse ?x ?y ?z))"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "sample_rock",
+      "component": "effPos",
+      "atom": {
+        "predicate": "communicated_soil_data",
+        "args": [
+          "?p"
+        ],
+        "negated": false,
+        "pddl": "(communicated_soil_data ?p)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "sample_soil",
+      "component": "precPos",
+      "atom": {
+        "predicate": "equipped_for_rock_analysis",
+        "args": [
+          "?x"
+        ],
+        "negated": false,
+        "pddl": "(equipped_for_rock_analysis ?x)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "rovers-joint-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "empty",
+        "args": [
+          "rover0store"
+        ],
+        "negated": false,
+        "pddl": "(empty rover0store)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "rovers-joint-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "can_traverse",
+        "args": [
+          "rover2",
+          "waypoint2",
+          "waypoint4"
+        ],
+        "negated": false,
+        "pddl": "(can_traverse rover2 waypoint2 waypoint4)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "rovers-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "store_of",
+        "args": [
+          "rover1store",
+          "rover1"
+        ],
+        "negated": false,
+        "pddl": "(store_of rover1store rover1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "rovers-joint-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at_soil_sample",
+        "args": [
+          "waypoint1"
+        ],
+        "negated": false,
+        "pddl": "(at_soil_sample waypoint1)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "rovers-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "rover3",
+          "waypoint2"
+        ],
+        "negated": false,
+        "pddl": "(at rover3 waypoint2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "rovers-joint-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "can_traverse",
+        "args": [
+          "rover0",
+          "waypoint27",
+          "waypoint10"
+        ],
+        "negated": false,
+        "pddl": "(can_traverse rover0 waypoint27 waypoint10)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "rovers-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "visible",
+        "args": [
+          "waypoint6",
+          "waypoint4"
+        ],
+        "negated": false,
+        "pddl": "(visible waypoint6 waypoint4)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "rovers-joint-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "can_traverse",
+        "args": [
+          "rover2",
+          "waypoint5",
+          "waypoint0"
+        ],
+        "negated": false,
+        "pddl": "(can_traverse rover2 waypoint5 waypoint0)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "rovers-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "available",
+        "args": [
+          "rover3"
+        ],
+        "negated": false,
+        "pddl": "(available rover3)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "rovers-joint-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "empty",
+        "args": [
+          "rover0store"
+        ],
+        "negated": false,
+        "pddl": "(empty rover0store)"
+      },
+      "operation": 1
+    }
+  ],
+  "error": "MaxSATNoSolutionError('No action repair conflict can be generated in the supported repair language')",
+  "seconds": 0.322072
+}

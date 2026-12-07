@@ -1,0 +1,598 @@
+[
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "blocks",
+    "task": "blocks-joint-0001",
+    "task_dir": "benchmarks/mixed/blocks/blocks-joint-0001",
+    "source_problem": "probBLOCKS-6-1.pddl",
+    "positive_plan_length": 10,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(ON C B)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 8,
+        "negative_action_count": 8,
+        "negative_true_failure_atom": "Atom on(c, b)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "stack",
+        "predicate": "on",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(on ?y ?x)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 10,
+        "negative_action_count": 10,
+        "negative_true_failure_atom": "Atom on(e, f)",
+        "witness_source_problem": "probBLOCKS-6-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "put-down",
+        "predicate": "handempty",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 2,
+          "atom": "Atom handempty()"
+        },
+        "witness_source_problem": "probBLOCKS-6-0.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 0,
+    "negative_witnesses": 2
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "blocks",
+    "task": "blocks-joint-0002",
+    "task_dir": "benchmarks/mixed/blocks/blocks-joint-0002",
+    "source_problem": "probBLOCKS-6-0.pddl",
+    "positive_plan_length": 12,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(on b e)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 12,
+          "atom": "Atom on(b, e)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "stack",
+        "predicate": "on",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(on ?y ?x)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 10,
+        "negative_action_count": 10,
+        "negative_true_failure_atom": "Atom on(e, f)",
+        "witness_source_problem": "probBLOCKS-6-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "put-down",
+        "predicate": "handempty",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 2,
+          "atom": "Atom handempty()"
+        },
+        "witness_source_problem": "probBLOCKS-6-0.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 2,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "blocks",
+    "task": "blocks-joint-0003",
+    "task_dir": "benchmarks/mixed/blocks/blocks-joint-0003",
+    "source_problem": "probBLOCKS-7-2.pddl",
+    "positive_plan_length": 38,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(on e a)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 38,
+          "atom": "Atom on(e, a)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "stack",
+        "predicate": "on",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(on ?y ?x)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 10,
+        "negative_action_count": 10,
+        "negative_true_failure_atom": "Atom on(e, f)",
+        "witness_source_problem": "probBLOCKS-6-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "put-down",
+        "predicate": "handempty",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 2,
+          "atom": "Atom handempty()"
+        },
+        "witness_source_problem": "probBLOCKS-6-0.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "blocks",
+    "task": "blocks-joint-0004",
+    "task_dir": "benchmarks/mixed/blocks/blocks-joint-0004",
+    "source_problem": "probBLOCKS-9-1.pddl",
+    "positive_plan_length": 64,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(clear g)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 64,
+          "atom": "Atom clear(g)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "stack",
+        "predicate": "on",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(on ?y ?x)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 10,
+        "negative_action_count": 10,
+        "negative_true_failure_atom": "Atom on(e, f)",
+        "witness_source_problem": "probBLOCKS-6-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "put-down",
+        "predicate": "handempty",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 2,
+          "atom": "Atom handempty()"
+        },
+        "witness_source_problem": "probBLOCKS-6-0.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "blocks",
+    "task": "blocks-joint-0005",
+    "task_dir": "benchmarks/mixed/blocks/blocks-joint-0005",
+    "source_problem": "probBLOCKS-6-2.pddl",
+    "positive_plan_length": 32,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(on e c)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 32,
+          "atom": "Atom on(e, c)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "stack",
+        "predicate": "on",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(on ?y ?x)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 10,
+        "negative_action_count": 10,
+        "negative_true_failure_atom": "Atom on(e, f)",
+        "witness_source_problem": "probBLOCKS-6-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "put-down",
+        "predicate": "handempty",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 2,
+          "atom": "Atom handempty()"
+        },
+        "witness_source_problem": "probBLOCKS-6-0.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "blocks",
+    "task": "blocks-joint-0006",
+    "task_dir": "benchmarks/mixed/blocks/blocks-joint-0006",
+    "source_problem": "probBLOCKS-4-0.pddl",
+    "positive_plan_length": 6,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(on c a)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 6,
+          "atom": "Atom on(c, a)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "stack",
+        "predicate": "on",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(on ?y ?x)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 10,
+        "negative_action_count": 10,
+        "negative_true_failure_atom": "Atom on(e, f)",
+        "witness_source_problem": "probBLOCKS-6-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "put-down",
+        "predicate": "handempty",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 2,
+          "atom": "Atom handempty()"
+        },
+        "witness_source_problem": "probBLOCKS-6-0.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "blocks",
+    "task": "blocks-joint-0007",
+    "task_dir": "benchmarks/mixed/blocks/blocks-joint-0007",
+    "source_problem": "probBLOCKS-5-1.pddl",
+    "positive_plan_length": 10,
+    "accepted_errors": [
+      {
+        "kind": "extra-init",
+        "literal": "(on c a)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom on(c, a)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "stack",
+        "predicate": "on",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(on ?y ?x)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 10,
+        "negative_action_count": 10,
+        "negative_true_failure_atom": "Atom on(e, f)",
+        "witness_source_problem": "probBLOCKS-6-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "put-down",
+        "predicate": "handempty",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 2,
+          "atom": "Atom handempty()"
+        },
+        "witness_source_problem": "probBLOCKS-6-0.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 0,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "blocks",
+    "task": "blocks-joint-0008",
+    "task_dir": "benchmarks/mixed/blocks/blocks-joint-0008",
+    "source_problem": "probBLOCKS-7-0.pddl",
+    "positive_plan_length": 22,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(holding b)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 22,
+          "atom": "Atom holding(b)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "stack",
+        "predicate": "on",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(on ?y ?x)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 10,
+        "negative_action_count": 10,
+        "negative_true_failure_atom": "Atom on(e, f)",
+        "witness_source_problem": "probBLOCKS-6-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "put-down",
+        "predicate": "handempty",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 2,
+          "atom": "Atom handempty()"
+        },
+        "witness_source_problem": "probBLOCKS-6-0.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "blocks",
+    "task": "blocks-joint-0009",
+    "task_dir": "benchmarks/mixed/blocks/blocks-joint-0009",
+    "source_problem": "probBLOCKS-8-2.pddl",
+    "positive_plan_length": 26,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(on a e)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 26,
+          "atom": "Atom on(a, e)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "stack",
+        "predicate": "on",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(on ?y ?x)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 10,
+        "negative_action_count": 10,
+        "negative_true_failure_atom": "Atom on(e, f)",
+        "witness_source_problem": "probBLOCKS-6-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "put-down",
+        "predicate": "handempty",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 2,
+          "atom": "Atom handempty()"
+        },
+        "witness_source_problem": "probBLOCKS-6-0.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "blocks",
+    "task": "blocks-joint-0010",
+    "task_dir": "benchmarks/mixed/blocks/blocks-joint-0010",
+    "source_problem": "probBLOCKS-10-1.pddl",
+    "positive_plan_length": 56,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(on j h)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 56,
+          "atom": "Atom on(j, h)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "stack",
+        "predicate": "on",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(on ?y ?x)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 10,
+        "negative_action_count": 10,
+        "negative_true_failure_atom": "Atom on(e, f)",
+        "witness_source_problem": "probBLOCKS-6-1.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "put-down",
+        "predicate": "handempty",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 2,
+          "atom": "Atom handempty()"
+        },
+        "witness_source_problem": "probBLOCKS-6-0.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 4,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  }
+]

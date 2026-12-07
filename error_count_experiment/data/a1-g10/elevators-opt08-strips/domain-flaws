@@ -1,0 +1,1 @@
+{"action": "move-down-slow", "component": "effPos", "kind": "add-positive-effect", "literal": "(next ?f2 ?f1)", "negative_action_count": 24, "negative_idx": 8, "negative_true_failure_atom": "Atom next(n0, n2)", "operation": 1, "predicate": "next", "type": "action_error", "witness": "negative", "witness_preference": "negative", "witness_source_problem": "p11.pddl"}

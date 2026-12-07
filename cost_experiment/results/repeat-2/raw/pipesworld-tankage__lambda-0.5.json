@@ -1,0 +1,421 @@
+{
+  "domain": "pipesworld-tankage",
+  "config": "lambda-0.5",
+  "cost_model": {
+    "name": "lambda-0.5",
+    "kind": "fixed",
+    "lambda": "0.5"
+  },
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "push-start",
+      "component": "effPos",
+      "atom": {
+        "predicate": "not-occupied",
+        "args": [
+          "?tank-slot"
+        ],
+        "negated": false,
+        "pddl": "(not-occupied ?tank-slot)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "push-unitarypipe",
+      "component": "precPos",
+      "atom": {
+        "predicate": "pop-updating",
+        "args": [
+          "?pipe"
+        ],
+        "negated": false,
+        "pddl": "(pop-updating ?pipe)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-tankage-joint-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "oca1",
+          "gasoleo"
+        ],
+        "negated": false,
+        "pddl": "(may-interface oca1 gasoleo)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pipesworld-tankage-joint-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "tank-slot-product-location",
+        "args": [
+          "ta2-1-oc1b",
+          "rat-a",
+          "a1"
+        ],
+        "negated": false,
+        "pddl": "(tank-slot-product-location ta2-1-oc1b rat-a a1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-tankage-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "oc1b",
+          "lco"
+        ],
+        "negated": false,
+        "pddl": "(may-interface oc1b lco)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pipesworld-tankage-joint-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "tank-slot-product-location",
+        "args": [
+          "ta3-2-rat-a",
+          "rat-a",
+          "a2"
+        ],
+        "negated": false,
+        "pddl": "(tank-slot-product-location ta3-2-rat-a rat-a a2)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-tankage-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "gasoleo",
+          "oc1b"
+        ],
+        "negated": false,
+        "pddl": "(may-interface gasoleo oc1b)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pipesworld-tankage-joint-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "is-product",
+        "args": [
+          "b4",
+          "gasoleo"
+        ],
+        "negated": false,
+        "pddl": "(is-product b4 gasoleo)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-tankage-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "oca1",
+          "lco"
+        ],
+        "negated": false,
+        "pddl": "(may-interface oca1 lco)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pipesworld-tankage-joint-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "last",
+        "args": [
+          "b2",
+          "s13"
+        ],
+        "negated": false,
+        "pddl": "(last b2 s13)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-tankage-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "gasoleo",
+          "gasoleo"
+        ],
+        "negated": false,
+        "pddl": "(may-interface gasoleo gasoleo)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pipesworld-tankage-joint-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "follow",
+        "args": [
+          "b7",
+          "b1"
+        ],
+        "negated": false,
+        "pddl": "(follow b7 b1)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-tankage-joint-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "is-product",
+        "args": [
+          "b4",
+          "gasoleo"
+        ],
+        "negated": false,
+        "pddl": "(is-product b4 gasoleo)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-tankage-joint-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "tank-slot-product-location",
+        "args": [
+          "ta2-1-oc1b",
+          "rat-a",
+          "a1"
+        ],
+        "negated": false,
+        "pddl": "(tank-slot-product-location ta2-1-oc1b rat-a a1)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-tankage-joint-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "tank-slot-product-location",
+        "args": [
+          "ta3-2-rat-a",
+          "rat-a",
+          "a2"
+        ],
+        "negated": false,
+        "pddl": "(tank-slot-product-location ta3-2-rat-a rat-a a2)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "pop-unitarypipe",
+      "component": "precPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "?product-batch-atom-in",
+          "?product-first-batch"
+        ],
+        "negated": false,
+        "pddl": "(may-interface ?product-batch-atom-in ?product-first-batch)"
+      },
+      "operation": -1,
+      "cost": 0.5,
+      "affected_ground_actions": 35
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "push-unitarypipe",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "last",
+        "args": [
+          "?first-batch-atom",
+          "?pipe"
+        ],
+        "negated": true,
+        "pddl": "(not (last ?first-batch-atom ?pipe))"
+      },
+      "operation": -1,
+      "cost": 0.5,
+      "affected_ground_actions": 40
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "push-unitarypipe",
+      "component": "precPos",
+      "atom": {
+        "predicate": "pop-updating",
+        "args": [
+          "?pipe"
+        ],
+        "negated": false,
+        "pddl": "(pop-updating ?pipe)"
+      },
+      "operation": -1,
+      "cost": 0.5,
+      "affected_ground_actions": 40
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "push-unitarypipe",
+      "component": "precPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "?product-batch-atom-in",
+          "?product-first-batch"
+        ],
+        "negated": false,
+        "pddl": "(may-interface ?product-batch-atom-in ?product-first-batch)"
+      },
+      "operation": -1,
+      "cost": 0.5,
+      "affected_ground_actions": 40
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "push-start",
+      "component": "effPos",
+      "atom": {
+        "predicate": "follow",
+        "args": [
+          "?batch-atom-in",
+          "?first-batch-atom"
+        ],
+        "negated": false,
+        "pddl": "(follow ?batch-atom-in ?first-batch-atom)"
+      },
+      "operation": 1,
+      "cost": 0.5,
+      "affected_ground_actions": 77
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "push-start",
+      "component": "precPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "?product-batch-atom-in",
+          "?product-first-batch"
+        ],
+        "negated": false,
+        "pddl": "(may-interface ?product-batch-atom-in ?product-first-batch)"
+      },
+      "operation": -1,
+      "cost": 0.5,
+      "affected_ground_actions": 77
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "pop-start",
+      "component": "precPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "?product-batch-atom-in",
+          "?product-last-batch"
+        ],
+        "negated": false,
+        "pddl": "(may-interface ?product-batch-atom-in ?product-last-batch)"
+      },
+      "operation": -1,
+      "cost": 0.5,
+      "affected_ground_actions": 77
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "push-start",
+      "component": "effPos",
+      "atom": {
+        "predicate": "not-occupied",
+        "args": [
+          "?tank-slot"
+        ],
+        "negated": false,
+        "pddl": "(not-occupied ?tank-slot)"
+      },
+      "operation": 1,
+      "cost": 0.5,
+      "affected_ground_actions": 77
+    }
+  ],
+  "repair_count": 11,
+  "action_edits": 8,
+  "grounding_edits": 3,
+  "total_repair_cost": 7.0,
+  "evidence_scope": {
+    "pop-start": 77,
+    "pop-end": 89,
+    "push-start": 77,
+    "push-end": 73,
+    "pop-unitarypipe": 35,
+    "push-unitarypipe": 40
+  },
+  "trusted_plan_preservation": {
+    "total": 10,
+    "preserved": 10
+  },
+  "seconds": 0.159325
+}

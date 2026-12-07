@@ -1,0 +1,2 @@
+analyze-4,on,precNeg,1,(not (on ?c4 ?s2))
+rotate-2,cycle-2,precPos,-1,(cycle-2 ?s2 ?s2)

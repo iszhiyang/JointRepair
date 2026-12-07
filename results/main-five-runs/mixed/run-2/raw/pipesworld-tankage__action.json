@@ -1,0 +1,201 @@
+{
+  "domain": "pipesworld-tankage",
+  "method": "action",
+  "status": "no_solution",
+  "truth": [
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "push-start",
+      "component": "effPos",
+      "atom": {
+        "predicate": "not-occupied",
+        "args": [
+          "?tank-slot"
+        ],
+        "negated": false,
+        "pddl": "(not-occupied ?tank-slot)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "push-unitarypipe",
+      "component": "precPos",
+      "atom": {
+        "predicate": "pop-updating",
+        "args": [
+          "?pipe"
+        ],
+        "negated": false,
+        "pddl": "(pop-updating ?pipe)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-tankage-joint-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "oca1",
+          "gasoleo"
+        ],
+        "negated": false,
+        "pddl": "(may-interface oca1 gasoleo)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pipesworld-tankage-joint-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "tank-slot-product-location",
+        "args": [
+          "ta2-1-oc1b",
+          "rat-a",
+          "a1"
+        ],
+        "negated": false,
+        "pddl": "(tank-slot-product-location ta2-1-oc1b rat-a a1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-tankage-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "oc1b",
+          "lco"
+        ],
+        "negated": false,
+        "pddl": "(may-interface oc1b lco)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pipesworld-tankage-joint-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "tank-slot-product-location",
+        "args": [
+          "ta3-2-rat-a",
+          "rat-a",
+          "a2"
+        ],
+        "negated": false,
+        "pddl": "(tank-slot-product-location ta3-2-rat-a rat-a a2)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-tankage-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "gasoleo",
+          "oc1b"
+        ],
+        "negated": false,
+        "pddl": "(may-interface gasoleo oc1b)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pipesworld-tankage-joint-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "is-product",
+        "args": [
+          "b4",
+          "gasoleo"
+        ],
+        "negated": false,
+        "pddl": "(is-product b4 gasoleo)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-tankage-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "oca1",
+          "lco"
+        ],
+        "negated": false,
+        "pddl": "(may-interface oca1 lco)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pipesworld-tankage-joint-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "last",
+        "args": [
+          "b2",
+          "s13"
+        ],
+        "negated": false,
+        "pddl": "(last b2 s13)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pipesworld-tankage-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "may-interface",
+        "args": [
+          "gasoleo",
+          "gasoleo"
+        ],
+        "negated": false,
+        "pddl": "(may-interface gasoleo gasoleo)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pipesworld-tankage-joint-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "follow",
+        "args": [
+          "b7",
+          "b1"
+        ],
+        "negated": false,
+        "pddl": "(follow b7 b1)"
+      },
+      "operation": -1
+    }
+  ],
+  "error": "MaxSATNoSolutionError('No action repair conflict can be generated in the supported repair language')",
+  "seconds": 0.110796
+}

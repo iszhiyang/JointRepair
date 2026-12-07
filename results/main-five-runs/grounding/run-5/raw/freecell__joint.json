@@ -1,0 +1,410 @@
+{
+  "domain": "freecell",
+  "method": "joint",
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "freecell-grounding-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "home",
+        "args": [
+          "c2"
+        ],
+        "negated": false,
+        "pddl": "(home c2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "freecell-grounding-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "home",
+        "args": [
+          "d2"
+        ],
+        "negated": false,
+        "pddl": "(home d2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "freecell-grounding-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "successor",
+        "args": [
+          "n1",
+          "n4"
+        ],
+        "negated": false,
+        "pddl": "(successor n1 n4)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "freecell-grounding-0003",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "home",
+        "args": [
+          "c2"
+        ],
+        "negated": false,
+        "pddl": "(home c2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "freecell-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "home",
+        "args": [
+          "s2"
+        ],
+        "negated": false,
+        "pddl": "(home s2)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "freecell-grounding-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "suit",
+        "args": [
+          "diamond2",
+          "heart"
+        ],
+        "negated": false,
+        "pddl": "(suit diamond2 heart)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "freecell-grounding-0005",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "home",
+        "args": [
+          "h2"
+        ],
+        "negated": false,
+        "pddl": "(home h2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "freecell-grounding-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "successor",
+        "args": [
+          "n9",
+          "n2"
+        ],
+        "negated": false,
+        "pddl": "(successor n9 n2)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "freecell-grounding-0007",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "home",
+        "args": [
+          "spade2"
+        ],
+        "negated": false,
+        "pddl": "(home spade2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "freecell-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "bottomcol",
+        "args": [
+          "spade2"
+        ],
+        "negated": false,
+        "pddl": "(bottomcol spade2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "freecell-grounding-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "bottomcol",
+        "args": [
+          "s2"
+        ],
+        "negated": false,
+        "pddl": "(bottomcol s2)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "freecell-grounding-0009",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "home",
+        "args": [
+          "s2"
+        ],
+        "negated": false,
+        "pddl": "(home s2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "freecell-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "suit",
+        "args": [
+          "da",
+          "s"
+        ],
+        "negated": false,
+        "pddl": "(suit da s)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "freecell-grounding-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "canstack",
+        "args": [
+          "s2",
+          "s3"
+        ],
+        "negated": false,
+        "pddl": "(canstack s2 s3)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "sendtohome",
+      "component": "effPos",
+      "atom": {
+        "predicate": "bottomcol",
+        "args": [
+          "?oldcard"
+        ],
+        "negated": false,
+        "pddl": "(bottomcol ?oldcard)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "sendtohome-b",
+      "component": "effPos",
+      "atom": {
+        "predicate": "bottomcol",
+        "args": [
+          "?homecard"
+        ],
+        "negated": false,
+        "pddl": "(bottomcol ?homecard)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "freecell-grounding-0001",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "cellspace",
+        "args": [
+          "n4"
+        ],
+        "negated": false,
+        "pddl": "(cellspace n4)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "freecell-grounding-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "successor",
+        "args": [
+          "n1",
+          "n4"
+        ],
+        "negated": false,
+        "pddl": "(successor n1 n4)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "freecell-grounding-0003",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "home",
+        "args": [
+          "c2"
+        ],
+        "negated": false,
+        "pddl": "(home c2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "freecell-grounding-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "suit",
+        "args": [
+          "diamond2",
+          "heart"
+        ],
+        "negated": false,
+        "pddl": "(suit diamond2 heart)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "freecell-grounding-0005",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "home",
+        "args": [
+          "h2"
+        ],
+        "negated": false,
+        "pddl": "(home h2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "freecell-grounding-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "successor",
+        "args": [
+          "n9",
+          "n2"
+        ],
+        "negated": false,
+        "pddl": "(successor n9 n2)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "freecell-grounding-0007",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "home",
+        "args": [
+          "spade2"
+        ],
+        "negated": false,
+        "pddl": "(home spade2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "freecell-grounding-0009",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "home",
+        "args": [
+          "s2"
+        ],
+        "negated": false,
+        "pddl": "(home s2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "freecell-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "suit",
+        "args": [
+          "da",
+          "s"
+        ],
+        "negated": false,
+        "pddl": "(suit da s)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "freecell-grounding-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "canstack",
+        "args": [
+          "s2",
+          "s3"
+        ],
+        "negated": false,
+        "pddl": "(canstack s2 s3)"
+      },
+      "operation": 1
+    }
+  ],
+  "seconds": 282.916818
+}

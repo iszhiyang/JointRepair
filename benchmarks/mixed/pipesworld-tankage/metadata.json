@@ -1,0 +1,622 @@
+[
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pipesworld-tankage",
+    "task": "pipesworld-tankage-joint-0001",
+    "task_dir": "benchmarks/mixed/pipesworld-tankage/pipesworld-tankage-joint-0001",
+    "source_problem": "p14-net2-b12-g5-t30.pddl",
+    "positive_plan_length": 74,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(may-interface oca1 gasoleo)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom may-interface(oca1, gasoleo)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "push-start",
+        "predicate": "not-occupied",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 10,
+          "atom": "Atom not-occupied(ta1-1-gasoleo)"
+        },
+        "witness_source_problem": "p14-net2-b12-g5-t30.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "push-unitarypipe",
+        "predicate": "pop-updating",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(pop-updating ?pipe)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom pop-updating(s12)"
+        },
+        "witness_source_problem": "p01-net1-b6-g2-t50.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 6,
+    "positive_witnesses": 2,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pipesworld-tankage",
+    "task": "pipesworld-tankage-joint-0002",
+    "task_dir": "benchmarks/mixed/pipesworld-tankage/pipesworld-tankage-joint-0002",
+    "source_problem": "p01-net1-b6-g2-t50.pddl",
+    "positive_plan_length": 5,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(tank-slot-product-location ta2-1-oc1b rat-a a1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 5,
+          "atom": "Atom tank-slot-product-location(ta2-1-oc1b, rat-a, a1)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "push-start",
+        "predicate": "not-occupied",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 10,
+          "atom": "Atom not-occupied(ta1-1-gasoleo)"
+        },
+        "witness_source_problem": "p14-net2-b12-g5-t30.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "push-unitarypipe",
+        "predicate": "pop-updating",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(pop-updating ?pipe)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom pop-updating(s12)"
+        },
+        "witness_source_problem": "p01-net1-b6-g2-t50.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 6,
+    "positive_witnesses": 2,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pipesworld-tankage",
+    "task": "pipesworld-tankage-joint-0003",
+    "task_dir": "benchmarks/mixed/pipesworld-tankage/pipesworld-tankage-joint-0003",
+    "source_problem": "p02-net1-b6-g4-t50.pddl",
+    "positive_plan_length": 34,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(may-interface oc1b lco)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom may-interface(oc1b, lco)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "push-start",
+        "predicate": "not-occupied",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 10,
+          "atom": "Atom not-occupied(ta1-1-gasoleo)"
+        },
+        "witness_source_problem": "p14-net2-b12-g5-t30.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "push-unitarypipe",
+        "predicate": "pop-updating",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(pop-updating ?pipe)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom pop-updating(s12)"
+        },
+        "witness_source_problem": "p01-net1-b6-g2-t50.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pipesworld-tankage",
+    "task": "pipesworld-tankage-joint-0004",
+    "task_dir": "benchmarks/mixed/pipesworld-tankage/pipesworld-tankage-joint-0004",
+    "source_problem": "p03-net1-b8-g3-t80.pddl",
+    "positive_plan_length": 10,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(tank-slot-product-location ta3-2-rat-a rat-a a2)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 10,
+          "atom": "Atom tank-slot-product-location(ta3-2-rat-a, rat-a, a2)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "push-start",
+        "predicate": "not-occupied",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 10,
+          "atom": "Atom not-occupied(ta1-1-gasoleo)"
+        },
+        "witness_source_problem": "p14-net2-b12-g5-t30.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "push-unitarypipe",
+        "predicate": "pop-updating",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(pop-updating ?pipe)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom pop-updating(s12)"
+        },
+        "witness_source_problem": "p01-net1-b6-g2-t50.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pipesworld-tankage",
+    "task": "pipesworld-tankage-joint-0005",
+    "task_dir": "benchmarks/mixed/pipesworld-tankage/pipesworld-tankage-joint-0005",
+    "source_problem": "p06-net1-b10-g6-t50.pddl",
+    "positive_plan_length": 11,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(may-interface gasoleo oc1b)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom may-interface(gasoleo, oc1b)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "push-start",
+        "predicate": "not-occupied",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 10,
+          "atom": "Atom not-occupied(ta1-1-gasoleo)"
+        },
+        "witness_source_problem": "p14-net2-b12-g5-t30.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "push-unitarypipe",
+        "predicate": "pop-updating",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(pop-updating ?pipe)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom pop-updating(s12)"
+        },
+        "witness_source_problem": "p01-net1-b6-g2-t50.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pipesworld-tankage",
+    "task": "pipesworld-tankage-joint-0006",
+    "task_dir": "benchmarks/mixed/pipesworld-tankage/pipesworld-tankage-joint-0006",
+    "source_problem": "p17-net2-b16-g5-t20.pddl",
+    "positive_plan_length": 130,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(is-product b4 gasoleo)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 130,
+          "atom": "Atom is-product(b4, gasoleo)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "push-start",
+        "predicate": "not-occupied",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 10,
+          "atom": "Atom not-occupied(ta1-1-gasoleo)"
+        },
+        "witness_source_problem": "p14-net2-b12-g5-t30.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "push-unitarypipe",
+        "predicate": "pop-updating",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(pop-updating ?pipe)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom pop-updating(s12)"
+        },
+        "witness_source_problem": "p01-net1-b6-g2-t50.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pipesworld-tankage",
+    "task": "pipesworld-tankage-joint-0007",
+    "task_dir": "benchmarks/mixed/pipesworld-tankage/pipesworld-tankage-joint-0007",
+    "source_problem": "p15-net2-b14-g4-t30.pddl",
+    "positive_plan_length": 58,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(may-interface oca1 lco)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom may-interface(oca1, lco)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "push-start",
+        "predicate": "not-occupied",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 10,
+          "atom": "Atom not-occupied(ta1-1-gasoleo)"
+        },
+        "witness_source_problem": "p14-net2-b12-g5-t30.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "push-unitarypipe",
+        "predicate": "pop-updating",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(pop-updating ?pipe)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom pop-updating(s12)"
+        },
+        "witness_source_problem": "p01-net1-b6-g2-t50.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pipesworld-tankage",
+    "task": "pipesworld-tankage-joint-0008",
+    "task_dir": "benchmarks/mixed/pipesworld-tankage/pipesworld-tankage-joint-0008",
+    "source_problem": "p05-net1-b10-g4-t50.pddl",
+    "positive_plan_length": 15,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(last b2 s13)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 15,
+          "atom": "Atom last(b2, s13)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "push-start",
+        "predicate": "not-occupied",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 10,
+          "atom": "Atom not-occupied(ta1-1-gasoleo)"
+        },
+        "witness_source_problem": "p14-net2-b12-g5-t30.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "push-unitarypipe",
+        "predicate": "pop-updating",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(pop-updating ?pipe)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom pop-updating(s12)"
+        },
+        "witness_source_problem": "p01-net1-b6-g2-t50.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pipesworld-tankage",
+    "task": "pipesworld-tankage-joint-0009",
+    "task_dir": "benchmarks/mixed/pipesworld-tankage/pipesworld-tankage-joint-0009",
+    "source_problem": "p12-net2-b10-g4-t60.pddl",
+    "positive_plan_length": 56,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(may-interface gasoleo gasoleo)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 11,
+          "atom": "Atom may-interface(gasoleo, gasoleo)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "push-start",
+        "predicate": "not-occupied",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 10,
+          "atom": "Atom not-occupied(ta1-1-gasoleo)"
+        },
+        "witness_source_problem": "p14-net2-b12-g5-t30.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "push-unitarypipe",
+        "predicate": "pop-updating",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(pop-updating ?pipe)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom pop-updating(s12)"
+        },
+        "witness_source_problem": "p01-net1-b6-g2-t50.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pipesworld-tankage",
+    "task": "pipesworld-tankage-joint-0010",
+    "task_dir": "benchmarks/mixed/pipesworld-tankage/pipesworld-tankage-joint-0010",
+    "source_problem": "p31-net4-b14-g3-t20.pddl",
+    "positive_plan_length": 90,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(follow b7 b1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 90,
+          "atom": "Atom follow(b7, b1)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "push-start",
+        "predicate": "not-occupied",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 10,
+          "atom": "Atom not-occupied(ta1-1-gasoleo)"
+        },
+        "witness_source_problem": "p14-net2-b12-g5-t30.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "push-unitarypipe",
+        "predicate": "pop-updating",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(pop-updating ?pipe)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom pop-updating(s12)"
+        },
+        "witness_source_problem": "p01-net1-b6-g2-t50.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  }
+]

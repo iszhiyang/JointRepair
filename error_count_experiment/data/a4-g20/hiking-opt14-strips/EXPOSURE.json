@@ -1,0 +1,630 @@
+[
+  {
+    "scope": "action",
+    "error": {
+      "type": "action_error",
+      "kind": "add-positive-effect",
+      "action": "drive_tent",
+      "predicate": "next",
+      "component": "effPos",
+      "operation": 1,
+      "literal": "(next ?x2 ?x3)",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 3,
+      "negative_action_count": 6,
+      "negative_true_failure_atom": "Atom next(place0, place3)",
+      "witness_source_problem": "ptesting-2-2-4.pddl"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "negative",
+      "task": "hiking-opt14-strips-joint-0001",
+      "full": {
+        "ok": true
+      },
+      "without": {
+        "ok": false,
+        "pos": 3,
+        "atom": "Atom next(place0, place3)"
+      }
+    }
+  },
+  {
+    "scope": "action",
+    "error": {
+      "type": "action_error",
+      "kind": "delete-negative-effect",
+      "action": "put_up",
+      "predicate": "down",
+      "component": "effNeg",
+      "operation": -1,
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 1,
+      "negative_action_count": 5,
+      "negative_true_failure_atom": "Atom down(tent1)",
+      "witness_source_problem": "ptesting-2-3-7.pddl"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "hiking-opt14-strips-joint-0001",
+      "full": {
+        "ok": false,
+        "pos": 6,
+        "atom": "Atom at_car(car1, place1)"
+      },
+      "without": {
+        "ok": false,
+        "pos": 5,
+        "atom": "Atom down(tent0)"
+      },
+      "criterion": "changed-failure"
+    }
+  },
+  {
+    "scope": "action",
+    "error": {
+      "type": "action_error",
+      "kind": "delete-positive-effect",
+      "action": "drive",
+      "predicate": "at_car",
+      "component": "effPos",
+      "operation": -1,
+      "witness_preference": "positive",
+      "witness_source_problem": "ptesting-2-3-5.pddl",
+      "witness": "positive"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "hiking-opt14-strips-joint-0001",
+      "full": {
+        "ok": false,
+        "pos": 6,
+        "atom": "Atom at_car(car1, place1)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    }
+  },
+  {
+    "scope": "action",
+    "error": {
+      "type": "action_error",
+      "kind": "delete-positive-effect",
+      "action": "put_down",
+      "predicate": "down",
+      "component": "effPos",
+      "operation": -1,
+      "witness_preference": "positive",
+      "witness_source_problem": "ptesting-2-3-5.pddl",
+      "witness": "positive"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "hiking-opt14-strips-joint-0002",
+      "full": {
+        "ok": false,
+        "pos": 1,
+        "atom": "Atom down(tent0)"
+      },
+      "without": {
+        "ok": false,
+        "pos": 29,
+        "atom": "Atom at_car(car0, place2)"
+      },
+      "criterion": "changed-failure"
+    }
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-goal",
+      "literal": "(walked couple1 place3)",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 14,
+      "negative_action_count": 14,
+      "negative_true_failure_atom": "Atom walked(couple1, place3)"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "negative",
+      "task": "hiking-opt14-strips-joint-0001",
+      "full": {
+        "ok": true
+      },
+      "without": {
+        "ok": false,
+        "pos": 9,
+        "atom": "Atom walked(couple1, place3)"
+      }
+    },
+    "task": "hiking-opt14-strips-joint-0001"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "kind": "extra-init",
+      "literal": "(at_tent tent0 place3)",
+      "type": "grounding_error",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 8,
+      "negative_action_count": 9,
+      "negative_true_failure_atom": "Atom at_tent(tent0, place3)"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "negative",
+      "task": "hiking-opt14-strips-joint-0001",
+      "full": {
+        "ok": true
+      },
+      "without": {
+        "ok": false,
+        "pos": 8,
+        "atom": "Atom at_tent(tent0, place3)"
+      }
+    },
+    "task": "hiking-opt14-strips-joint-0001"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "kind": "extra-init",
+      "literal": "(at_tent tent1 place2)",
+      "type": "grounding_error",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 5,
+      "negative_action_count": 7,
+      "negative_true_failure_atom": "Atom at_tent(tent1, place2)"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "negative",
+      "task": "hiking-opt14-strips-joint-0001",
+      "full": {
+        "ok": true
+      },
+      "without": {
+        "ok": false,
+        "pos": 5,
+        "atom": "Atom at_tent(tent1, place2)"
+      }
+    },
+    "task": "hiking-opt14-strips-joint-0001"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-goal",
+      "literal": "(walked couple1 place4)",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 22,
+      "negative_action_count": 22,
+      "negative_true_failure_atom": "Atom walked(couple1, place4)"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "negative",
+      "task": "hiking-opt14-strips-joint-0006",
+      "full": {
+        "ok": true
+      },
+      "without": {
+        "ok": false,
+        "pos": 0,
+        "atom": "Atom walked(couple1, place4)"
+      }
+    },
+    "task": "hiking-opt14-strips-joint-0006"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "kind": "extra-init",
+      "literal": "(partners couple0 guy1 girl0)",
+      "type": "grounding_error",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 8,
+      "negative_action_count": 22,
+      "negative_true_failure_atom": "Atom partners(couple0, guy1, girl0)"
+    },
+    "exposed": false,
+    "witness": {},
+    "task": "hiking-opt14-strips-joint-0006"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-goal",
+      "literal": "(walked couple0 place4)",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 0,
+      "negative_action_count": 0,
+      "negative_true_failure_atom": "Atom walked(couple0, place4)"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "negative",
+      "task": "hiking-opt14-strips-joint-0006",
+      "full": {
+        "ok": true
+      },
+      "without": {
+        "ok": false,
+        "pos": 0,
+        "atom": "Atom walked(couple0, place4)"
+      }
+    },
+    "task": "hiking-opt14-strips-joint-0006"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-init",
+      "literal": "(at_person guy0 place0)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 1,
+        "atom": "Atom at_person(guy0, place0)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "hiking-opt14-strips-joint-0003",
+      "full": {
+        "ok": false,
+        "pos": 1,
+        "atom": "Atom at_person(guy0, place0)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "hiking-opt14-strips-joint-0003"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-goal",
+      "literal": "(walked couple0 place2)",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 7,
+      "negative_action_count": 7,
+      "negative_true_failure_atom": "Atom walked(couple0, place2)"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "negative",
+      "task": "hiking-opt14-strips-joint-0003",
+      "full": {
+        "ok": true
+      },
+      "without": {
+        "ok": false,
+        "pos": 7,
+        "atom": "Atom walked(couple0, place2)"
+      }
+    },
+    "task": "hiking-opt14-strips-joint-0003"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "extra-goal",
+      "literal": "(at_person girl0 place0)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 33,
+        "atom": "Atom at_person(girl0, place0)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "hiking-opt14-strips-joint-0004",
+      "full": {
+        "ok": false,
+        "pos": 33,
+        "atom": "Atom at_person(girl0, place0)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "hiking-opt14-strips-joint-0004"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "kind": "extra-init",
+      "literal": "(at_person girl0 place1)",
+      "type": "grounding_error",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 3,
+      "negative_action_count": 40,
+      "negative_true_failure_atom": "Atom at_person(girl0, place1)"
+    },
+    "exposed": false,
+    "witness": {},
+    "task": "hiking-opt14-strips-joint-0004"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "extra-goal",
+      "literal": "(partners couple1 guy0 girl1)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 10,
+        "atom": "Atom partners(couple1, guy0, girl1)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "hiking-opt14-strips-joint-0010",
+      "full": {
+        "ok": false,
+        "pos": 10,
+        "atom": "Atom partners(couple1, guy0, girl1)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "hiking-opt14-strips-joint-0010"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-init",
+      "literal": "(partners couple1 guy1 girl1)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 3,
+        "atom": "Atom partners(couple1, guy1, girl1)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "hiking-opt14-strips-joint-0007",
+      "full": {
+        "ok": false,
+        "pos": 3,
+        "atom": "Atom partners(couple1, guy1, girl1)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "hiking-opt14-strips-joint-0007"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-goal",
+      "literal": "(walked couple1 place6)",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 37,
+      "negative_action_count": 37,
+      "negative_true_failure_atom": "Atom walked(couple1, place6)"
+    },
+    "exposed": false,
+    "witness": {},
+    "task": "hiking-opt14-strips-joint-0007"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-init",
+      "literal": "(at_person guy1 place0)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 5,
+        "atom": "Atom at_person(guy1, place0)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "hiking-opt14-strips-joint-0009",
+      "full": {
+        "ok": false,
+        "pos": 5,
+        "atom": "Atom at_person(guy1, place0)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "hiking-opt14-strips-joint-0009"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "kind": "extra-init",
+      "literal": "(partners couple1 guy0 girl1)",
+      "type": "grounding_error",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 31,
+      "negative_action_count": 58,
+      "negative_true_failure_atom": "Atom partners(couple1, guy0, girl1)"
+    },
+    "exposed": false,
+    "witness": {},
+    "task": "hiking-opt14-strips-joint-0009"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-goal",
+      "literal": "(walked couple0 place4)",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 15,
+      "negative_action_count": 15,
+      "negative_true_failure_atom": "Atom walked(couple0, place4)"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "negative",
+      "task": "hiking-opt14-strips-joint-0005",
+      "full": {
+        "ok": true
+      },
+      "without": {
+        "ok": false,
+        "pos": 0,
+        "atom": "Atom walked(couple0, place4)"
+      }
+    },
+    "task": "hiking-opt14-strips-joint-0005"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-goal",
+      "literal": "(walked couple1 place4)",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 0,
+      "negative_action_count": 0,
+      "negative_true_failure_atom": "Atom walked(couple0, place4)"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "negative",
+      "task": "hiking-opt14-strips-joint-0005",
+      "full": {
+        "ok": true
+      },
+      "without": {
+        "ok": false,
+        "pos": 0,
+        "atom": "Atom walked(couple1, place4)"
+      }
+    },
+    "task": "hiking-opt14-strips-joint-0005"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "extra-goal",
+      "literal": "(partners couple0 guy1 girl1)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 50,
+        "atom": "Atom partners(couple0, guy1, girl1)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "hiking-opt14-strips-joint-0008",
+      "full": {
+        "ok": false,
+        "pos": 50,
+        "atom": "Atom partners(couple0, guy1, girl1)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "hiking-opt14-strips-joint-0008"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "kind": "extra-init",
+      "literal": "(walked couple0 place2)",
+      "type": "grounding_error",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 8,
+      "negative_action_count": 57,
+      "negative_true_failure_atom": "Atom walked(couple0, place2)"
+    },
+    "exposed": false,
+    "witness": {},
+    "task": "hiking-opt14-strips-joint-0002"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "kind": "extra-init",
+      "literal": "(at_tent tent0 place3)",
+      "type": "grounding_error",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 9,
+      "negative_action_count": 50,
+      "negative_true_failure_atom": "Atom at_tent(tent0, place3)"
+    },
+    "exposed": false,
+    "witness": {},
+    "task": "hiking-opt14-strips-joint-0002"
+  }
+]

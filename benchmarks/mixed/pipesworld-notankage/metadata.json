@@ -1,0 +1,600 @@
+[
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pipesworld-notankage",
+    "task": "pipesworld-notankage-joint-0001",
+    "task_dir": "benchmarks/mixed/pipesworld-notankage/pipesworld-notankage-joint-0001",
+    "source_problem": "p03-net1-b8-g3.pddl",
+    "positive_plan_length": 10,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(may-interface gasoleo lco)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 7,
+          "atom": "Atom may-interface(gasoleo, lco)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "push-unitarypipe",
+        "predicate": "is-product",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (is-product ?batch-atom-in ?product-batch-atom-in))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom is-product(b0, rat-a)"
+        },
+        "witness_source_problem": "p03-net1-b8-g3.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "push-unitarypipe",
+        "predicate": "first",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom first(b1, s12)",
+        "witness_source_problem": "p02-net1-b6-g4.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 6,
+    "positive_witnesses": 2,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pipesworld-notankage",
+    "task": "pipesworld-notankage-joint-0002",
+    "task_dir": "benchmarks/mixed/pipesworld-notankage/pipesworld-notankage-joint-0002",
+    "source_problem": "p02-net1-b6-g4.pddl",
+    "positive_plan_length": 14,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(may-interface gasoleo oc1b)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom may-interface(gasoleo, oc1b)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "push-unitarypipe",
+        "predicate": "is-product",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (is-product ?batch-atom-in ?product-batch-atom-in))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom is-product(b0, rat-a)"
+        },
+        "witness_source_problem": "p03-net1-b8-g3.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "push-unitarypipe",
+        "predicate": "first",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom first(b1, s12)",
+        "witness_source_problem": "p02-net1-b6-g4.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pipesworld-notankage",
+    "task": "pipesworld-notankage-joint-0003",
+    "task_dir": "benchmarks/mixed/pipesworld-notankage/pipesworld-notankage-joint-0003",
+    "source_problem": "p12-net2-b10-g4.pddl",
+    "positive_plan_length": 32,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(may-interface gasoleo lco)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom may-interface(gasoleo, lco)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "push-unitarypipe",
+        "predicate": "is-product",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (is-product ?batch-atom-in ?product-batch-atom-in))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom is-product(b0, rat-a)"
+        },
+        "witness_source_problem": "p03-net1-b8-g3.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "push-unitarypipe",
+        "predicate": "first",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom first(b1, s12)",
+        "witness_source_problem": "p02-net1-b6-g4.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pipesworld-notankage",
+    "task": "pipesworld-notankage-joint-0004",
+    "task_dir": "benchmarks/mixed/pipesworld-notankage/pipesworld-notankage-joint-0004",
+    "source_problem": "p15-net2-b14-g4.pddl",
+    "positive_plan_length": 76,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(on B8 A2)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 30,
+        "negative_action_count": 30,
+        "negative_true_failure_atom": "Atom on(b8, a2)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "push-unitarypipe",
+        "predicate": "is-product",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (is-product ?batch-atom-in ?product-batch-atom-in))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom is-product(b0, rat-a)"
+        },
+        "witness_source_problem": "p03-net1-b8-g3.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "push-unitarypipe",
+        "predicate": "first",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom first(b1, s12)",
+        "witness_source_problem": "p02-net1-b6-g4.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 6,
+    "positive_witnesses": 0,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pipesworld-notankage",
+    "task": "pipesworld-notankage-joint-0005",
+    "task_dir": "benchmarks/mixed/pipesworld-notankage/pipesworld-notankage-joint-0005",
+    "source_problem": "p05-net1-b10-g4.pddl",
+    "positive_plan_length": 9,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(may-interface oc1b gasoleo)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom may-interface(oc1b, gasoleo)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "push-unitarypipe",
+        "predicate": "is-product",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (is-product ?batch-atom-in ?product-batch-atom-in))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom is-product(b0, rat-a)"
+        },
+        "witness_source_problem": "p03-net1-b8-g3.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "push-unitarypipe",
+        "predicate": "first",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom first(b1, s12)",
+        "witness_source_problem": "p02-net1-b6-g4.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pipesworld-notankage",
+    "task": "pipesworld-notankage-joint-0006",
+    "task_dir": "benchmarks/mixed/pipesworld-notankage/pipesworld-notankage-joint-0006",
+    "source_problem": "p08-net1-b12-g7.pddl",
+    "positive_plan_length": 12,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(may-interface rat-a lco)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 4,
+          "atom": "Atom may-interface(rat-a, lco)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "push-unitarypipe",
+        "predicate": "is-product",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (is-product ?batch-atom-in ?product-batch-atom-in))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom is-product(b0, rat-a)"
+        },
+        "witness_source_problem": "p03-net1-b8-g3.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "push-unitarypipe",
+        "predicate": "first",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom first(b1, s12)",
+        "witness_source_problem": "p02-net1-b6-g4.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pipesworld-notankage",
+    "task": "pipesworld-notankage-joint-0007",
+    "task_dir": "benchmarks/mixed/pipesworld-notankage/pipesworld-notankage-joint-0007",
+    "source_problem": "p04-net1-b8-g5.pddl",
+    "positive_plan_length": 19,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(may-interface gasoleo oca1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 8,
+          "atom": "Atom may-interface(gasoleo, oca1)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "push-unitarypipe",
+        "predicate": "is-product",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (is-product ?batch-atom-in ?product-batch-atom-in))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom is-product(b0, rat-a)"
+        },
+        "witness_source_problem": "p03-net1-b8-g3.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "push-unitarypipe",
+        "predicate": "first",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom first(b1, s12)",
+        "witness_source_problem": "p02-net1-b6-g4.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pipesworld-notankage",
+    "task": "pipesworld-notankage-joint-0008",
+    "task_dir": "benchmarks/mixed/pipesworld-notankage/pipesworld-notankage-joint-0008",
+    "source_problem": "p49-net5-b30-g6.pddl",
+    "positive_plan_length": 104,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(follow b15 b7)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 104,
+          "atom": "Atom follow(b15, b7)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "push-unitarypipe",
+        "predicate": "is-product",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (is-product ?batch-atom-in ?product-batch-atom-in))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom is-product(b0, rat-a)"
+        },
+        "witness_source_problem": "p03-net1-b8-g3.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "push-unitarypipe",
+        "predicate": "first",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom first(b1, s12)",
+        "witness_source_problem": "p02-net1-b6-g4.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pipesworld-notankage",
+    "task": "pipesworld-notankage-joint-0009",
+    "task_dir": "benchmarks/mixed/pipesworld-notankage/pipesworld-notankage-joint-0009",
+    "source_problem": "p07-net1-b12-g5.pddl",
+    "positive_plan_length": 10,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(may-interface rat-a gasoleo)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom may-interface(rat-a, gasoleo)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "push-unitarypipe",
+        "predicate": "is-product",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (is-product ?batch-atom-in ?product-batch-atom-in))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom is-product(b0, rat-a)"
+        },
+        "witness_source_problem": "p03-net1-b8-g3.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "push-unitarypipe",
+        "predicate": "first",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom first(b1, s12)",
+        "witness_source_problem": "p02-net1-b6-g4.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pipesworld-notankage",
+    "task": "pipesworld-notankage-joint-0010",
+    "task_dir": "benchmarks/mixed/pipesworld-notankage/pipesworld-notankage-joint-0010",
+    "source_problem": "p06-net1-b10-g6.pddl",
+    "positive_plan_length": 11,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(last b5 s12)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 11,
+          "atom": "Atom last(b5, s12)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "push-unitarypipe",
+        "predicate": "is-product",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (is-product ?batch-atom-in ?product-batch-atom-in))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom is-product(b0, rat-a)"
+        },
+        "witness_source_problem": "p03-net1-b8-g3.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "push-unitarypipe",
+        "predicate": "first",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom first(b1, s12)",
+        "witness_source_problem": "p02-net1-b6-g4.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 6,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  }
+]

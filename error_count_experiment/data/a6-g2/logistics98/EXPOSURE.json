@@ -1,0 +1,233 @@
+[
+  {
+    "scope": "action",
+    "error": {
+      "type": "action_error",
+      "kind": "delete-negative-effect",
+      "action": "drive-truck",
+      "predicate": "at",
+      "component": "effNeg",
+      "operation": -1,
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 9,
+      "negative_action_count": 38,
+      "negative_true_failure_atom": "Atom at(truck26, city12-4)",
+      "witness_source_problem": "prob12.pddl"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "negative",
+      "task": "logistics98-joint-0001",
+      "full": {
+        "ok": true
+      },
+      "without": {
+        "ok": false,
+        "pos": 14,
+        "atom": "Atom at(truck35, city7-2)"
+      }
+    }
+  },
+  {
+    "scope": "action",
+    "error": {
+      "type": "action_error",
+      "kind": "delete-precondition",
+      "action": "unload-truck",
+      "predicate": "at",
+      "component": "precPos",
+      "operation": -1,
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 3,
+      "negative_action_count": 11,
+      "negative_true_failure_atom": "Atom at(truck20, city3-3)",
+      "witness_source_problem": "prob11.pddl"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "negative",
+      "task": "logistics98-joint-0002",
+      "full": {
+        "ok": true
+      },
+      "without": {
+        "ok": false,
+        "pos": 3,
+        "atom": "Atom at(truck20, city3-3)"
+      }
+    }
+  },
+  {
+    "scope": "action",
+    "error": {
+      "type": "action_error",
+      "kind": "add-negative-effect",
+      "action": "drive-truck",
+      "predicate": "in-city",
+      "component": "effNeg",
+      "operation": 1,
+      "literal": "(not (in-city ?loc-from ?city))",
+      "witness_preference": "positive",
+      "witness_source_problem": "prob23.pddl",
+      "witness": "positive"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "logistics98-joint-0001",
+      "full": {
+        "ok": false,
+        "pos": 22,
+        "atom": "Atom in-city(city14-3, city14)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    }
+  },
+  {
+    "scope": "action",
+    "error": {
+      "type": "action_error",
+      "kind": "add-negative-effect",
+      "action": "drive-truck",
+      "predicate": "in-city",
+      "component": "effNeg",
+      "operation": 1,
+      "literal": "(not (in-city ?loc-to ?city))",
+      "witness_preference": "positive",
+      "witness_source_problem": "prob23.pddl",
+      "witness": "negative"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "logistics98-joint-0002",
+      "full": {
+        "ok": false,
+        "pos": 7,
+        "atom": "Atom in-city(city2-3, city2)"
+      },
+      "without": {
+        "ok": false,
+        "pos": 19,
+        "atom": "Atom at(truck20, city1-3)"
+      },
+      "criterion": "changed-failure"
+    }
+  },
+  {
+    "scope": "action",
+    "error": {
+      "type": "action_error",
+      "kind": "add-negative-effect",
+      "action": "unload-truck",
+      "predicate": "at",
+      "component": "effNeg",
+      "operation": 1,
+      "literal": "(not (at ?truck ?loc))",
+      "witness_preference": "positive",
+      "witness_source_problem": "prob23.pddl",
+      "witness": "negative"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "logistics98-joint-0006",
+      "full": {
+        "ok": false,
+        "pos": 37,
+        "atom": "Atom at(truck21, city21-4)"
+      },
+      "without": {
+        "ok": false,
+        "pos": 37,
+        "atom": "Atom in-city(city21-2, city21)"
+      },
+      "criterion": "changed-failure"
+    }
+  },
+  {
+    "scope": "action",
+    "error": {
+      "type": "action_error",
+      "kind": "delete-precondition",
+      "action": "drive-truck",
+      "predicate": "in-city",
+      "component": "precPos",
+      "operation": -1,
+      "witness_preference": "negative",
+      "witness_source_problem": "prob23.pddl",
+      "witness": "positive"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "logistics98-joint-0001",
+      "full": {
+        "ok": false,
+        "pos": 22,
+        "atom": "Atom in-city(city14-3, city14)"
+      },
+      "without": {
+        "ok": false,
+        "pos": 22,
+        "atom": "Atom in-city(city14-4, city14)"
+      },
+      "criterion": "changed-failure"
+    }
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "kind": "extra-init",
+      "literal": "(at truck5 city1-1)",
+      "type": "grounding_error",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 1,
+      "negative_action_count": 11,
+      "negative_true_failure_atom": "Atom at(truck5, city1-1)"
+    },
+    "exposed": false,
+    "witness": {},
+    "task": "logistics98-joint-0008"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "extra-goal",
+      "literal": "(at plane1 city2-1)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 27,
+        "atom": "Atom at(plane1, city2-1)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "logistics98-joint-0004",
+      "full": {
+        "ok": false,
+        "pos": 27,
+        "atom": "Atom at(plane1, city2-1)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "logistics98-joint-0004"
+  }
+]

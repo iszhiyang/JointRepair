@@ -1,0 +1,602 @@
+[
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "tetris-opt14-strips",
+    "task": "tetris-opt14-strips-joint-0001",
+    "task_dir": "benchmarks/mixed/tetris-opt14-strips/tetris-opt14-strips-joint-0001",
+    "source_problem": "p02-6.pddl",
+    "positive_plan_length": 28,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(at_square square0 f0-2f)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 6,
+          "atom": "Atom at_square(square0, f0-2f)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "move_two",
+        "predicate": "at_two",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(at_two ?element ?xy_initial1 ?xy_final)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom at_two(straight0, f0-0f, f2-0f)"
+        },
+        "witness_source_problem": "p02-6.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "move_square",
+        "predicate": "at_square",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 1,
+        "negative_action_count": 33,
+        "negative_true_failure_atom": "Atom at_square(square0, f1-0f)",
+        "witness_source_problem": "p04-6.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 2,
+    "positive_witnesses": 2,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "tetris-opt14-strips",
+    "task": "tetris-opt14-strips-joint-0002",
+    "task_dir": "benchmarks/mixed/tetris-opt14-strips/tetris-opt14-strips-joint-0002",
+    "source_problem": "p04-6.pddl",
+    "positive_plan_length": 27,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(connected f3-0f f3-1f)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 2,
+          "atom": "Atom connected(f3-0f, f3-1f)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "move_two",
+        "predicate": "at_two",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(at_two ?element ?xy_initial1 ?xy_final)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom at_two(straight0, f0-0f, f2-0f)"
+        },
+        "witness_source_problem": "p02-6.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "move_square",
+        "predicate": "at_square",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 1,
+        "negative_action_count": 33,
+        "negative_true_failure_atom": "Atom at_square(square0, f1-0f)",
+        "witness_source_problem": "p04-6.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 2,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "tetris-opt14-strips",
+    "task": "tetris-opt14-strips-joint-0003",
+    "task_dir": "benchmarks/mixed/tetris-opt14-strips/tetris-opt14-strips-joint-0003",
+    "source_problem": "p01-8.pddl",
+    "positive_plan_length": 32,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(connected f5-1f f6-1f)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 25,
+          "atom": "Atom connected(f5-1f, f6-1f)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "move_two",
+        "predicate": "at_two",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(at_two ?element ?xy_initial1 ?xy_final)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom at_two(straight0, f0-0f, f2-0f)"
+        },
+        "witness_source_problem": "p02-6.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "move_square",
+        "predicate": "at_square",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 1,
+        "negative_action_count": 33,
+        "negative_true_failure_atom": "Atom at_square(square0, f1-0f)",
+        "witness_source_problem": "p04-6.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 2,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "tetris-opt14-strips",
+    "task": "tetris-opt14-strips-joint-0004",
+    "task_dir": "benchmarks/mixed/tetris-opt14-strips/tetris-opt14-strips-joint-0004",
+    "source_problem": "p01-6.pddl",
+    "positive_plan_length": 23,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(connected f4-1f f5-3f)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 23,
+          "atom": "Atom connected(f4-1f, f5-3f)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "move_two",
+        "predicate": "at_two",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(at_two ?element ?xy_initial1 ?xy_final)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom at_two(straight0, f0-0f, f2-0f)"
+        },
+        "witness_source_problem": "p02-6.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "move_square",
+        "predicate": "at_square",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 1,
+        "negative_action_count": 33,
+        "negative_true_failure_atom": "Atom at_square(square0, f1-0f)",
+        "witness_source_problem": "p04-6.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 2,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "tetris-opt14-strips",
+    "task": "tetris-opt14-strips-joint-0005",
+    "task_dir": "benchmarks/mixed/tetris-opt14-strips/tetris-opt14-strips-joint-0005",
+    "source_problem": "p03-6.pddl",
+    "positive_plan_length": 25,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(connected f1-2f f2-2f)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 22,
+          "atom": "Atom connected(f1-2f, f2-2f)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "move_two",
+        "predicate": "at_two",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(at_two ?element ?xy_initial1 ?xy_final)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom at_two(straight0, f0-0f, f2-0f)"
+        },
+        "witness_source_problem": "p02-6.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "move_square",
+        "predicate": "at_square",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 1,
+        "negative_action_count": 33,
+        "negative_true_failure_atom": "Atom at_square(square0, f1-0f)",
+        "witness_source_problem": "p04-6.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 2,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "tetris-opt14-strips",
+    "task": "tetris-opt14-strips-joint-0006",
+    "task_dir": "benchmarks/mixed/tetris-opt14-strips/tetris-opt14-strips-joint-0006",
+    "source_problem": "p03-4.pddl",
+    "positive_plan_length": 10,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(connected f1-1f f0-0f)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 10,
+          "atom": "Atom connected(f1-1f, f0-0f)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "move_two",
+        "predicate": "at_two",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(at_two ?element ?xy_initial1 ?xy_final)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom at_two(straight0, f0-0f, f2-0f)"
+        },
+        "witness_source_problem": "p02-6.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "move_square",
+        "predicate": "at_square",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 1,
+        "negative_action_count": 33,
+        "negative_true_failure_atom": "Atom at_square(square0, f1-0f)",
+        "witness_source_problem": "p04-6.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 2,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "tetris-opt14-strips",
+    "task": "tetris-opt14-strips-joint-0007",
+    "task_dir": "benchmarks/mixed/tetris-opt14-strips/tetris-opt14-strips-joint-0007",
+    "source_problem": "p03-8.pddl",
+    "positive_plan_length": 26,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(clear f6-2f)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom clear(f6-2f)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "move_two",
+        "predicate": "at_two",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(at_two ?element ?xy_initial1 ?xy_final)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom at_two(straight0, f0-0f, f2-0f)"
+        },
+        "witness_source_problem": "p02-6.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "move_square",
+        "predicate": "at_square",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 1,
+        "negative_action_count": 33,
+        "negative_true_failure_atom": "Atom at_square(square0, f1-0f)",
+        "witness_source_problem": "p04-6.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 2,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "tetris-opt14-strips",
+    "task": "tetris-opt14-strips-joint-0008",
+    "task_dir": "benchmarks/mixed/tetris-opt14-strips/tetris-opt14-strips-joint-0008",
+    "source_problem": "p02-4.pddl",
+    "positive_plan_length": 14,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(connected f1-2f f2-1f)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 14,
+          "atom": "Atom connected(f1-2f, f2-1f)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "move_two",
+        "predicate": "at_two",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(at_two ?element ?xy_initial1 ?xy_final)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom at_two(straight0, f0-0f, f2-0f)"
+        },
+        "witness_source_problem": "p02-6.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "move_square",
+        "predicate": "at_square",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 1,
+        "negative_action_count": 33,
+        "negative_true_failure_atom": "Atom at_square(square0, f1-0f)",
+        "witness_source_problem": "p04-6.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 2,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "tetris-opt14-strips",
+    "task": "tetris-opt14-strips-joint-0009",
+    "task_dir": "benchmarks/mixed/tetris-opt14-strips/tetris-opt14-strips-joint-0009",
+    "source_problem": "p05-6.pddl",
+    "positive_plan_length": 23,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(connected f1-2f f1-1f)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 12,
+          "atom": "Atom connected(f1-2f, f1-1f)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "move_two",
+        "predicate": "at_two",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(at_two ?element ?xy_initial1 ?xy_final)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom at_two(straight0, f0-0f, f2-0f)"
+        },
+        "witness_source_problem": "p02-6.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "move_square",
+        "predicate": "at_square",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 1,
+        "negative_action_count": 33,
+        "negative_true_failure_atom": "Atom at_square(square0, f1-0f)",
+        "witness_source_problem": "p04-6.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 2,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "tetris-opt14-strips",
+    "task": "tetris-opt14-strips-joint-0010",
+    "task_dir": "benchmarks/mixed/tetris-opt14-strips/tetris-opt14-strips-joint-0010",
+    "source_problem": "p02-8.pddl",
+    "positive_plan_length": 27,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(at_right_l rightl0 f2-0f f3-1f f3-3f)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 27,
+          "atom": "Atom at_right_l(rightl0, f2-0f, f3-1f, f3-3f)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "move_two",
+        "predicate": "at_two",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(at_two ?element ?xy_initial1 ?xy_final)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom at_two(straight0, f0-0f, f2-0f)"
+        },
+        "witness_source_problem": "p02-6.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "move_square",
+        "predicate": "at_square",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 1,
+        "negative_action_count": 33,
+        "negative_true_failure_atom": "Atom at_square(square0, f1-0f)",
+        "witness_source_problem": "p04-6.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 2,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  }
+]

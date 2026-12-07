@@ -1,0 +1,2 @@
+delete-positive-effect,jump-continue-move,free,-1,
+delete-precondition,jump-new-move,occupied,-1,

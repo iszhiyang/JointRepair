@@ -1,0 +1,273 @@
+[
+  {
+    "scope": "action",
+    "error": {
+      "type": "action_error",
+      "kind": "add-positive-effect",
+      "action": "drive-truck",
+      "predicate": "at",
+      "component": "effPos",
+      "operation": 1,
+      "literal": "(at ?driver ?loc-from)",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 18,
+      "negative_action_count": 18,
+      "negative_true_failure_atom": "Atom at(driver1, s1)",
+      "witness_source_problem": "p10.pddl"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "negative",
+      "task": "driverlog-joint-0001",
+      "full": {
+        "ok": true
+      },
+      "without": {
+        "ok": false,
+        "pos": 18,
+        "atom": "Atom at(driver1, s1)"
+      }
+    }
+  },
+  {
+    "scope": "action",
+    "error": {
+      "type": "action_error",
+      "kind": "delete-positive-effect",
+      "action": "disembark-truck",
+      "predicate": "at",
+      "component": "effPos",
+      "operation": -1,
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 32,
+        "atom": "Atom at(driver2, s4)"
+      },
+      "witness_source_problem": "p11.pddl"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "driverlog-joint-0002",
+      "full": {
+        "ok": false,
+        "pos": 32,
+        "atom": "Atom at(driver2, s4)"
+      },
+      "without": {
+        "ok": false,
+        "pos": 32,
+        "atom": "Atom at(package3, s3)"
+      },
+      "criterion": "changed-failure"
+    }
+  },
+  {
+    "scope": "action",
+    "error": {
+      "type": "action_error",
+      "kind": "add-negative-effect",
+      "action": "disembark-truck",
+      "predicate": "driver",
+      "component": "effNeg",
+      "operation": 1,
+      "literal": "(not (driver ?driver))",
+      "witness_preference": "positive",
+      "witness_source_problem": "p02.pddl",
+      "witness": "positive"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "driverlog-joint-0004",
+      "full": {
+        "ok": false,
+        "pos": 13,
+        "atom": "Atom driver(driver1)"
+      },
+      "without": {
+        "ok": false,
+        "pos": 13,
+        "atom": "Atom at(driver1, s2)"
+      },
+      "criterion": "changed-failure"
+    }
+  },
+  {
+    "scope": "action",
+    "error": {
+      "type": "action_error",
+      "kind": "delete-positive-effect",
+      "action": "disembark-truck",
+      "predicate": "empty",
+      "component": "effPos",
+      "operation": -1,
+      "witness_preference": "positive",
+      "witness_source_problem": "p02.pddl",
+      "witness": "negative"
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "driverlog-joint-0006",
+      "full": {
+        "ok": false,
+        "pos": 5,
+        "atom": "Atom empty(truck1)"
+      },
+      "without": {
+        "ok": false,
+        "pos": 43,
+        "atom": "Atom driver(driver3)"
+      },
+      "criterion": "changed-failure"
+    }
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-init",
+      "literal": "(at package2 s0)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 5,
+        "atom": "Atom at(package2, s0)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "driverlog-joint-0005",
+      "full": {
+        "ok": false,
+        "pos": 5,
+        "atom": "Atom at(package2, s0)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "driverlog-joint-0005"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-init",
+      "literal": "(path p0-1 s1)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 2,
+        "atom": "Atom path(p0-1, s1)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "driverlog-joint-0003",
+      "full": {
+        "ok": false,
+        "pos": 2,
+        "atom": "Atom path(p0-1, s1)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "driverlog-joint-0003"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "missing-goal",
+      "literal": "(at truck2 s5)",
+      "witness_preference": "negative",
+      "witness": "negative",
+      "negative_idx": 38,
+      "negative_action_count": 38,
+      "negative_true_failure_atom": "Atom at(truck2, s5)"
+    },
+    "exposed": false,
+    "witness": {},
+    "task": "driverlog-joint-0004"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "extra-goal",
+      "literal": "(at package6 s11)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 137,
+        "atom": "Atom at(package6, s11)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "driverlog-joint-0008",
+      "full": {
+        "ok": false,
+        "pos": 137,
+        "atom": "Atom at(package6, s11)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "driverlog-joint-0008"
+  },
+  {
+    "scope": "grounding",
+    "error": {
+      "type": "grounding_error",
+      "kind": "extra-goal",
+      "literal": "(at package3 s3)",
+      "witness_preference": "positive",
+      "witness": "positive",
+      "positive_wrong": {
+        "ok": false,
+        "pos": 32,
+        "atom": "Atom at(package3, s3)"
+      }
+    },
+    "exposed": true,
+    "witness": {
+      "witness": "positive",
+      "task": "driverlog-joint-0002",
+      "full": {
+        "ok": false,
+        "pos": 32,
+        "atom": "Atom at(package3, s3)"
+      },
+      "without": {
+        "ok": true,
+        "pos": null,
+        "atom": null
+      },
+      "criterion": "binary-recovery"
+    },
+    "task": "driverlog-joint-0002"
+  }
+]

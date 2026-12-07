@@ -1,0 +1,13 @@
+{
+  "benchmark": "error_count_experiment/data/a4-g15",
+  "domains": 5,
+  "methods": [
+    "action",
+    "grounding",
+    "joint"
+  ],
+  "workers": 2,
+  "timeout_seconds": 300,
+  "precision": "micro exact inverse edits / all returned edits",
+  "recall": "micro recovered inverse edits / all true inverse edits; failures count as zero"
+}

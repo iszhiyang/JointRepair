@@ -1,0 +1,369 @@
+{
+  "domain": "pegsol-08-strips",
+  "config": "lambda-10",
+  "cost_model": {
+    "name": "lambda-10",
+    "kind": "fixed",
+    "lambda": "10"
+  },
+  "status": "ok",
+  "truth": [
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "jump-continue-move",
+      "component": "effPos",
+      "atom": {
+        "predicate": "free",
+        "args": [
+          "?from"
+        ],
+        "negated": false,
+        "pddl": "(free ?from)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "jump-new-move",
+      "component": "precPos",
+      "atom": {
+        "predicate": "occupied",
+        "args": [
+          "?from"
+        ],
+        "negated": false,
+        "pddl": "(occupied ?from)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-joint-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "move-ended",
+        "args": [],
+        "negated": false,
+        "pddl": "(move-ended )"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-joint-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "occupied",
+        "args": [
+          "pos-2-0"
+        ],
+        "negated": false,
+        "pddl": "(occupied pos-2-0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "free",
+        "args": [
+          "pos-1-4"
+        ],
+        "negated": false,
+        "pddl": "(free pos-1-4)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pegsol-08-strips-joint-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "in-line",
+        "args": [
+          "pos-0-2",
+          "pos-1-2",
+          "pos-6-3"
+        ],
+        "negated": false,
+        "pddl": "(in-line pos-0-2 pos-1-2 pos-6-3)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "occupied",
+        "args": [
+          "pos-0-2"
+        ],
+        "negated": false,
+        "pddl": "(occupied pos-0-2)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pegsol-08-strips-joint-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "in-line",
+        "args": [
+          "pos-0-2",
+          "pos-3-3",
+          "pos-3-1"
+        ],
+        "negated": false,
+        "pddl": "(in-line pos-0-2 pos-3-3 pos-3-1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "move-ended",
+        "args": [],
+        "negated": false,
+        "pddl": "(move-ended )"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pegsol-08-strips-joint-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "in-line",
+        "args": [
+          "pos-0-2",
+          "pos-5-3",
+          "pos-5-4"
+        ],
+        "negated": false,
+        "pddl": "(in-line pos-0-2 pos-5-3 pos-5-4)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "occupied",
+        "args": [
+          "pos-4-6"
+        ],
+        "negated": false,
+        "pddl": "(occupied pos-4-6)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "pegsol-08-strips-joint-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "in-line",
+        "args": [
+          "pos-0-2",
+          "pos-5-4",
+          "pos-3-3"
+        ],
+        "negated": false,
+        "pddl": "(in-line pos-0-2 pos-5-4 pos-3-3)"
+      },
+      "operation": -1
+    }
+  ],
+  "returned": [
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-joint-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "in-line",
+        "args": [
+          "pos-0-2",
+          "pos-1-2",
+          "pos-6-3"
+        ],
+        "negated": false,
+        "pddl": "(in-line pos-0-2 pos-1-2 pos-6-3)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-joint-0006",
+      "component": "initPos",
+      "atom": {
+        "predicate": "in-line",
+        "args": [
+          "pos-0-2",
+          "pos-3-3",
+          "pos-3-1"
+        ],
+        "negated": false,
+        "pddl": "(in-line pos-0-2 pos-3-3 pos-3-1)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-joint-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "in-line",
+        "args": [
+          "pos-0-2",
+          "pos-5-3",
+          "pos-5-4"
+        ],
+        "negated": false,
+        "pddl": "(in-line pos-0-2 pos-5-3 pos-5-4)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-joint-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "in-line",
+        "args": [
+          "pos-0-2",
+          "pos-5-4",
+          "pos-3-3"
+        ],
+        "negated": false,
+        "pddl": "(in-line pos-0-2 pos-5-4 pos-3-3)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "free",
+        "args": [
+          "pos-1-4"
+        ],
+        "negated": false,
+        "pddl": "(free pos-1-4)"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-joint-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "move-ended",
+        "args": [],
+        "negated": false,
+        "pddl": "(move-ended )"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "pegsol-08-strips-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "move-ended",
+        "args": [],
+        "negated": false,
+        "pddl": "(move-ended )"
+      },
+      "operation": 1,
+      "cost": 1.0,
+      "affected_ground_actions": 0
+    },
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "jump-continue-move",
+      "component": "effPos",
+      "atom": {
+        "predicate": "free",
+        "args": [
+          "?from"
+        ],
+        "negated": false,
+        "pddl": "(free ?from)"
+      },
+      "operation": 1,
+      "cost": 10.0,
+      "affected_ground_actions": 42
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "jump-new-move",
+      "component": "precNeg",
+      "atom": {
+        "predicate": "free",
+        "args": [
+          "?from"
+        ],
+        "negated": true,
+        "pddl": "(not (free ?from))"
+      },
+      "operation": 1,
+      "cost": 10.0,
+      "affected_ground_actions": 96
+    }
+  ],
+  "repair_count": 9,
+  "action_edits": 2,
+  "grounding_edits": 7,
+  "total_repair_cost": 27.0,
+  "evidence_scope": {
+    "jump-new-move": 96,
+    "end-move": 71,
+    "jump-continue-move": 42
+  },
+  "trusted_plan_preservation": {
+    "total": 10,
+    "preserved": 10
+  },
+  "seconds": 0.357477
+}

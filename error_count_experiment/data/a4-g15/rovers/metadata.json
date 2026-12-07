@@ -1,0 +1,892 @@
+[
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "rovers",
+    "task": "rovers-joint-0001",
+    "task_dir": "error_count_experiment/data/a4-g15/rovers/rovers-joint-0001",
+    "source_problem": "p35.pddl",
+    "positive_plan_length": 430,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(empty rover0store)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 29,
+          "atom": "Atom empty(rover0store)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(communicated_rock_data waypoint49)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 409,
+        "negative_action_count": 409,
+        "negative_true_failure_atom": "Atom communicated_rock_data(waypoint49)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "navigate",
+        "predicate": "can_traverse",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (can_traverse ?x ?y ?z))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 38,
+          "atom": "Atom can_traverse(rover0, waypoint69, waypoint7)"
+        },
+        "witness_source_problem": "p35.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "communicate_soil_data",
+        "predicate": "communicated_soil_data",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 18,
+          "atom": "Atom communicated_soil_data(waypoint4)"
+        },
+        "witness_source_problem": "p07.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "sample_soil",
+        "predicate": "equipped_for_rock_analysis",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(equipped_for_rock_analysis ?x)",
+        "witness_preference": "positive",
+        "witness_source_problem": "p04.pddl",
+        "witness": "positive"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "sample_rock",
+        "predicate": "communicated_soil_data",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(communicated_soil_data ?p)",
+        "witness_preference": "negative",
+        "witness_source_problem": "p04.pddl",
+        "witness": "negative"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "rovers",
+    "task": "rovers-joint-0002",
+    "task_dir": "error_count_experiment/data/a4-g15/rovers/rovers-joint-0002",
+    "source_problem": "p07.pddl",
+    "positive_plan_length": 18,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(can_traverse rover2 waypoint2 waypoint4)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 18,
+          "atom": "Atom can_traverse(rover2, waypoint2, waypoint4)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "navigate",
+        "predicate": "can_traverse",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (can_traverse ?x ?y ?z))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 38,
+          "atom": "Atom can_traverse(rover0, waypoint69, waypoint7)"
+        },
+        "witness_source_problem": "p35.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "communicate_soil_data",
+        "predicate": "communicated_soil_data",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 18,
+          "atom": "Atom communicated_soil_data(waypoint4)"
+        },
+        "witness_source_problem": "p07.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "sample_soil",
+        "predicate": "equipped_for_rock_analysis",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(equipped_for_rock_analysis ?x)",
+        "witness_preference": "positive",
+        "witness_source_problem": "p04.pddl",
+        "witness": "positive"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "sample_rock",
+        "predicate": "communicated_soil_data",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(communicated_soil_data ?p)",
+        "witness_preference": "negative",
+        "witness_source_problem": "p04.pddl",
+        "witness": "negative"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "rovers",
+    "task": "rovers-joint-0003",
+    "task_dir": "error_count_experiment/data/a4-g15/rovers/rovers-joint-0003",
+    "source_problem": "p04.pddl",
+    "positive_plan_length": 8,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(store_of rover1store rover1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 4,
+          "atom": "Atom store_of(rover1store, rover1)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(communicated_rock_data waypoint1)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 6,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom communicated_rock_data(waypoint1)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "navigate",
+        "predicate": "can_traverse",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (can_traverse ?x ?y ?z))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 38,
+          "atom": "Atom can_traverse(rover0, waypoint69, waypoint7)"
+        },
+        "witness_source_problem": "p35.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "communicate_soil_data",
+        "predicate": "communicated_soil_data",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 18,
+          "atom": "Atom communicated_soil_data(waypoint4)"
+        },
+        "witness_source_problem": "p07.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "sample_soil",
+        "predicate": "equipped_for_rock_analysis",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(equipped_for_rock_analysis ?x)",
+        "witness_preference": "positive",
+        "witness_source_problem": "p04.pddl",
+        "witness": "positive"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "sample_rock",
+        "predicate": "communicated_soil_data",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(communicated_soil_data ?p)",
+        "witness_preference": "negative",
+        "witness_source_problem": "p04.pddl",
+        "witness": "negative"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "rovers",
+    "task": "rovers-joint-0004",
+    "task_dir": "error_count_experiment/data/a4-g15/rovers/rovers-joint-0004",
+    "source_problem": "p06.pddl",
+    "positive_plan_length": 37,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(at_soil_sample waypoint1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 17,
+          "atom": "Atom at_soil_sample(waypoint1)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(communicated_soil_data waypoint1)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 32,
+        "negative_action_count": 32,
+        "negative_true_failure_atom": "Atom communicated_soil_data(waypoint1)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "navigate",
+        "predicate": "can_traverse",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (can_traverse ?x ?y ?z))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 38,
+          "atom": "Atom can_traverse(rover0, waypoint69, waypoint7)"
+        },
+        "witness_source_problem": "p35.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "communicate_soil_data",
+        "predicate": "communicated_soil_data",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 18,
+          "atom": "Atom communicated_soil_data(waypoint4)"
+        },
+        "witness_source_problem": "p07.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "sample_soil",
+        "predicate": "equipped_for_rock_analysis",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(equipped_for_rock_analysis ?x)",
+        "witness_preference": "positive",
+        "witness_source_problem": "p04.pddl",
+        "witness": "positive"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "sample_rock",
+        "predicate": "communicated_soil_data",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(communicated_soil_data ?p)",
+        "witness_preference": "negative",
+        "witness_source_problem": "p04.pddl",
+        "witness": "negative"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "rovers",
+    "task": "rovers-joint-0005",
+    "task_dir": "error_count_experiment/data/a4-g15/rovers/rovers-joint-0005",
+    "source_problem": "p09.pddl",
+    "positive_plan_length": 34,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(at rover3 waypoint2)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom at(rover3, waypoint2)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(communicated_soil_data waypoint4)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 31,
+        "negative_action_count": 31,
+        "negative_true_failure_atom": "Atom communicated_soil_data(waypoint4)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "navigate",
+        "predicate": "can_traverse",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (can_traverse ?x ?y ?z))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 38,
+          "atom": "Atom can_traverse(rover0, waypoint69, waypoint7)"
+        },
+        "witness_source_problem": "p35.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "communicate_soil_data",
+        "predicate": "communicated_soil_data",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 18,
+          "atom": "Atom communicated_soil_data(waypoint4)"
+        },
+        "witness_source_problem": "p07.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "sample_soil",
+        "predicate": "equipped_for_rock_analysis",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(equipped_for_rock_analysis ?x)",
+        "witness_preference": "positive",
+        "witness_source_problem": "p04.pddl",
+        "witness": "positive"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "sample_rock",
+        "predicate": "communicated_soil_data",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(communicated_soil_data ?p)",
+        "witness_preference": "negative",
+        "witness_source_problem": "p04.pddl",
+        "witness": "negative"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "rovers",
+    "task": "rovers-joint-0006",
+    "task_dir": "error_count_experiment/data/a4-g15/rovers/rovers-joint-0006",
+    "source_problem": "p22.pddl",
+    "positive_plan_length": 77,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(can_traverse rover0 waypoint27 waypoint10)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 77,
+          "atom": "Atom can_traverse(rover0, waypoint27, waypoint10)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "navigate",
+        "predicate": "can_traverse",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (can_traverse ?x ?y ?z))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 38,
+          "atom": "Atom can_traverse(rover0, waypoint69, waypoint7)"
+        },
+        "witness_source_problem": "p35.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "communicate_soil_data",
+        "predicate": "communicated_soil_data",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 18,
+          "atom": "Atom communicated_soil_data(waypoint4)"
+        },
+        "witness_source_problem": "p07.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "sample_soil",
+        "predicate": "equipped_for_rock_analysis",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(equipped_for_rock_analysis ?x)",
+        "witness_preference": "positive",
+        "witness_source_problem": "p04.pddl",
+        "witness": "positive"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "sample_rock",
+        "predicate": "communicated_soil_data",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(communicated_soil_data ?p)",
+        "witness_preference": "negative",
+        "witness_source_problem": "p04.pddl",
+        "witness": "negative"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "rovers",
+    "task": "rovers-joint-0007",
+    "task_dir": "error_count_experiment/data/a4-g15/rovers/rovers-joint-0007",
+    "source_problem": "p11.pddl",
+    "positive_plan_length": 36,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(visible waypoint6 waypoint4)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 33,
+          "atom": "Atom visible(waypoint6, waypoint4)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "navigate",
+        "predicate": "can_traverse",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (can_traverse ?x ?y ?z))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 38,
+          "atom": "Atom can_traverse(rover0, waypoint69, waypoint7)"
+        },
+        "witness_source_problem": "p35.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "communicate_soil_data",
+        "predicate": "communicated_soil_data",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 18,
+          "atom": "Atom communicated_soil_data(waypoint4)"
+        },
+        "witness_source_problem": "p07.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "sample_soil",
+        "predicate": "equipped_for_rock_analysis",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(equipped_for_rock_analysis ?x)",
+        "witness_preference": "positive",
+        "witness_source_problem": "p04.pddl",
+        "witness": "positive"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "sample_rock",
+        "predicate": "communicated_soil_data",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(communicated_soil_data ?p)",
+        "witness_preference": "negative",
+        "witness_source_problem": "p04.pddl",
+        "witness": "negative"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "rovers",
+    "task": "rovers-joint-0008",
+    "task_dir": "error_count_experiment/data/a4-g15/rovers/rovers-joint-0008",
+    "source_problem": "p12.pddl",
+    "positive_plan_length": 21,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(can_traverse rover2 waypoint5 waypoint0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 21,
+          "atom": "Atom can_traverse(rover2, waypoint5, waypoint0)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "navigate",
+        "predicate": "can_traverse",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (can_traverse ?x ?y ?z))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 38,
+          "atom": "Atom can_traverse(rover0, waypoint69, waypoint7)"
+        },
+        "witness_source_problem": "p35.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "communicate_soil_data",
+        "predicate": "communicated_soil_data",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 18,
+          "atom": "Atom communicated_soil_data(waypoint4)"
+        },
+        "witness_source_problem": "p07.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "sample_soil",
+        "predicate": "equipped_for_rock_analysis",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(equipped_for_rock_analysis ?x)",
+        "witness_preference": "positive",
+        "witness_source_problem": "p04.pddl",
+        "witness": "positive"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "sample_rock",
+        "predicate": "communicated_soil_data",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(communicated_soil_data ?p)",
+        "witness_preference": "negative",
+        "witness_source_problem": "p04.pddl",
+        "witness": "negative"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "rovers",
+    "task": "rovers-joint-0009",
+    "task_dir": "error_count_experiment/data/a4-g15/rovers/rovers-joint-0009",
+    "source_problem": "p08.pddl",
+    "positive_plan_length": 26,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(available rover3)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom available(rover3)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(communicated_rock_data waypoint5)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 26,
+        "negative_action_count": 26,
+        "negative_true_failure_atom": "Atom communicated_rock_data(waypoint5)"
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "navigate",
+        "predicate": "can_traverse",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (can_traverse ?x ?y ?z))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 38,
+          "atom": "Atom can_traverse(rover0, waypoint69, waypoint7)"
+        },
+        "witness_source_problem": "p35.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "communicate_soil_data",
+        "predicate": "communicated_soil_data",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 18,
+          "atom": "Atom communicated_soil_data(waypoint4)"
+        },
+        "witness_source_problem": "p07.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "sample_soil",
+        "predicate": "equipped_for_rock_analysis",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(equipped_for_rock_analysis ?x)",
+        "witness_preference": "positive",
+        "witness_source_problem": "p04.pddl",
+        "witness": "positive"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "sample_rock",
+        "predicate": "communicated_soil_data",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(communicated_soil_data ?p)",
+        "witness_preference": "negative",
+        "witness_source_problem": "p04.pddl",
+        "witness": "negative"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint-error-count-ablation",
+    "domain": "rovers",
+    "task": "rovers-joint-0010",
+    "task_dir": "error_count_experiment/data/a4-g15/rovers/rovers-joint-0010",
+    "source_problem": "p02.pddl",
+    "positive_plan_length": 8,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(empty rover0store)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom empty(rover0store)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "add-negative-effect",
+        "action": "navigate",
+        "predicate": "can_traverse",
+        "component": "effNeg",
+        "operation": 1,
+        "literal": "(not (can_traverse ?x ?y ?z))",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 38,
+          "atom": "Atom can_traverse(rover0, waypoint69, waypoint7)"
+        },
+        "witness_source_problem": "p35.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "communicate_soil_data",
+        "predicate": "communicated_soil_data",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 18,
+          "atom": "Atom communicated_soil_data(waypoint4)"
+        },
+        "witness_source_problem": "p07.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-precondition",
+        "action": "sample_soil",
+        "predicate": "equipped_for_rock_analysis",
+        "component": "precPos",
+        "operation": 1,
+        "literal": "(equipped_for_rock_analysis ?x)",
+        "witness_preference": "positive",
+        "witness_source_problem": "p04.pddl",
+        "witness": "positive"
+      },
+      {
+        "type": "action_error",
+        "kind": "add-positive-effect",
+        "action": "sample_rock",
+        "predicate": "communicated_soil_data",
+        "component": "effPos",
+        "operation": 1,
+        "literal": "(communicated_soil_data ?p)",
+        "witness_preference": "negative",
+        "witness_source_problem": "p04.pddl",
+        "witness": "negative"
+      }
+    ],
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  }
+]

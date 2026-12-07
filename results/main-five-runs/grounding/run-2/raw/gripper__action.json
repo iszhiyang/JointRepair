@@ -1,0 +1,230 @@
+{
+  "domain": "gripper",
+  "method": "action",
+  "status": "no_solution",
+  "truth": [
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "gripper-grounding-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "gripper",
+        "args": [
+          "right"
+        ],
+        "negated": false,
+        "pddl": "(gripper right)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "gripper-grounding-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "ball4",
+          "roomb"
+        ],
+        "negated": false,
+        "pddl": "(at ball4 roomb)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "gripper-grounding-0002",
+      "component": "initPos",
+      "atom": {
+        "predicate": "carry",
+        "args": [
+          "ball5",
+          "left"
+        ],
+        "negated": false,
+        "pddl": "(carry ball5 left)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "gripper-grounding-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "ball",
+        "args": [
+          "ball32"
+        ],
+        "negated": false,
+        "pddl": "(ball ball32)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "gripper-grounding-0004",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "ball3",
+          "rooma"
+        ],
+        "negated": false,
+        "pddl": "(at ball3 rooma)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "gripper-grounding-0005",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "ball15",
+          "roomb"
+        ],
+        "negated": false,
+        "pddl": "(at ball15 roomb)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "gripper-grounding-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "ball15",
+          "rooma"
+        ],
+        "negated": false,
+        "pddl": "(at ball15 rooma)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "gripper-grounding-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "carry",
+        "args": [
+          "ball13",
+          "left"
+        ],
+        "negated": false,
+        "pddl": "(carry ball13 left)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "gripper-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "ball11",
+          "rooma"
+        ],
+        "negated": false,
+        "pddl": "(at ball11 rooma)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "gripper-grounding-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "ball11",
+          "roomb"
+        ],
+        "negated": false,
+        "pddl": "(at ball11 roomb)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "gripper-grounding-0008",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "ball5",
+          "rooma"
+        ],
+        "negated": false,
+        "pddl": "(at ball5 rooma)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "gripper-grounding-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "room",
+        "args": [
+          "rooma"
+        ],
+        "negated": false,
+        "pddl": "(room rooma)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "gripper-grounding-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "ball1",
+          "rooma"
+        ],
+        "negated": false,
+        "pddl": "(at ball1 rooma)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "gripper-grounding-0010",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "ball1",
+          "roomb"
+        ],
+        "negated": false,
+        "pddl": "(at ball1 roomb)"
+      },
+      "operation": -1
+    }
+  ],
+  "error": "MaxSATNoSolutionError('No MaxSAT model found; the repair constraints may be unsatisfiable')",
+  "seconds": 0.106243
+}

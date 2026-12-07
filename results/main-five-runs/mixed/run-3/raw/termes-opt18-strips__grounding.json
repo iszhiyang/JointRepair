@@ -1,0 +1,199 @@
+{
+  "domain": "termes-opt18-strips",
+  "method": "grounding",
+  "status": "no_solution",
+  "truth": [
+    {
+      "scope": "action",
+      "class": "RepairEffs",
+      "target": "place-block",
+      "component": "effNeg",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "?bpos",
+          "?hbefore"
+        ],
+        "negated": true,
+        "pddl": "(not (height ?bpos ?hbefore))"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "action",
+      "class": "RepairPrec",
+      "target": "remove-block",
+      "component": "precPos",
+      "atom": {
+        "predicate": "is-depot",
+        "args": [
+          "?rpos"
+        ],
+        "negated": false,
+        "pddl": "(is-depot ?rpos)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-joint-0001",
+      "component": "initPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-1-2",
+          "n0"
+        ],
+        "negated": false,
+        "pddl": "(height pos-1-2 n0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "termes-opt18-strips-joint-0002",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-0-1",
+          "n2"
+        ],
+        "negated": false,
+        "pddl": "(height pos-0-1 n2)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-joint-0003",
+      "component": "initPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-3-1",
+          "n0"
+        ],
+        "negated": false,
+        "pddl": "(height pos-3-1 n0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-joint-0004",
+      "component": "initPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-1-1",
+          "n0"
+        ],
+        "negated": false,
+        "pddl": "(height pos-1-1 n0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-joint-0005",
+      "component": "initPos",
+      "atom": {
+        "predicate": "at",
+        "args": [
+          "pos-2-0"
+        ],
+        "negated": false,
+        "pddl": "(at pos-2-0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "termes-opt18-strips-joint-0006",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "neighbor",
+        "args": [
+          "pos-0-0",
+          "pos-3-1"
+        ],
+        "negated": false,
+        "pddl": "(neighbor pos-0-0 pos-3-1)"
+      },
+      "operation": -1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-joint-0007",
+      "component": "initPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-1-2",
+          "n0"
+        ],
+        "negated": false,
+        "pddl": "(height pos-1-2 n0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-joint-0008",
+      "component": "initPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-3-0",
+          "n0"
+        ],
+        "negated": false,
+        "pddl": "(height pos-3-0 n0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairInit",
+      "target": "termes-opt18-strips-joint-0009",
+      "component": "initPos",
+      "atom": {
+        "predicate": "height",
+        "args": [
+          "pos-3-0",
+          "n0"
+        ],
+        "negated": false,
+        "pddl": "(height pos-3-0 n0)"
+      },
+      "operation": 1
+    },
+    {
+      "scope": "grounding",
+      "class": "RepairGoal",
+      "target": "termes-opt18-strips-joint-0010",
+      "component": "goalPos",
+      "atom": {
+        "predicate": "neighbor",
+        "args": [
+          "pos-3-1",
+          "pos-2-2"
+        ],
+        "negated": false,
+        "pddl": "(neighbor pos-3-1 pos-2-2)"
+      },
+      "operation": -1
+    }
+  ],
+  "error": "MaxSATNoSolutionError('No grounding repair conflict can be generated for task termes-opt18-strips-joint-0001')",
+  "seconds": 0.01403
+}

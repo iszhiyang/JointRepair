@@ -1,0 +1,592 @@
+[
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pegsol-08-strips",
+    "task": "pegsol-08-strips-joint-0001",
+    "task_dir": "benchmarks/mixed/pegsol-08-strips/pegsol-08-strips-joint-0001",
+    "source_problem": "p10.pddl",
+    "positive_plan_length": 18,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(move-ended)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom move-ended()"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "jump-continue-move",
+        "predicate": "free",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 17,
+          "atom": "Atom free(pos-3-3)"
+        },
+        "witness_source_problem": "p10.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "jump-new-move",
+        "predicate": "occupied",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 82,
+        "negative_true_failure_atom": "Atom occupied(pos-0-4)",
+        "witness_source_problem": "p27.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 3,
+    "positive_witnesses": 2,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pegsol-08-strips",
+    "task": "pegsol-08-strips-joint-0002",
+    "task_dir": "benchmarks/mixed/pegsol-08-strips/pegsol-08-strips-joint-0002",
+    "source_problem": "p27.pddl",
+    "positive_plan_length": 34,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(occupied pos-2-0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom occupied(pos-2-0)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "jump-continue-move",
+        "predicate": "free",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 17,
+          "atom": "Atom free(pos-3-3)"
+        },
+        "witness_source_problem": "p10.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "jump-new-move",
+        "predicate": "occupied",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 82,
+        "negative_true_failure_atom": "Atom occupied(pos-0-4)",
+        "witness_source_problem": "p27.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pegsol-08-strips",
+    "task": "pegsol-08-strips-joint-0003",
+    "task_dir": "benchmarks/mixed/pegsol-08-strips/pegsol-08-strips-joint-0003",
+    "source_problem": "p09.pddl",
+    "positive_plan_length": 15,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(free pos-1-4)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 2,
+          "atom": "Atom free(pos-1-4)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "jump-continue-move",
+        "predicate": "free",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 17,
+          "atom": "Atom free(pos-3-3)"
+        },
+        "witness_source_problem": "p10.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "jump-new-move",
+        "predicate": "occupied",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 82,
+        "negative_true_failure_atom": "Atom occupied(pos-0-4)",
+        "witness_source_problem": "p27.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pegsol-08-strips",
+    "task": "pegsol-08-strips-joint-0004",
+    "task_dir": "benchmarks/mixed/pegsol-08-strips/pegsol-08-strips-joint-0004",
+    "source_problem": "p11.pddl",
+    "positive_plan_length": 19,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(in-line pos-0-2 pos-1-2 pos-6-3)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 19,
+          "atom": "Atom in-line(pos-0-2, pos-1-2, pos-6-3)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "jump-continue-move",
+        "predicate": "free",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 17,
+          "atom": "Atom free(pos-3-3)"
+        },
+        "witness_source_problem": "p10.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "jump-new-move",
+        "predicate": "occupied",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 82,
+        "negative_true_failure_atom": "Atom occupied(pos-0-4)",
+        "witness_source_problem": "p27.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pegsol-08-strips",
+    "task": "pegsol-08-strips-joint-0005",
+    "task_dir": "benchmarks/mixed/pegsol-08-strips/pegsol-08-strips-joint-0005",
+    "source_problem": "p04.pddl",
+    "positive_plan_length": 11,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(occupied pos-0-2)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom occupied(pos-0-2)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "jump-continue-move",
+        "predicate": "free",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 17,
+          "atom": "Atom free(pos-3-3)"
+        },
+        "witness_source_problem": "p10.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "jump-new-move",
+        "predicate": "occupied",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 82,
+        "negative_true_failure_atom": "Atom occupied(pos-0-4)",
+        "witness_source_problem": "p27.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pegsol-08-strips",
+    "task": "pegsol-08-strips-joint-0006",
+    "task_dir": "benchmarks/mixed/pegsol-08-strips/pegsol-08-strips-joint-0006",
+    "source_problem": "p08.pddl",
+    "positive_plan_length": 19,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(in-line pos-0-2 pos-3-3 pos-3-1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 19,
+          "atom": "Atom in-line(pos-0-2, pos-3-3, pos-3-1)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "jump-continue-move",
+        "predicate": "free",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 17,
+          "atom": "Atom free(pos-3-3)"
+        },
+        "witness_source_problem": "p10.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "jump-new-move",
+        "predicate": "occupied",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 82,
+        "negative_true_failure_atom": "Atom occupied(pos-0-4)",
+        "witness_source_problem": "p27.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pegsol-08-strips",
+    "task": "pegsol-08-strips-joint-0007",
+    "task_dir": "benchmarks/mixed/pegsol-08-strips/pegsol-08-strips-joint-0007",
+    "source_problem": "p07.pddl",
+    "positive_plan_length": 14,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(move-ended)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom move-ended()"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "jump-continue-move",
+        "predicate": "free",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 17,
+          "atom": "Atom free(pos-3-3)"
+        },
+        "witness_source_problem": "p10.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "jump-new-move",
+        "predicate": "occupied",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 82,
+        "negative_true_failure_atom": "Atom occupied(pos-0-4)",
+        "witness_source_problem": "p27.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pegsol-08-strips",
+    "task": "pegsol-08-strips-joint-0008",
+    "task_dir": "benchmarks/mixed/pegsol-08-strips/pegsol-08-strips-joint-0008",
+    "source_problem": "p02.pddl",
+    "positive_plan_length": 9,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(in-line pos-0-2 pos-5-3 pos-5-4)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 9,
+          "atom": "Atom in-line(pos-0-2, pos-5-3, pos-5-4)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "jump-continue-move",
+        "predicate": "free",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 17,
+          "atom": "Atom free(pos-3-3)"
+        },
+        "witness_source_problem": "p10.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "jump-new-move",
+        "predicate": "occupied",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 82,
+        "negative_true_failure_atom": "Atom occupied(pos-0-4)",
+        "witness_source_problem": "p27.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pegsol-08-strips",
+    "task": "pegsol-08-strips-joint-0009",
+    "task_dir": "benchmarks/mixed/pegsol-08-strips/pegsol-08-strips-joint-0009",
+    "source_problem": "p14.pddl",
+    "positive_plan_length": 21,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(occupied pos-4-6)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 0,
+          "atom": "Atom occupied(pos-4-6)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "jump-continue-move",
+        "predicate": "free",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 17,
+          "atom": "Atom free(pos-3-3)"
+        },
+        "witness_source_problem": "p10.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "jump-new-move",
+        "predicate": "occupied",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 82,
+        "negative_true_failure_atom": "Atom occupied(pos-0-4)",
+        "witness_source_problem": "p27.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "joint",
+    "domain": "pegsol-08-strips",
+    "task": "pegsol-08-strips-joint-0010",
+    "task_dir": "benchmarks/mixed/pegsol-08-strips/pegsol-08-strips-joint-0010",
+    "source_problem": "p05.pddl",
+    "positive_plan_length": 13,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(in-line pos-0-2 pos-5-4 pos-3-3)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 13,
+          "atom": "Atom in-line(pos-0-2, pos-5-4, pos-3-3)"
+        }
+      }
+    ],
+    "domain_errors": [
+      {
+        "type": "action_error",
+        "kind": "delete-positive-effect",
+        "action": "jump-continue-move",
+        "predicate": "free",
+        "component": "effPos",
+        "operation": -1,
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 17,
+          "atom": "Atom free(pos-3-3)"
+        },
+        "witness_source_problem": "p10.pddl"
+      },
+      {
+        "type": "action_error",
+        "kind": "delete-precondition",
+        "action": "jump-new-move",
+        "predicate": "occupied",
+        "component": "precPos",
+        "operation": -1,
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 82,
+        "negative_true_failure_atom": "Atom occupied(pos-0-4)",
+        "witness_source_problem": "p27.pddl"
+      }
+    ],
+    "target_action_errors": 2,
+    "action_schema_count": 3,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "rovers",
+    "task": "rovers-grounding-0001",
+    "task_dir": "benchmarks/grounding/rovers/rovers-grounding-0001",
+    "source_problem": "p04.pddl",
+    "positive_plan_length": 8,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(empty rover0store)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 6,
+          "atom": "Atom empty(rover0store)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(communicated_soil_data waypoint3)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 6,
+        "negative_action_count": 6,
+        "negative_true_failure_atom": "Atom communicated_soil_data(waypoint3)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 9,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "rovers",
+    "task": "rovers-grounding-0003",
+    "task_dir": "benchmarks/grounding/rovers/rovers-grounding-0003",
+    "source_problem": "p09.pddl",
+    "positive_plan_length": 34,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(at_soil_sample waypoint6)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 12,
+          "atom": "Atom at_soil_sample(waypoint6)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 9,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "rovers",
+    "task": "rovers-grounding-0004",
+    "task_dir": "benchmarks/grounding/rovers/rovers-grounding-0004",
+    "source_problem": "p07.pddl",
+    "positive_plan_length": 18,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(can_traverse rover2 waypoint1 waypoint2)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 18,
+          "atom": "Atom can_traverse(rover2, waypoint1, waypoint2)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 9,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "rovers",
+    "task": "rovers-grounding-0005",
+    "task_dir": "benchmarks/grounding/rovers/rovers-grounding-0005",
+    "source_problem": "p02.pddl",
+    "positive_plan_length": 8,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(empty rover0store)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 3,
+          "atom": "Atom empty(rover0store)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 9,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "rovers",
+    "task": "rovers-grounding-0007",
+    "task_dir": "benchmarks/grounding/rovers/rovers-grounding-0007",
+    "source_problem": "p03.pddl",
+    "positive_plan_length": 12,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(calibration_target camera1 objective0)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 1,
+          "atom": "Atom calibration_target(camera1, objective0)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(communicated_image_data objective0 colour)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 7,
+        "negative_action_count": 7,
+        "negative_true_failure_atom": "Atom communicated_image_data(objective0, colour)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 9,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "rovers",
+    "task": "rovers-grounding-0008",
+    "task_dir": "benchmarks/grounding/rovers/rovers-grounding-0008",
+    "source_problem": "p08.pddl",
+    "positive_plan_length": 26,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "extra-goal",
+        "literal": "(empty rover1store)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 26,
+          "atom": "Atom empty(rover1store)"
+        }
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 9,
+    "positive_witnesses": 1,
+    "negative_witnesses": 0
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "rovers",
+    "task": "rovers-grounding-0009",
+    "task_dir": "benchmarks/grounding/rovers/rovers-grounding-0009",
+    "source_problem": "p35.pddl",
+    "positive_plan_length": 430,
+    "accepted_errors": [
+      {
+        "type": "grounding_error",
+        "kind": "missing-init",
+        "literal": "(visible waypoint51 waypoint1)",
+        "witness_preference": "positive",
+        "witness": "positive",
+        "positive_wrong": {
+          "ok": false,
+          "pos": 21,
+          "atom": "Atom visible(waypoint51, waypoint1)"
+        }
+      },
+      {
+        "type": "grounding_error",
+        "kind": "missing-goal",
+        "literal": "(communicated_rock_data waypoint35)",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 418,
+        "negative_action_count": 418,
+        "negative_true_failure_atom": "Atom communicated_rock_data(waypoint35)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 9,
+    "positive_witnesses": 1,
+    "negative_witnesses": 1
+  },
+  {
+    "accepted": true,
+    "mode": "grounding",
+    "domain": "rovers",
+    "task": "rovers-grounding-0010",
+    "task_dir": "benchmarks/grounding/rovers/rovers-grounding-0010",
+    "source_problem": "p11.pddl",
+    "positive_plan_length": 36,
+    "accepted_errors": [
+      {
+        "kind": "extra-init",
+        "literal": "(at rover3 waypoint6)",
+        "type": "grounding_error",
+        "witness_preference": "negative",
+        "witness": "negative",
+        "negative_idx": 0,
+        "negative_action_count": 35,
+        "negative_true_failure_atom": "Atom at(rover3, waypoint6)"
+      }
+    ],
+    "domain_errors": [],
+    "target_action_errors": 0,
+    "action_schema_count": 9,
+    "positive_witnesses": 0,
+    "negative_witnesses": 1
+  }
+]
