@@ -48,11 +48,6 @@ robot's plan–act–observe loop, such repair could support agents that correct
 their own world models over time, a step toward **self-improving robotic
 agents**.
 
-This is narrower than **recursive self-improvement (RSI)**, which concerns
-systems that improve their own improvement process. Here, the repair
-procedure stays fixed; only the world model the agent plans with is
-corrected.
-
 PDDL domains and tasks describe what holds initially, what the goal is, and
 how actions change the state. They are used for task planning in robotics
 and, more recently, by **LLM-based agents** that write or consume PDDL.
